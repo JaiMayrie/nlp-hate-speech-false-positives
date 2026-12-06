@@ -1,62 +1,68 @@
 # Evaluating False Positives in AI Hate-Speech Detection
-Jaida Calvin — Natural Language Processing, Purdue University Fort Wayne, Fall 2026.
 
-## Project Update 2 status
-One model-training experiment is complete: DeHateBERT-English was evaluated before and after two epochs of continued full-parameter fine-tuning on HateXplain. Update 2 adds **new analyses of that saved run**, not a second training experiment.
+**Identity Mentions and Context**  
+Jaida Calvin · Purdue University Fort Wayne · Natural Language Processing, Fall 2026
 
-The report, executed analysis notebook, reproducible analysis code, tables, and audit records are in [`update2/`](update2/README.md). Original Update 1 predictions, source code, settings, and executed notebook remain unchanged in their existing locations.
+This project studies whether additional hate-speech training reduces false alarms
+without losing the ability to detect hateful text. It evaluates the pinned
+`Hate-speech-CNERG/dehatebert-mono-english` model using HateXplain for additional
+training and HateCheck for functional diagnostics.
 
-### Original full-benchmark results (not a new run)
-| Measure | Released DeHateBERT | Further fine-tuned |
-|---|---:|---:|
-| HateCheck accuracy | 42.52% | 34.33% |
-| Macro-F1 | 0.4176 | 0.2990 |
-| False-positive rate | 13.73% | 4.81% |
-| False-negative rate | 77.37% | 93.33% |
-| False positives | 160 | 56 |
-| False negatives | 1,983 | 2,392 |
+## Final status
 
-### Newly completed analysis for Update 2
-- **Paired error transitions:** 128 original false positives corrected, 32 persist, and 24 new false positives introduced. Among hateful cases, 443 previously detected cases become missed; 34 previously missed cases become detected.
-- **Matched identities:** 45 shared neutral/positive sentence templates, seven groups, 315 cases. Before training, there are 10 false positives; after training, none. The largest released-model FPR is 7/45 (15.56%) for mentions of immigrants. This is not a population-level estimate or a causal claim.
-- **Template bootstrap:** 1,000 paired resamples, seed 42. The released max-minus-min group FPR gap is 15.56 percentage points, with empirical bootstrap interval [4.44, 26.67]. The fine-tuned interval is [0, 0] because all observed matched errors are zero; this does NOT establish zero population risk or absence of bias.
-- **Score shifts:** Hate scores decreased for 90.73% of non-hateful cases and 92.24% of hateful cases. The reduction is not selective to the non-hateful class.
+The December 6, 2026 Colab run completed all four conditions: the released model,
+a repeated full-training control, a frozen-encoder variant, and a class-weighted
+variant. The last two are controlled training ablations. Validation macro-F1
+selected the checkpoint; all reported decisions use threshold 0.5.
 
-**Conclusion:** Fewer false alarms did not yield overall improvement. New matched results must be interpreted alongside the much higher full-benchmark false-negative rate. New analyses do not isolate why the model's behavior changed.
+Start with the [final paper](final/report/Jaida_Calvin_NLP_Final_Paper.pdf) and
+[final experiment guide](final/README.md). The
+[executed notebook](final/Jaida_NLP_Final_Ablations.ipynb),
+[saved measurements](final/experiment/results/final_comparison.csv),
+[verification report](final/verification/final_results_audit.json), and
+[editable Overleaf source](final/report/Jaida_NLP_Final_Paper_Overleaf.zip)
+provide the supporting artifacts.
 
-## Completed training and data
-- Model: `Hate-speech-CNERG/dehatebert-mono-english`; exact revision in `results/dehatebert/run_config.json`.
-- Source training: original HateXplain splits, after majority-label resolution and overlap filtering. Binary mapping: hatespeech=1; normal/offensive=0. Not-hate does not mean harmless.
-- Counts: 15,344 training, 1,921 validation, 1,923 reserved source-test examples. The reserved source-test set has not been evaluated.
-- Evaluation: all 3,728 HateCheck cases, evaluation-only. Checkpoint selection uses HateXplain validation, not HateCheck.
-- Preset settings: two epochs, AdamW, learning rate 2e-5, batch size 8, accumulation 2, max length 128, seed 42. Full settings, model revision, source hashes and environment are saved.
-- Main decision threshold: 0.5. Original category and threshold analyses were completed in Update 1, not newly in Update 2.
+## Main finding
 
-## Still planned—not completed
-CardiffNLP released-versus-further-fine-tuned comparison; inverse-frequency-weighted loss comparison; repeated training seeds; manual raw-text review of up to 60 false positives. No second-model or ablation scores are invented. Cardiff's upstream training includes HateXplain, so it must not be described as previously unseen source data. Subsequent variants are exploratory because HateCheck has already been inspected.
+Full training improved source-test macro-F1 but degraded HateCheck performance.
+All trained conditions reduced HateCheck false positives while missing more
+hateful cases than the released model. Class weighting partly recovered recall
+relative to the full control, with additional false positives.
 
-## Reproduce the new analysis
-From the repository root:
+| Condition | HateXplain test macro-F1 | HateCheck macro-F1 | HateCheck FPR | HateCheck FNR |
+|---|---:|---:|---:|---:|
+| Released | 0.5482 | 0.4176 | 13.73% | 77.37% |
+| Full control | 0.8110 | 0.3015 | 5.24% | 92.98% |
+| Frozen encoder | 0.6714 | 0.3029 | 5.15% | 92.86% |
+| Class weighted | 0.8136 | 0.3187 | 6.35% | 90.95% |
 
-```bash
-python update2/analyze_update2.py --input-dir results --output-dir update2
-python update2/test_analysis.py
-```
+FPR measures false alarms among non-hateful cases; FNR measures missed hateful
+cases. Lower FPR alone does not establish overall improvement or bias mitigation.
+The [analysis files](final/analysis/) also report paired error changes, matched
+identity mentions, and differences across HateCheck contexts.
 
-The analysis needs Python 3.10+, numpy, and pandas; it does not need a GPU. The executed `update2/Jaida_NLP_Update2_Analysis.ipynb` reproduces the CSV outputs and can also retrieve the four required small input files from the pinned Update 1 repository snapshot if they are not local. Input hashes are checked. The original training notebook remains `Jaida_NLP_Update1_FineTuning.ipynb`.
+## Project history
 
-## Report and source attribution
-The Update 2 PDF and editable Overleaf source are in `update2/report/`. AI assistance was used for implementation, saved-output analysis, and writing. Software tests and recomputed tables are not additional neural training experiments. Raw offensive texts, credentials and large model weights are not included.
+- **Update 1:** [original fine-tuning notebook](Jaida_NLP_Update1_FineTuning.ipynb),
+  [code](project.py), [results](results/), [evidence](evidence/), and [tests](tests/).
+  These preserve the original October experiment.
+- **Update 2:** [analysis and report](update2/), including the original run's
+  paired errors, matched identity analysis, and score analysis.
+- **Final:** [new experiments and analyses](final/). Primary ablations use the
+  newly repeated control in the same runtime; historical scores remain separate.
 
-Research resources:
-- Röttger et al. (2021), HateCheck: https://aclanthology.org/2021.acl-long.4/
-- HateCheck data: https://github.com/paul-rottger/hatecheck-data
-- Mathew et al. (2021), HateXplain: https://doi.org/10.1609/aaai.v35i17.17745
-- HateXplain data: https://github.com/hate-alert/HateXplain
-- Aluru et al. (2020): https://arxiv.org/abs/2004.06465
-- Antypas and Camacho-Collados (2023): https://aclanthology.org/2023.woah-1.25/
-- Sap et al. (2019): https://aclanthology.org/P19-1163/
-- DeHateBERT model card: https://huggingface.co/Hate-speech-CNERG/dehatebert-mono-english
-- Cardiff model card: https://huggingface.co/cardiffnlp/twitter-roberta-base-hate-latest
+## Interpretation and reproducibility
 
-The sources support background and resource descriptions. Project numbers are computed from the saved Colab predictions, not taken from those publications.
+This is a single-model, single-seed exploratory study with a shared two-epoch
+recipe, not separate optimization for each variant. The source test is held out
+from this project's extra training; unknown upstream exposure limits independence
+claims. Constructed HateCheck cases do not estimate live-platform error rates.
+No second model or repeated-seed results are claimed.
+
+The final export retains code, source revisions, split IDs, predictions, and
+logs, but omits raw dataset text and trained weights. The final guide explains
+how to audit saved measurements or run a fresh GPU experiment.
+
+AI tools assisted with editing the report, and
+checking the analysis. The author executed the experiments in Google Colab.
