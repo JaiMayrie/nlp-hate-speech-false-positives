@@ -1,0 +1,49 @@
+{
+  "accessed": "2026-12-06",
+  "style_repository": "https://github.com/acl-org/acl-style-files",
+  "style_files": [
+    {
+      "name": "acl.sty",
+      "source_url": "https://github.com/acl-org/acl-style-files/blob/master/acl.sty",
+      "git_blob_sha": "d9b74d0e6d1ea7a41929ff30111a112e1d23f959",
+      "sha256": "19dfeddc2c0e448f3926a0bef048a9db3f3611b46265b760caabd7ada4f361de",
+      "unchanged_from_official_source": true
+    },
+    {
+      "name": "acl_natbib.bst",
+      "source_url": "https://github.com/acl-org/acl-style-files/blob/master/acl_natbib.bst",
+      "git_blob_sha": "086cb0bc745cf1120aef9c99aa295ccdba3e736c",
+      "sha256": "6fbb306202290f4b68e74ac1460a8b27398500cb6dfeb4492e74c457eae7cd1e",
+      "unchanged_from_official_source": true
+    }
+  ],
+  "source_files": {
+    "main.tex": {
+      "sha256": "af789205f91ff6688af4f26a3e1446cc3b1a69605aff83b087217e4c37e13c56",
+      "bytes": 20070
+    },
+    "references.bib": {
+      "sha256": "56e3edf8a68653b58f8fa93a2110b837617a6610971465d0c9ea484e4d65b65c",
+      "bytes": 2858
+    },
+    "make_figure.py": {
+      "sha256": "6b63ef206f5a8efcead6942cdabd7adb02607696901baf0b212106ed193350ce",
+      "bytes": 1987
+    },
+    "figures/hatecheck_tradeoff.pdf": {
+      "sha256": "f55031ee680ddf7354c92f5386906f406577a55488d833469fe98514cb135029",
+      "bytes": 12157
+    },
+    "README.md": {
+      "sha256": "db5433725288996bac8e873cf4799d776729a6a964b32c35e01d2e4c71fbddce",
+      "bytes": 2461
+    }
+  },
+  "build": {
+    "compiler": "Tectonic",
+    "document_option": "preprint",
+    "body_font_points": 11,
+    "page_count_including_references": 5,
+    "visual_review": "All five rendered pages inspected; no clipped text, overlapping elements, or unreadable tables."
+  }
+}
