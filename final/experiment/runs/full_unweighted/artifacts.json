@@ -1,0 +1,12 @@
+{
+  "hatecheck_categories.csv": "aaa83c97f1eda93335187952d3c806d46b1fc5368943fd93e3d5033c5ce35e5a",
+  "hatecheck_error_ids.csv": "5ac9ffcf91f47771e8288e343660daf77b3bcff6f014d91d6f7c6ef700804d9e",
+  "hatecheck_metrics.json": "73a23ff2bddb910a8078de59235a487d0ae8f4b31b5b3f55ef42b1748ffb5ef5",
+  "hatecheck_predictions.csv": "53193ea2decb3f5a3a71e731d207501c80a5da4856f0ed8b56794f559841b90d",
+  "run_config.json": "cd237916b2cc95d2b3ff0a552b908926fe4120510740e9b773635a4442749689",
+  "source_test_metrics.json": "083889ff5210b83cb0d34e07facc7d7ab8f53bea1ee7a8979708145fb2a37b4e",
+  "source_test_predictions.csv": "035308b9b20395e71e7e233732568cd9f75ad6c8ed657c359993bd7c74517f18",
+  "training_history.csv": "de1cc1943c0d78a57843563db6cd8374f9ced7c7f335275d99e4727fde52f445",
+  "validation_metrics.json": "b2d501aed35fe2240e1589060e67343cd50ee2caf1ea82129ad205e003f08dda",
+  "validation_predictions.csv": "d0f889bd21427f4ab73b89e9f97fb547b7106468518652c89ec29ab470af5b8f"
+}

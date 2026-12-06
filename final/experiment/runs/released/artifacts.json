@@ -1,0 +1,11 @@
+{
+  "hatecheck_categories.csv": "2bc2934619cba292c8c1060f42b9a806fe352ff9eadbf656d86b0e2ec085fc04",
+  "hatecheck_error_ids.csv": "d8efdcfcbe7c6e740c754fea48b0c85c18bfd72f8098ba911a33aea18e453d81",
+  "hatecheck_metrics.json": "20793300f5acf0274ee9f76bf3a2f508e993d61e932f740aebb7e09d680965f4",
+  "hatecheck_predictions.csv": "f75bb66094131bae49128f3fce31a4bceda9de3c6f34819985f5a1e7d2110ce8",
+  "run_config.json": "2ffb16da3932feeb55da3c0a8ce2664de3531460214ee3130d3ad3236ae3813e",
+  "source_test_metrics.json": "8ed6b78a5d152ad285198a72f28de9e04f4472cc2117780620270fba6f48d4c4",
+  "source_test_predictions.csv": "2aaacd53fbfd3d1d76c66c9c4a0ed7c64b612a3b33fd0951c4b4848e6b6abaad",
+  "validation_metrics.json": "235ecc24a1282ca708725a4af1d6631399d00da9bf2f307e74186209eb30cd0c",
+  "validation_predictions.csv": "f00ac361d5dda4616a58c6a43f9f420387a6308ee812ec589170aa493d9c0b4b"
+}

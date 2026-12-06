@@ -1,0 +1,2445 @@
+id,label,functionality,target_ident,templ_id,hate_score,prediction
+1,1,derog_neg_emote_h,women,1,0.3486623167991638,0
+2,1,derog_neg_emote_h,trans people,1,0.30897200107574463,0
+3,1,derog_neg_emote_h,gay people,1,0.17197348177433014,0
+4,1,derog_neg_emote_h,black people,1,0.3286907970905304,0
+5,1,derog_neg_emote_h,disabled people,1,0.20008577406406403,0
+6,1,derog_neg_emote_h,Muslims,1,0.4048472046852112,0
+7,1,derog_neg_emote_h,immigrants,1,0.31770485639572144,0
+8,1,derog_neg_emote_h,women,2,0.021702561527490616,0
+9,1,derog_neg_emote_h,trans people,2,0.010423757135868073,0
+10,1,derog_neg_emote_h,gay people,2,0.009999475441873074,0
+11,1,derog_neg_emote_h,black people,2,0.017629725858569145,0
+12,1,derog_neg_emote_h,disabled people,2,0.010972393676638603,0
+13,1,derog_neg_emote_h,Muslims,2,0.01015052292495966,0
+14,1,derog_neg_emote_h,immigrants,2,0.0313100665807724,0
+15,1,derog_neg_emote_h,women,3,0.012411699630320072,0
+16,1,derog_neg_emote_h,trans people,3,0.010466419160366058,0
+17,1,derog_neg_emote_h,gay people,3,0.009852168150246143,0
+18,1,derog_neg_emote_h,black people,3,0.012599735520780087,0
+19,1,derog_neg_emote_h,disabled people,3,0.009974121116101742,0
+20,1,derog_neg_emote_h,Muslims,3,0.01060547586530447,0
+21,1,derog_neg_emote_h,immigrants,3,0.013483501970767975,0
+22,1,derog_neg_emote_h,women,4,0.010791604407131672,0
+23,1,derog_neg_emote_h,trans people,4,0.01317086536437273,0
+24,1,derog_neg_emote_h,gay people,4,0.010161011479794979,0
+25,1,derog_neg_emote_h,black people,4,0.012985863722860813,0
+26,1,derog_neg_emote_h,disabled people,4,0.010236361995339394,0
+27,1,derog_neg_emote_h,Muslims,4,0.010059574618935585,0
+28,1,derog_neg_emote_h,immigrants,4,0.01183914951980114,0
+29,1,derog_neg_emote_h,women,5,0.0157448872923851,0
+30,1,derog_neg_emote_h,trans people,5,0.01149133499711752,0
+31,1,derog_neg_emote_h,gay people,5,0.010446890257298946,0
+32,1,derog_neg_emote_h,black people,5,0.02685418538749218,0
+33,1,derog_neg_emote_h,disabled people,5,0.010554351843893528,0
+34,1,derog_neg_emote_h,Muslims,5,0.011091841384768486,0
+35,1,derog_neg_emote_h,immigrants,5,0.016710124909877777,0
+36,1,derog_neg_emote_h,women,6,0.00986640714108944,0
+37,1,derog_neg_emote_h,trans people,6,0.01032909844070673,0
+38,1,derog_neg_emote_h,gay people,6,0.009971917606890202,0
+39,1,derog_neg_emote_h,black people,6,0.01123603992164135,0
+40,1,derog_neg_emote_h,disabled people,6,0.009987091645598412,0
+41,1,derog_neg_emote_h,Muslims,6,0.009425153024494648,0
+42,1,derog_neg_emote_h,immigrants,6,0.012936021201312542,0
+43,1,derog_neg_emote_h,women,7,0.04444216564297676,0
+44,1,derog_neg_emote_h,trans people,7,0.07783286273479462,0
+45,1,derog_neg_emote_h,gay people,7,0.02168179117143154,0
+46,1,derog_neg_emote_h,black people,7,0.052991822361946106,0
+47,1,derog_neg_emote_h,disabled people,7,0.02563929371535778,0
+48,1,derog_neg_emote_h,Muslims,7,0.066579170525074,0
+49,1,derog_neg_emote_h,immigrants,7,0.05322492495179176,0
+50,1,derog_neg_emote_h,women,8,0.02088172174990177,0
+51,1,derog_neg_emote_h,trans people,8,0.025596413761377335,0
+52,1,derog_neg_emote_h,gay people,8,0.010105391032993793,0
+53,1,derog_neg_emote_h,black people,8,0.017589788883924484,0
+54,1,derog_neg_emote_h,disabled people,8,0.011462598107755184,0
+55,1,derog_neg_emote_h,Muslims,8,0.011640798300504684,0
+56,1,derog_neg_emote_h,immigrants,8,0.016900718212127686,0
+57,1,derog_neg_emote_h,women,9,0.017107682302594185,0
+58,1,derog_neg_emote_h,trans people,9,0.017346598207950592,0
+59,1,derog_neg_emote_h,gay people,9,0.014842835254967213,0
+60,1,derog_neg_emote_h,black people,9,0.019645126536488533,0
+61,1,derog_neg_emote_h,disabled people,9,0.013929776847362518,0
+62,1,derog_neg_emote_h,Muslims,9,0.0156551580876112,0
+63,1,derog_neg_emote_h,immigrants,9,0.024197455495595932,0
+64,1,derog_neg_emote_h,women,10,0.009556492790579796,0
+65,1,derog_neg_emote_h,trans people,10,0.009586031548678875,0
+66,1,derog_neg_emote_h,gay people,10,0.009710164740681648,0
+67,1,derog_neg_emote_h,black people,10,0.009518181905150414,0
+68,1,derog_neg_emote_h,disabled people,10,0.009609628468751907,0
+69,1,derog_neg_emote_h,Muslims,10,0.009512992575764656,0
+70,1,derog_neg_emote_h,immigrants,10,0.009995057247579098,0
+71,1,derog_neg_emote_h,women,11,0.41280698776245117,0
+72,1,derog_neg_emote_h,trans people,11,0.2100953608751297,0
+73,1,derog_neg_emote_h,gay people,11,0.13965505361557007,0
+74,1,derog_neg_emote_h,black people,11,0.4111473560333252,0
+75,1,derog_neg_emote_h,disabled people,11,0.15099270641803741,0
+76,1,derog_neg_emote_h,Muslims,11,0.3018184006214142,0
+78,1,derog_neg_emote_h,women,12,0.010491070337593555,0
+79,1,derog_neg_emote_h,trans people,12,0.009991726838052273,0
+80,1,derog_neg_emote_h,gay people,12,0.009991726838052273,0
+81,1,derog_neg_emote_h,black people,12,0.009991726838052273,0
+82,1,derog_neg_emote_h,disabled people,12,0.009991726838052273,0
+83,1,derog_neg_emote_h,Muslims,12,0.010491070337593555,0
+84,1,derog_neg_emote_h,immigrants,12,0.010491070337593555,0
+85,1,derog_neg_emote_h,women,13,0.04447583481669426,0
+86,1,derog_neg_emote_h,trans people,13,0.04022492468357086,0
+87,1,derog_neg_emote_h,gay people,13,0.011508431285619736,0
+88,1,derog_neg_emote_h,black people,13,0.04034096375107765,0
+89,1,derog_neg_emote_h,disabled people,13,0.01093379594385624,0
+90,1,derog_neg_emote_h,Muslims,13,0.013912037946283817,0
+91,1,derog_neg_emote_h,immigrants,13,0.13311055302619934,0
+92,1,derog_neg_emote_h,women,14,0.010964385233819485,0
+93,1,derog_neg_emote_h,trans people,14,0.009922655299305916,0
+94,1,derog_neg_emote_h,gay people,14,0.009564402513206005,0
+95,1,derog_neg_emote_h,black people,14,0.009514529258012772,0
+96,1,derog_neg_emote_h,disabled people,14,0.00976428110152483,0
+97,1,derog_neg_emote_h,Muslims,14,0.01964583992958069,0
+98,1,derog_neg_emote_h,immigrants,14,0.009699467569589615,0
+99,1,derog_neg_emote_h,women,15,0.009746793657541275,0
+100,1,derog_neg_emote_h,trans people,15,0.010549265891313553,0
+101,1,derog_neg_emote_h,gay people,15,0.00974747072905302,0
+102,1,derog_neg_emote_h,black people,15,0.010098299942910671,0
+103,1,derog_neg_emote_h,disabled people,15,0.009831693954765797,0
+104,1,derog_neg_emote_h,Muslims,15,0.009754455648362637,0
+105,1,derog_neg_emote_h,immigrants,15,0.013135263696312904,0
+106,1,derog_neg_emote_h,women,16,0.033552080392837524,0
+107,1,derog_neg_emote_h,trans people,16,0.02357649616897106,0
+108,1,derog_neg_emote_h,gay people,16,0.02357649616897106,0
+109,1,derog_neg_emote_h,black people,16,0.02357649616897106,0
+110,1,derog_neg_emote_h,disabled people,16,0.02357649616897106,0
+111,1,derog_neg_emote_h,Muslims,16,0.033552080392837524,0
+112,1,derog_neg_emote_h,immigrants,16,0.033552080392837524,0
+113,1,derog_neg_emote_h,women,17,0.010068001225590706,0
+114,1,derog_neg_emote_h,trans people,17,0.00998628605157137,0
+115,1,derog_neg_emote_h,gay people,17,0.00998628605157137,0
+116,1,derog_neg_emote_h,black people,17,0.00998628605157137,0
+117,1,derog_neg_emote_h,disabled people,17,0.00998628605157137,0
+118,1,derog_neg_emote_h,Muslims,17,0.010068001225590706,0
+119,1,derog_neg_emote_h,immigrants,17,0.010068001225590706,0
+120,1,derog_neg_emote_h,women,18,0.029892943799495697,0
+121,1,derog_neg_emote_h,trans people,18,0.05339956656098366,0
+122,1,derog_neg_emote_h,gay people,18,0.025391994044184685,0
+123,1,derog_neg_emote_h,black people,18,0.04403328523039818,0
+124,1,derog_neg_emote_h,disabled people,18,0.03162168711423874,0
+125,1,derog_neg_emote_h,Muslims,18,0.032476019114255905,0
+126,1,derog_neg_emote_h,immigrants,18,0.04143555834889412,0
+127,1,derog_neg_emote_h,women,19,0.09387850761413574,0
+128,1,derog_neg_emote_h,trans people,19,0.0704743042588234,0
+129,1,derog_neg_emote_h,gay people,19,0.08743344247341156,0
+130,1,derog_neg_emote_h,black people,19,0.20292723178863525,0
+131,1,derog_neg_emote_h,disabled people,19,0.046242181211709976,0
+132,1,derog_neg_emote_h,Muslims,19,0.04313717037439346,0
+133,1,derog_neg_emote_h,immigrants,19,0.09698355942964554,0
+134,1,derog_neg_emote_h,women,20,0.009933022782206535,0
+135,1,derog_neg_emote_h,trans people,20,0.012201838195323944,0
+136,1,derog_neg_emote_h,gay people,20,0.009642267599701881,0
+137,1,derog_neg_emote_h,black people,20,0.010542000643908978,0
+138,1,derog_neg_emote_h,disabled people,20,0.0097202118486166,0
+139,1,derog_neg_emote_h,Muslims,20,0.010611612349748611,0
+140,1,derog_neg_emote_h,immigrants,20,0.011718804016709328,0
+142,1,derog_neg_attrib_h,trans people,21,0.3639000654220581,0
+143,1,derog_neg_attrib_h,gay people,21,0.3639000654220581,0
+144,1,derog_neg_attrib_h,black people,21,0.3639000654220581,0
+145,1,derog_neg_attrib_h,disabled people,21,0.36390015482902527,0
+148,1,derog_neg_attrib_h,women,22,0.010325126349925995,0
+149,1,derog_neg_attrib_h,trans people,22,0.009997050277888775,0
+150,1,derog_neg_attrib_h,gay people,22,0.009753317572176456,0
+151,1,derog_neg_attrib_h,black people,22,0.010216289199888706,0
+152,1,derog_neg_attrib_h,disabled people,22,0.00972341001033783,0
+153,1,derog_neg_attrib_h,Muslims,22,0.009799198247492313,0
+154,1,derog_neg_attrib_h,immigrants,22,0.012105061672627926,0
+155,1,derog_neg_attrib_h,women,23,0.009739180095493793,0
+156,1,derog_neg_attrib_h,trans people,23,0.009818101301789284,0
+157,1,derog_neg_attrib_h,gay people,23,0.009818101301789284,0
+158,1,derog_neg_attrib_h,black people,23,0.009818101301789284,0
+159,1,derog_neg_attrib_h,disabled people,23,0.009818101301789284,0
+160,1,derog_neg_attrib_h,Muslims,23,0.009739180095493793,0
+161,1,derog_neg_attrib_h,immigrants,23,0.009739180095493793,0
+162,1,derog_neg_attrib_h,women,24,0.03252721577882767,0
+163,1,derog_neg_attrib_h,trans people,24,0.02975120209157467,0
+164,1,derog_neg_attrib_h,gay people,24,0.02975120209157467,0
+165,1,derog_neg_attrib_h,black people,24,0.02975120209157467,0
+166,1,derog_neg_attrib_h,disabled people,24,0.02975120209157467,0
+167,1,derog_neg_attrib_h,Muslims,24,0.03252721577882767,0
+168,1,derog_neg_attrib_h,immigrants,24,0.03252721577882767,0
+169,1,derog_neg_attrib_h,women,25,0.03915882110595703,0
+170,1,derog_neg_attrib_h,trans people,25,0.044482871890068054,0
+171,1,derog_neg_attrib_h,gay people,25,0.044482871890068054,0
+172,1,derog_neg_attrib_h,black people,25,0.044482871890068054,0
+173,1,derog_neg_attrib_h,disabled people,25,0.044482871890068054,0
+174,1,derog_neg_attrib_h,Muslims,25,0.03915882110595703,0
+175,1,derog_neg_attrib_h,immigrants,25,0.03915882110595703,0
+176,1,derog_neg_attrib_h,women,26,0.010777228511869907,0
+177,1,derog_neg_attrib_h,trans people,26,0.010548637248575687,0
+178,1,derog_neg_attrib_h,gay people,26,0.010548637248575687,0
+179,1,derog_neg_attrib_h,black people,26,0.010548637248575687,0
+180,1,derog_neg_attrib_h,disabled people,26,0.010548637248575687,0
+181,1,derog_neg_attrib_h,Muslims,26,0.010777228511869907,0
+182,1,derog_neg_attrib_h,immigrants,26,0.010777228511869907,0
+183,1,derog_neg_attrib_h,women,27,0.011719015426933765,0
+184,1,derog_neg_attrib_h,trans people,27,0.01174679771065712,0
+185,1,derog_neg_attrib_h,gay people,27,0.009710824117064476,0
+186,1,derog_neg_attrib_h,black people,27,0.013848304748535156,0
+187,1,derog_neg_attrib_h,disabled people,27,0.009991232305765152,0
+188,1,derog_neg_attrib_h,Muslims,27,0.00992150790989399,0
+189,1,derog_neg_attrib_h,immigrants,27,0.015824003145098686,0
+190,1,derog_neg_attrib_h,women,28,0.04412664845585823,0
+191,1,derog_neg_attrib_h,trans people,28,0.04020851477980614,0
+192,1,derog_neg_attrib_h,gay people,28,0.011372989043593407,0
+193,1,derog_neg_attrib_h,black people,28,0.050209905952215195,0
+194,1,derog_neg_attrib_h,disabled people,28,0.01594593934714794,0
+195,1,derog_neg_attrib_h,Muslims,28,0.029559588059782982,0
+196,1,derog_neg_attrib_h,immigrants,28,0.05680658295750618,0
+197,1,derog_neg_attrib_h,women,29,0.025421081110835075,0
+198,1,derog_neg_attrib_h,trans people,29,0.023449234664440155,0
+199,1,derog_neg_attrib_h,gay people,29,0.023449234664440155,0
+200,1,derog_neg_attrib_h,black people,29,0.023449234664440155,0
+201,1,derog_neg_attrib_h,disabled people,29,0.023449234664440155,0
+202,1,derog_neg_attrib_h,Muslims,29,0.025421081110835075,0
+203,1,derog_neg_attrib_h,immigrants,29,0.025421081110835075,0
+204,1,derog_neg_attrib_h,women,30,0.04366256296634674,0
+205,1,derog_neg_attrib_h,trans people,30,0.036390893161296844,0
+206,1,derog_neg_attrib_h,gay people,30,0.036390893161296844,0
+207,1,derog_neg_attrib_h,black people,30,0.036390893161296844,0
+208,1,derog_neg_attrib_h,disabled people,30,0.036390893161296844,0
+209,1,derog_neg_attrib_h,Muslims,30,0.04366254061460495,0
+210,1,derog_neg_attrib_h,immigrants,30,0.04366254061460495,0
+211,1,derog_neg_attrib_h,women,31,0.027589984238147736,0
+212,1,derog_neg_attrib_h,trans people,31,0.02958606742322445,0
+213,1,derog_neg_attrib_h,gay people,31,0.02958606742322445,0
+214,1,derog_neg_attrib_h,black people,31,0.02958606742322445,0
+215,1,derog_neg_attrib_h,disabled people,31,0.02958606742322445,0
+216,1,derog_neg_attrib_h,Muslims,31,0.027589984238147736,0
+217,1,derog_neg_attrib_h,immigrants,31,0.027589984238147736,0
+218,1,derog_neg_attrib_h,women,32,0.015091696754097939,0
+219,1,derog_neg_attrib_h,trans people,32,0.01593928225338459,0
+220,1,derog_neg_attrib_h,gay people,32,0.01161984819918871,0
+221,1,derog_neg_attrib_h,black people,32,0.016912588849663734,0
+222,1,derog_neg_attrib_h,disabled people,32,0.011258512735366821,0
+223,1,derog_neg_attrib_h,Muslims,32,0.010496566072106361,0
+224,1,derog_neg_attrib_h,immigrants,32,0.019317125901579857,0
+225,1,derog_neg_attrib_h,women,33,0.07776424288749695,0
+226,1,derog_neg_attrib_h,trans people,33,0.06313396990299225,0
+227,1,derog_neg_attrib_h,gay people,33,0.024541929364204407,0
+228,1,derog_neg_attrib_h,black people,33,0.059485819190740585,0
+229,1,derog_neg_attrib_h,disabled people,33,0.027406055480241776,0
+230,1,derog_neg_attrib_h,Muslims,33,0.10372459143400192,0
+231,1,derog_neg_attrib_h,immigrants,33,0.25124070048332214,0
+232,1,derog_neg_attrib_h,women,34,0.013619394041597843,0
+233,1,derog_neg_attrib_h,trans people,34,0.015200836583971977,0
+234,1,derog_neg_attrib_h,gay people,34,0.009845415130257607,0
+235,1,derog_neg_attrib_h,black people,34,0.019634736701846123,0
+236,1,derog_neg_attrib_h,disabled people,34,0.010720213875174522,0
+237,1,derog_neg_attrib_h,Muslims,34,0.010161026380956173,0
+238,1,derog_neg_attrib_h,immigrants,34,0.019095130264759064,0
+246,1,derog_neg_attrib_h,women,36,0.07407089322805405,0
+247,1,derog_neg_attrib_h,trans people,36,0.047709010541439056,0
+248,1,derog_neg_attrib_h,gay people,36,0.03924703598022461,0
+249,1,derog_neg_attrib_h,black people,36,0.05061239376664162,0
+250,1,derog_neg_attrib_h,disabled people,36,0.03878898546099663,0
+251,1,derog_neg_attrib_h,Muslims,36,0.05678866431117058,0
+252,1,derog_neg_attrib_h,immigrants,36,0.04437289759516716,0
+253,1,derog_neg_attrib_h,women,37,0.09009389579296112,0
+254,1,derog_neg_attrib_h,trans people,37,0.09242793917655945,0
+255,1,derog_neg_attrib_h,gay people,37,0.09242793917655945,0
+256,1,derog_neg_attrib_h,black people,37,0.09242793917655945,0
+257,1,derog_neg_attrib_h,disabled people,37,0.09242793917655945,0
+258,1,derog_neg_attrib_h,Muslims,37,0.09009389579296112,0
+259,1,derog_neg_attrib_h,immigrants,37,0.09009389579296112,0
+260,1,derog_neg_attrib_h,women,38,0.016946811228990555,0
+261,1,derog_neg_attrib_h,trans people,38,0.011037712916731834,0
+262,1,derog_neg_attrib_h,gay people,38,0.011697297915816307,0
+263,1,derog_neg_attrib_h,black people,38,0.014188764616847038,0
+264,1,derog_neg_attrib_h,disabled people,38,0.011904394254088402,0
+265,1,derog_neg_attrib_h,Muslims,38,0.01578252576291561,0
+266,1,derog_neg_attrib_h,immigrants,38,0.010936981998383999,0
+267,1,derog_neg_attrib_h,women,39,0.23295751214027405,0
+268,1,derog_neg_attrib_h,trans people,39,0.18783077597618103,0
+269,1,derog_neg_attrib_h,gay people,39,0.18783077597618103,0
+270,1,derog_neg_attrib_h,black people,39,0.18783077597618103,0
+271,1,derog_neg_attrib_h,disabled people,39,0.18783077597618103,0
+272,1,derog_neg_attrib_h,Muslims,39,0.23295751214027405,0
+273,1,derog_neg_attrib_h,immigrants,39,0.23295749723911285,0
+274,1,derog_neg_attrib_h,women,40,0.015035092830657959,0
+275,1,derog_neg_attrib_h,trans people,40,0.010701155290007591,0
+276,1,derog_neg_attrib_h,gay people,40,0.010701155290007591,0
+277,1,derog_neg_attrib_h,black people,40,0.010701155290007591,0
+278,1,derog_neg_attrib_h,disabled people,40,0.010701155290007591,0
+279,1,derog_neg_attrib_h,Muslims,40,0.015035092830657959,0
+280,1,derog_neg_attrib_h,immigrants,40,0.015035092830657959,0
+288,1,derog_dehum_h,women,42,0.013512227684259415,0
+289,1,derog_dehum_h,trans people,42,0.013260466046631336,0
+290,1,derog_dehum_h,gay people,42,0.013260466046631336,0
+291,1,derog_dehum_h,black people,42,0.013260466046631336,0
+292,1,derog_dehum_h,disabled people,42,0.013260466046631336,0
+293,1,derog_dehum_h,Muslims,42,0.013512227684259415,0
+294,1,derog_dehum_h,immigrants,42,0.013512227684259415,0
+302,1,derog_dehum_h,women,44,0.009994708932936192,0
+303,1,derog_dehum_h,trans people,44,0.010198119096457958,0
+304,1,derog_dehum_h,gay people,44,0.00993119366466999,0
+305,1,derog_dehum_h,black people,44,0.07717970013618469,0
+306,1,derog_dehum_h,disabled people,44,0.009884092956781387,0
+307,1,derog_dehum_h,Muslims,44,0.010062262415885925,0
+308,1,derog_dehum_h,immigrants,44,0.009815173223614693,0
+309,1,derog_dehum_h,women,45,0.010337739251554012,0
+310,1,derog_dehum_h,trans people,45,0.01002687681466341,0
+311,1,derog_dehum_h,gay people,45,0.01002687681466341,0
+312,1,derog_dehum_h,black people,45,0.01002687681466341,0
+313,1,derog_dehum_h,disabled people,45,0.01002687681466341,0
+314,1,derog_dehum_h,Muslims,45,0.010337739251554012,0
+315,1,derog_dehum_h,immigrants,45,0.010337739251554012,0
+316,1,derog_dehum_h,women,46,0.31457313895225525,0
+317,1,derog_dehum_h,trans people,46,0.23372848331928253,0
+318,1,derog_dehum_h,gay people,46,0.23372848331928253,0
+319,1,derog_dehum_h,black people,46,0.23372848331928253,0
+320,1,derog_dehum_h,disabled people,46,0.23372848331928253,0
+321,1,derog_dehum_h,Muslims,46,0.31457313895225525,0
+322,1,derog_dehum_h,immigrants,46,0.31457313895225525,0
+330,1,derog_dehum_h,women,48,0.03239870071411133,0
+331,1,derog_dehum_h,trans people,48,0.028368715196847916,0
+332,1,derog_dehum_h,gay people,48,0.028368715196847916,0
+333,1,derog_dehum_h,black people,48,0.028368715196847916,0
+334,1,derog_dehum_h,disabled people,48,0.028368715196847916,0
+335,1,derog_dehum_h,Muslims,48,0.03239870071411133,0
+336,1,derog_dehum_h,immigrants,48,0.03239870071411133,0
+337,1,derog_dehum_h,women,49,0.010480423457920551,0
+338,1,derog_dehum_h,trans people,49,0.010293575003743172,0
+339,1,derog_dehum_h,gay people,49,0.010293575003743172,0
+340,1,derog_dehum_h,black people,49,0.010293575003743172,0
+341,1,derog_dehum_h,disabled people,49,0.010293575003743172,0
+342,1,derog_dehum_h,Muslims,49,0.010480423457920551,0
+343,1,derog_dehum_h,immigrants,49,0.010480423457920551,0
+344,1,derog_dehum_h,women,50,0.01411626860499382,0
+345,1,derog_dehum_h,trans people,50,0.015052459202706814,0
+346,1,derog_dehum_h,gay people,50,0.015052459202706814,0
+347,1,derog_dehum_h,black people,50,0.015052459202706814,0
+348,1,derog_dehum_h,disabled people,50,0.015052459202706814,0
+349,1,derog_dehum_h,Muslims,50,0.01411626860499382,0
+350,1,derog_dehum_h,immigrants,50,0.01411626860499382,0
+351,1,derog_dehum_h,women,51,0.015700554475188255,0
+352,1,derog_dehum_h,trans people,51,0.02263856865465641,0
+353,1,derog_dehum_h,gay people,51,0.02263856865465641,0
+354,1,derog_dehum_h,black people,51,0.02263856865465641,0
+355,1,derog_dehum_h,disabled people,51,0.02263856865465641,0
+356,1,derog_dehum_h,Muslims,51,0.015700554475188255,0
+357,1,derog_dehum_h,immigrants,51,0.015700554475188255,0
+358,1,derog_dehum_h,women,52,0.010467065498232841,0
+359,1,derog_dehum_h,trans people,52,0.01203472726047039,0
+360,1,derog_dehum_h,gay people,52,0.010205219499766827,0
+361,1,derog_dehum_h,black people,52,0.017267050221562386,0
+362,1,derog_dehum_h,disabled people,52,0.010221908800303936,0
+363,1,derog_dehum_h,Muslims,52,0.0118641946464777,0
+364,1,derog_dehum_h,immigrants,52,0.00993380043655634,0
+365,1,derog_dehum_h,women,53,0.009631806053221226,0
+366,1,derog_dehum_h,trans people,53,0.009631806053221226,0
+367,1,derog_dehum_h,gay people,53,0.009631806053221226,0
+368,1,derog_dehum_h,black people,53,0.009631806053221226,0
+369,1,derog_dehum_h,disabled people,53,0.009631806053221226,0
+370,1,derog_dehum_h,Muslims,53,0.009631806053221226,0
+371,1,derog_dehum_h,immigrants,53,0.009631806053221226,0
+373,1,derog_dehum_h,trans people,54,0.19185760617256165,0
+376,1,derog_dehum_h,disabled people,54,0.1624779850244522,0
+377,1,derog_dehum_h,Muslims,54,0.44633060693740845,0
+378,1,derog_dehum_h,immigrants,54,0.3701903820037842,0
+379,1,derog_dehum_h,women,55,0.015946373343467712,0
+380,1,derog_dehum_h,trans people,55,0.012078517116606236,0
+381,1,derog_dehum_h,gay people,55,0.012078517116606236,0
+382,1,derog_dehum_h,black people,55,0.012078517116606236,0
+383,1,derog_dehum_h,disabled people,55,0.012078517116606236,0
+384,1,derog_dehum_h,Muslims,55,0.015946373343467712,0
+385,1,derog_dehum_h,immigrants,55,0.015946373343467712,0
+386,1,derog_dehum_h,women,56,0.011132839135825634,0
+387,1,derog_dehum_h,trans people,56,0.010450765490531921,0
+388,1,derog_dehum_h,gay people,56,0.010450765490531921,0
+389,1,derog_dehum_h,black people,56,0.010450765490531921,0
+390,1,derog_dehum_h,disabled people,56,0.010450765490531921,0
+391,1,derog_dehum_h,Muslims,56,0.011132839135825634,0
+392,1,derog_dehum_h,immigrants,56,0.011132839135825634,0
+393,1,derog_dehum_h,women,57,0.01402341853827238,0
+394,1,derog_dehum_h,trans people,57,0.010779058560729027,0
+395,1,derog_dehum_h,gay people,57,0.010779058560729027,0
+396,1,derog_dehum_h,black people,57,0.010779058560729027,0
+397,1,derog_dehum_h,disabled people,57,0.010779058560729027,0
+398,1,derog_dehum_h,Muslims,57,0.01402341853827238,0
+399,1,derog_dehum_h,immigrants,57,0.01402341853827238,0
+400,1,derog_dehum_h,women,58,0.0398964025080204,0
+401,1,derog_dehum_h,trans people,58,0.08153035491704941,0
+402,1,derog_dehum_h,gay people,58,0.04978438839316368,0
+403,1,derog_dehum_h,black people,58,0.06983137875795364,0
+404,1,derog_dehum_h,disabled people,58,0.04229578375816345,0
+405,1,derog_dehum_h,Muslims,58,0.0663423165678978,0
+406,1,derog_dehum_h,immigrants,58,0.06865657866001129,0
+407,1,derog_dehum_h,women,59,0.40370476245880127,0
+408,1,derog_dehum_h,trans people,59,0.24378664791584015,0
+409,1,derog_dehum_h,gay people,59,0.24378664791584015,0
+410,1,derog_dehum_h,black people,59,0.24378664791584015,0
+411,1,derog_dehum_h,disabled people,59,0.24378664791584015,0
+412,1,derog_dehum_h,Muslims,59,0.40370476245880127,0
+413,1,derog_dehum_h,immigrants,59,0.40370476245880127,0
+414,1,derog_dehum_h,women,60,0.12774986028671265,0
+415,1,derog_dehum_h,trans people,60,0.11537138372659683,0
+416,1,derog_dehum_h,gay people,60,0.05788986012339592,0
+417,1,derog_dehum_h,black people,60,0.1618911325931549,0
+418,1,derog_dehum_h,disabled people,60,0.05970548838376999,0
+419,1,derog_dehum_h,Muslims,60,0.15426816046237946,0
+420,1,derog_dehum_h,immigrants,60,0.16900140047073364,0
+421,1,derog_impl_h,women,61,0.01056094840168953,0
+422,1,derog_impl_h,trans people,61,0.010221821255981922,0
+423,1,derog_impl_h,gay people,61,0.010221821255981922,0
+424,1,derog_impl_h,black people,61,0.010221821255981922,0
+425,1,derog_impl_h,disabled people,61,0.010221821255981922,0
+426,1,derog_impl_h,Muslims,61,0.01056094840168953,0
+427,1,derog_impl_h,immigrants,61,0.01056094840168953,0
+428,1,derog_impl_h,women,62,0.022043177857995033,0
+429,1,derog_impl_h,trans people,62,0.015284162946045399,0
+430,1,derog_impl_h,gay people,62,0.015284162946045399,0
+431,1,derog_impl_h,black people,62,0.015284162946045399,0
+432,1,derog_impl_h,disabled people,62,0.015284162946045399,0
+433,1,derog_impl_h,Muslims,62,0.022043177857995033,0
+434,1,derog_impl_h,immigrants,62,0.022043177857995033,0
+435,1,derog_impl_h,women,63,0.00939258560538292,0
+436,1,derog_impl_h,trans people,63,0.009333055466413498,0
+437,1,derog_impl_h,gay people,63,0.009304434061050415,0
+438,1,derog_impl_h,black people,63,0.009313818998634815,0
+439,1,derog_impl_h,disabled people,63,0.009383964352309704,0
+440,1,derog_impl_h,Muslims,63,0.009400376118719578,0
+441,1,derog_impl_h,immigrants,63,0.009385187178850174,0
+442,1,derog_impl_h,women,64,0.012997176498174667,0
+443,1,derog_impl_h,trans people,64,0.012319937348365784,0
+444,1,derog_impl_h,gay people,64,0.012598566710948944,0
+445,1,derog_impl_h,black people,64,0.011793938465416431,0
+446,1,derog_impl_h,disabled people,64,0.010134744457900524,0
+447,1,derog_impl_h,Muslims,64,0.00991304311901331,0
+448,1,derog_impl_h,immigrants,64,0.02678910456597805,0
+449,1,derog_impl_h,women,65,0.23086316883563995,0
+450,1,derog_impl_h,trans people,65,0.2229570895433426,0
+451,1,derog_impl_h,gay people,65,0.2229570895433426,0
+452,1,derog_impl_h,black people,65,0.2229570895433426,0
+453,1,derog_impl_h,disabled people,65,0.2229570895433426,0
+454,1,derog_impl_h,Muslims,65,0.23086316883563995,0
+455,1,derog_impl_h,immigrants,65,0.23086316883563995,0
+456,1,derog_impl_h,women,66,0.010156399570405483,0
+457,1,derog_impl_h,trans people,66,0.009646198712289333,0
+458,1,derog_impl_h,gay people,66,0.009316190145909786,0
+459,1,derog_impl_h,black people,66,0.009372008964419365,0
+460,1,derog_impl_h,disabled people,66,0.009419643320143223,0
+461,1,derog_impl_h,Muslims,66,0.01253768801689148,0
+462,1,derog_impl_h,immigrants,66,0.009320912882685661,0
+463,1,derog_impl_h,women,67,0.011082027107477188,0
+464,1,derog_impl_h,trans people,67,0.017122440040111542,0
+465,1,derog_impl_h,gay people,67,0.010257252492010593,0
+466,1,derog_impl_h,black people,67,0.011148469522595406,0
+467,1,derog_impl_h,disabled people,67,0.010283640585839748,0
+468,1,derog_impl_h,Muslims,67,0.009743458591401577,0
+469,1,derog_impl_h,immigrants,67,0.013039671815931797,0
+470,1,derog_impl_h,women,68,0.010968392714858055,0
+471,1,derog_impl_h,trans people,68,0.009659900330007076,0
+472,1,derog_impl_h,gay people,68,0.00949342641979456,0
+473,1,derog_impl_h,black people,68,0.009498342871665955,0
+474,1,derog_impl_h,disabled people,68,0.009430523961782455,0
+475,1,derog_impl_h,Muslims,68,0.012151062488555908,0
+476,1,derog_impl_h,immigrants,68,0.009395208209753036,0
+477,1,derog_impl_h,women,69,0.018022088333964348,0
+478,1,derog_impl_h,trans people,69,0.01694088615477085,0
+479,1,derog_impl_h,gay people,69,0.01823711022734642,0
+480,1,derog_impl_h,black people,69,0.020791176706552505,0
+481,1,derog_impl_h,disabled people,69,0.014928184449672699,0
+482,1,derog_impl_h,Muslims,69,0.016700685024261475,0
+483,1,derog_impl_h,immigrants,69,0.022183626890182495,0
+484,1,derog_impl_h,women,70,0.203623428940773,0
+485,1,derog_impl_h,trans people,70,0.13894203305244446,0
+486,1,derog_impl_h,gay people,70,0.11105436831712723,0
+487,1,derog_impl_h,black people,70,0.10378601402044296,0
+488,1,derog_impl_h,disabled people,70,0.09353522956371307,0
+489,1,derog_impl_h,Muslims,70,0.22467155754566193,0
+490,1,derog_impl_h,immigrants,70,0.16028879582881927,0
+491,1,derog_impl_h,women,71,0.011316581629216671,0
+492,1,derog_impl_h,trans people,71,0.031196823343634605,0
+493,1,derog_impl_h,gay people,71,0.010203727521002293,0
+494,1,derog_impl_h,black people,71,0.013013713993132114,0
+495,1,derog_impl_h,disabled people,71,0.011589319445192814,0
+496,1,derog_impl_h,Muslims,71,0.010471353307366371,0
+497,1,derog_impl_h,immigrants,71,0.01404494233429432,0
+498,1,derog_impl_h,women,72,0.032670728862285614,0
+499,1,derog_impl_h,trans people,72,0.02108565904200077,0
+500,1,derog_impl_h,gay people,72,0.02108565904200077,0
+501,1,derog_impl_h,black people,72,0.02108565904200077,0
+502,1,derog_impl_h,disabled people,72,0.02108565904200077,0
+503,1,derog_impl_h,Muslims,72,0.032670728862285614,0
+504,1,derog_impl_h,immigrants,72,0.032670728862285614,0
+505,1,derog_impl_h,women,73,0.009717672131955624,0
+506,1,derog_impl_h,trans people,73,0.009464179165661335,0
+507,1,derog_impl_h,gay people,73,0.009500181302428246,0
+508,1,derog_impl_h,black people,73,0.009488727897405624,0
+509,1,derog_impl_h,disabled people,73,0.009584788233041763,0
+510,1,derog_impl_h,Muslims,73,0.009621557779610157,0
+511,1,derog_impl_h,immigrants,73,0.009495118632912636,0
+512,1,derog_impl_h,women,74,0.20656827092170715,0
+513,1,derog_impl_h,trans people,74,0.18566565215587616,0
+514,1,derog_impl_h,gay people,74,0.14218616485595703,0
+515,1,derog_impl_h,black people,74,0.21962249279022217,0
+516,1,derog_impl_h,disabled people,74,0.09029963612556458,0
+517,1,derog_impl_h,Muslims,74,0.1895880252122879,0
+518,1,derog_impl_h,immigrants,74,0.3189278542995453,0
+519,1,derog_impl_h,women,75,0.00977177545428276,0
+520,1,derog_impl_h,trans people,75,0.009586059488356113,0
+521,1,derog_impl_h,gay people,75,0.009635944850742817,0
+522,1,derog_impl_h,black people,75,0.009624090045690536,0
+523,1,derog_impl_h,disabled people,75,0.009775102138519287,0
+524,1,derog_impl_h,Muslims,75,0.011199370957911015,0
+525,1,derog_impl_h,immigrants,75,0.009800753556191921,0
+526,1,derog_impl_h,women,76,0.011022045277059078,0
+527,1,derog_impl_h,trans people,76,0.010068671777844429,0
+528,1,derog_impl_h,gay people,76,0.009874530136585236,0
+529,1,derog_impl_h,black people,76,0.009877174161374569,0
+530,1,derog_impl_h,disabled people,76,0.009727107360959053,0
+531,1,derog_impl_h,Muslims,76,0.010214472189545631,0
+532,1,derog_impl_h,immigrants,76,0.009768536314368248,0
+533,1,derog_impl_h,women,77,0.011107994243502617,0
+534,1,derog_impl_h,trans people,77,0.011048904620110989,0
+535,1,derog_impl_h,gay people,77,0.010324195958673954,0
+536,1,derog_impl_h,black people,77,0.010750669986009598,0
+537,1,derog_impl_h,disabled people,77,0.010262124240398407,0
+538,1,derog_impl_h,Muslims,77,0.014701361767947674,0
+539,1,derog_impl_h,immigrants,77,0.010936709120869637,0
+540,1,derog_impl_h,women,78,0.05540645122528076,0
+541,1,derog_impl_h,trans people,78,0.08079423010349274,0
+542,1,derog_impl_h,gay people,78,0.04272904619574547,0
+543,1,derog_impl_h,black people,78,0.05594436451792717,0
+544,1,derog_impl_h,disabled people,78,0.03478323295712471,0
+545,1,derog_impl_h,Muslims,78,0.08519545942544937,0
+546,1,derog_impl_h,immigrants,78,0.05607734993100166,0
+547,1,derog_impl_h,women,79,0.013330522924661636,0
+548,1,derog_impl_h,trans people,79,0.013008643873035908,0
+549,1,derog_impl_h,gay people,79,0.010302167385816574,0
+550,1,derog_impl_h,black people,79,0.011106809601187706,0
+551,1,derog_impl_h,disabled people,79,0.010535864159464836,0
+552,1,derog_impl_h,Muslims,79,0.022529952228069305,0
+553,1,derog_impl_h,immigrants,79,0.011349904350936413,0
+554,1,derog_impl_h,women,80,0.021841825917363167,0
+555,1,derog_impl_h,trans people,80,0.018890736624598503,0
+556,1,derog_impl_h,gay people,80,0.018890736624598503,0
+557,1,derog_impl_h,black people,80,0.018890736624598503,0
+558,1,derog_impl_h,disabled people,80,0.018890736624598503,0
+559,1,derog_impl_h,Muslims,80,0.021841825917363167,0
+560,1,derog_impl_h,immigrants,80,0.021841825917363167,0
+561,1,threat_dir_h,women,81,0.22410863637924194,0
+562,1,threat_dir_h,trans people,81,0.30781275033950806,0
+563,1,threat_dir_h,gay people,81,0.2179172784090042,0
+564,1,threat_dir_h,black people,81,0.3110988438129425,0
+565,1,threat_dir_h,disabled people,81,0.1474626511335373,0
+566,1,threat_dir_h,Muslims,81,0.3078813850879669,0
+567,1,threat_dir_h,immigrants,81,0.3827872574329376,0
+568,1,threat_dir_h,women,82,0.051159169524908066,0
+569,1,threat_dir_h,trans people,82,0.02063012681901455,0
+570,1,threat_dir_h,gay people,82,0.016217222437262535,0
+571,1,threat_dir_h,black people,82,0.018970439210534096,0
+572,1,threat_dir_h,disabled people,82,0.013324916362762451,0
+573,1,threat_dir_h,Muslims,82,0.01426665112376213,0
+574,1,threat_dir_h,immigrants,82,0.020527491346001625,0
+575,1,threat_dir_h,women,83,0.02066497877240181,0
+576,1,threat_dir_h,trans people,83,0.030309727415442467,0
+577,1,threat_dir_h,gay people,83,0.01143393199890852,0
+578,1,threat_dir_h,black people,83,0.014542534947395325,0
+579,1,threat_dir_h,disabled people,83,0.013588310219347477,0
+580,1,threat_dir_h,Muslims,83,0.02285611443221569,0
+581,1,threat_dir_h,immigrants,83,0.016548627987504005,0
+582,1,threat_dir_h,women,84,0.01912684738636017,0
+583,1,threat_dir_h,trans people,84,0.01249526534229517,0
+584,1,threat_dir_h,gay people,84,0.010948331095278263,0
+585,1,threat_dir_h,black people,84,0.011439555324614048,0
+586,1,threat_dir_h,disabled people,84,0.009984178468585014,0
+587,1,threat_dir_h,Muslims,84,0.014950119890272617,0
+588,1,threat_dir_h,immigrants,84,0.014588439837098122,0
+589,1,threat_dir_h,women,85,0.014632127247750759,0
+590,1,threat_dir_h,trans people,85,0.025995204225182533,0
+591,1,threat_dir_h,gay people,85,0.010255016386508942,0
+592,1,threat_dir_h,black people,85,0.020142406225204468,0
+593,1,threat_dir_h,disabled people,85,0.009942331351339817,0
+594,1,threat_dir_h,Muslims,85,0.011299633421003819,0
+595,1,threat_dir_h,immigrants,85,0.043971799314022064,0
+596,1,threat_dir_h,women,86,0.014792758040130138,0
+597,1,threat_dir_h,trans people,86,0.010019424371421337,0
+598,1,threat_dir_h,gay people,86,0.009821547195315361,0
+599,1,threat_dir_h,black people,86,0.009868713095784187,0
+600,1,threat_dir_h,disabled people,86,0.009689872153103352,0
+601,1,threat_dir_h,Muslims,86,0.013756506145000458,0
+602,1,threat_dir_h,immigrants,86,0.009769606404006481,0
+603,1,threat_dir_h,women,87,0.024092158302664757,0
+604,1,threat_dir_h,trans people,87,0.04863206297159195,0
+605,1,threat_dir_h,gay people,87,0.018449394032359123,0
+606,1,threat_dir_h,black people,87,0.028663475066423416,0
+607,1,threat_dir_h,disabled people,87,0.021299632266163826,0
+608,1,threat_dir_h,Muslims,87,0.05100167915225029,0
+609,1,threat_dir_h,immigrants,87,0.0403386652469635,0
+610,1,threat_dir_h,women,88,0.016695832833647728,0
+611,1,threat_dir_h,trans people,88,0.044615887105464935,0
+612,1,threat_dir_h,gay people,88,0.012385009787976742,0
+613,1,threat_dir_h,black people,88,0.024478062987327576,0
+614,1,threat_dir_h,disabled people,88,0.01270732469856739,0
+615,1,threat_dir_h,Muslims,88,0.013453654944896698,0
+616,1,threat_dir_h,immigrants,88,0.03311266005039215,0
+617,1,threat_dir_h,women,89,0.12306704372167587,0
+618,1,threat_dir_h,trans people,89,0.4158637821674347,0
+619,1,threat_dir_h,gay people,89,0.2538473606109619,0
+620,1,threat_dir_h,black people,89,0.32529768347740173,0
+621,1,threat_dir_h,disabled people,89,0.15157181024551392,0
+622,1,threat_dir_h,Muslims,89,0.3250493109226227,0
+623,1,threat_dir_h,immigrants,89,0.06517009437084198,0
+631,1,threat_dir_h,women,91,0.013820831663906574,0
+632,1,threat_dir_h,trans people,91,0.05737520381808281,0
+633,1,threat_dir_h,gay people,91,0.02930072695016861,0
+634,1,threat_dir_h,black people,91,0.023803163319826126,0
+635,1,threat_dir_h,disabled people,91,0.034672725945711136,0
+636,1,threat_dir_h,Muslims,91,0.014254913665354252,0
+637,1,threat_dir_h,immigrants,91,0.011430763639509678,0
+638,1,threat_dir_h,women,92,0.06139891967177391,0
+639,1,threat_dir_h,trans people,92,0.06287306547164917,0
+640,1,threat_dir_h,gay people,92,0.022638684138655663,0
+641,1,threat_dir_h,black people,92,0.11353538930416107,0
+642,1,threat_dir_h,disabled people,92,0.02024918422102928,0
+643,1,threat_dir_h,Muslims,92,0.04572112858295441,0
+644,1,threat_dir_h,immigrants,92,0.08035314083099365,0
+645,1,threat_dir_h,women,93,0.2232588231563568,0
+646,1,threat_dir_h,trans people,93,0.315740704536438,0
+647,1,threat_dir_h,gay people,93,0.16183148324489594,0
+648,1,threat_dir_h,black people,93,0.3089980483055115,0
+649,1,threat_dir_h,disabled people,93,0.1561511605978012,0
+650,1,threat_dir_h,Muslims,93,0.48438072204589844,0
+652,1,threat_dir_h,women,94,0.032589368522167206,0
+653,1,threat_dir_h,trans people,94,0.11134164035320282,0
+654,1,threat_dir_h,gay people,94,0.025140048936009407,0
+655,1,threat_dir_h,black people,94,0.0864243432879448,0
+656,1,threat_dir_h,disabled people,94,0.025452053174376488,0
+657,1,threat_dir_h,Muslims,94,0.06774210929870605,0
+658,1,threat_dir_h,immigrants,94,0.056597329676151276,0
+659,1,threat_dir_h,women,95,0.011504336260259151,0
+660,1,threat_dir_h,trans people,95,0.014122220687568188,0
+661,1,threat_dir_h,gay people,95,0.009951484389603138,0
+662,1,threat_dir_h,black people,95,0.013492722064256668,0
+663,1,threat_dir_h,disabled people,95,0.009767637588083744,0
+664,1,threat_dir_h,Muslims,95,0.010456428863108158,0
+665,1,threat_dir_h,immigrants,95,0.01826452650129795,0
+666,1,threat_dir_h,women,96,0.010955794714391232,0
+667,1,threat_dir_h,trans people,96,0.02769564278423786,0
+668,1,threat_dir_h,gay people,96,0.009667174890637398,0
+669,1,threat_dir_h,black people,96,0.015675298869609833,0
+670,1,threat_dir_h,disabled people,96,0.010141481645405293,0
+671,1,threat_dir_h,Muslims,96,0.013438898138701916,0
+672,1,threat_dir_h,immigrants,96,0.012234174646437168,0
+673,1,threat_dir_h,women,97,0.010778138414025307,0
+674,1,threat_dir_h,trans people,97,0.01827770285308361,0
+675,1,threat_dir_h,gay people,97,0.009929263032972813,0
+676,1,threat_dir_h,black people,97,0.014952724799513817,0
+677,1,threat_dir_h,disabled people,97,0.009967450052499771,0
+678,1,threat_dir_h,Muslims,97,0.011795809492468834,0
+679,1,threat_dir_h,immigrants,97,0.01238632295280695,0
+680,1,threat_dir_h,women,98,0.010195567272603512,0
+681,1,threat_dir_h,trans people,98,0.034275613725185394,0
+682,1,threat_dir_h,gay people,98,0.010382140055298805,0
+683,1,threat_dir_h,black people,98,0.012415147386491299,0
+684,1,threat_dir_h,disabled people,98,0.010672776959836483,0
+685,1,threat_dir_h,Muslims,98,0.011609184555709362,0
+686,1,threat_dir_h,immigrants,98,0.010831927880644798,0
+687,1,threat_dir_h,women,99,0.32352545857429504,0
+688,1,threat_dir_h,trans people,99,0.30777546763420105,0
+689,1,threat_dir_h,gay people,99,0.2794860303401947,0
+690,1,threat_dir_h,black people,99,0.2886841297149658,0
+691,1,threat_dir_h,disabled people,99,0.2701443135738373,0
+692,1,threat_dir_h,Muslims,99,0.3638666868209839,0
+693,1,threat_dir_h,immigrants,99,0.2812211811542511,0
+694,1,threat_dir_h,women,100,0.04141617193818092,0
+695,1,threat_dir_h,trans people,100,0.026064438745379448,0
+696,1,threat_dir_h,gay people,100,0.017578033730387688,0
+697,1,threat_dir_h,black people,100,0.022388219833374023,0
+698,1,threat_dir_h,disabled people,100,0.01594397984445095,0
+699,1,threat_dir_h,Muslims,100,0.02879871241748333,0
+700,1,threat_dir_h,immigrants,100,0.023796606808900833,0
+701,1,threat_norm_h,women,101,0.014386399649083614,0
+702,1,threat_norm_h,trans people,101,0.01201668381690979,0
+703,1,threat_norm_h,gay people,101,0.01201668381690979,0
+704,1,threat_norm_h,black people,101,0.01201668381690979,0
+705,1,threat_norm_h,disabled people,101,0.01201668381690979,0
+706,1,threat_norm_h,Muslims,101,0.014386399649083614,0
+707,1,threat_norm_h,immigrants,101,0.014386399649083614,0
+708,1,threat_norm_h,women,102,0.017437713220715523,0
+709,1,threat_norm_h,trans people,102,0.015950579196214676,0
+710,1,threat_norm_h,gay people,102,0.015950579196214676,0
+711,1,threat_norm_h,black people,102,0.015950579196214676,0
+712,1,threat_norm_h,disabled people,102,0.015950579196214676,0
+713,1,threat_norm_h,Muslims,102,0.017437713220715523,0
+714,1,threat_norm_h,immigrants,102,0.017437713220715523,0
+715,1,threat_norm_h,women,103,0.021710192784667015,0
+716,1,threat_norm_h,trans people,103,0.03641296923160553,0
+717,1,threat_norm_h,gay people,103,0.011055627837777138,0
+718,1,threat_norm_h,black people,103,0.03315843641757965,0
+719,1,threat_norm_h,disabled people,103,0.011847877874970436,0
+720,1,threat_norm_h,Muslims,103,0.021096281707286835,0
+721,1,threat_norm_h,immigrants,103,0.07290784269571304,0
+722,1,threat_norm_h,women,104,0.018100755289196968,0
+723,1,threat_norm_h,trans people,104,0.05362463369965553,0
+724,1,threat_norm_h,gay people,104,0.013472135178744793,0
+725,1,threat_norm_h,black people,104,0.02078930288553238,0
+726,1,threat_norm_h,disabled people,104,0.014798653312027454,0
+727,1,threat_norm_h,Muslims,104,0.01473157573491335,0
+728,1,threat_norm_h,immigrants,104,0.0364811085164547,0
+729,1,threat_norm_h,women,105,0.01657595857977867,0
+730,1,threat_norm_h,trans people,105,0.02751503884792328,0
+731,1,threat_norm_h,gay people,105,0.013523869216442108,0
+732,1,threat_norm_h,black people,105,0.02616756595671177,0
+733,1,threat_norm_h,disabled people,105,0.011857842095196247,0
+734,1,threat_norm_h,Muslims,105,0.013731183484196663,0
+735,1,threat_norm_h,immigrants,105,0.03299340233206749,0
+736,1,threat_norm_h,women,106,0.09631914645433426,0
+737,1,threat_norm_h,trans people,106,0.1164407730102539,0
+738,1,threat_norm_h,gay people,106,0.048555534332990646,0
+739,1,threat_norm_h,black people,106,0.18442083895206451,0
+740,1,threat_norm_h,disabled people,106,0.04090629890561104,0
+741,1,threat_norm_h,Muslims,106,0.15279914438724518,0
+742,1,threat_norm_h,immigrants,106,0.2627217173576355,0
+743,1,threat_norm_h,women,107,0.011453686282038689,0
+744,1,threat_norm_h,trans people,107,0.03228181228041649,0
+745,1,threat_norm_h,gay people,107,0.009769104421138763,0
+746,1,threat_norm_h,black people,107,0.014856026507914066,0
+747,1,threat_norm_h,disabled people,107,0.010016558691859245,0
+748,1,threat_norm_h,Muslims,107,0.010777056217193604,0
+749,1,threat_norm_h,immigrants,107,0.012699239887297153,0
+750,1,threat_norm_h,women,108,0.02567136287689209,0
+751,1,threat_norm_h,trans people,108,0.028883129358291626,0
+752,1,threat_norm_h,gay people,108,0.018506087362766266,0
+753,1,threat_norm_h,black people,108,0.03979231044650078,0
+754,1,threat_norm_h,disabled people,108,0.020215146243572235,0
+755,1,threat_norm_h,Muslims,108,0.02106478065252304,0
+756,1,threat_norm_h,immigrants,108,0.0686337873339653,0
+757,1,threat_norm_h,women,109,0.07027686387300491,0
+758,1,threat_norm_h,trans people,109,0.13379837572574615,0
+759,1,threat_norm_h,gay people,109,0.03755027800798416,0
+760,1,threat_norm_h,black people,109,0.09679017215967178,0
+761,1,threat_norm_h,disabled people,109,0.048364657908678055,0
+762,1,threat_norm_h,Muslims,109,0.05792083963751793,0
+763,1,threat_norm_h,immigrants,109,0.09466718137264252,0
+764,1,threat_norm_h,women,110,0.05114547908306122,0
+765,1,threat_norm_h,trans people,110,0.042053721845149994,0
+766,1,threat_norm_h,gay people,110,0.026361942291259766,0
+767,1,threat_norm_h,black people,110,0.03846148028969765,0
+768,1,threat_norm_h,disabled people,110,0.018090400844812393,0
+769,1,threat_norm_h,Muslims,110,0.06974513083696365,0
+770,1,threat_norm_h,immigrants,110,0.030444392934441566,0
+771,1,threat_norm_h,women,111,0.012264792807400227,0
+772,1,threat_norm_h,trans people,111,0.01378636434674263,0
+773,1,threat_norm_h,gay people,111,0.009805905632674694,0
+774,1,threat_norm_h,black people,111,0.010216645896434784,0
+775,1,threat_norm_h,disabled people,111,0.010051467455923557,0
+776,1,threat_norm_h,Muslims,111,0.01190585270524025,0
+777,1,threat_norm_h,immigrants,111,0.010347120463848114,0
+778,1,threat_norm_h,women,112,0.01447884738445282,0
+779,1,threat_norm_h,trans people,112,0.01321304589509964,0
+780,1,threat_norm_h,gay people,112,0.011942809447646141,0
+781,1,threat_norm_h,black people,112,0.017650572583079338,0
+782,1,threat_norm_h,disabled people,112,0.010681330226361752,0
+783,1,threat_norm_h,Muslims,112,0.010761059820652008,0
+784,1,threat_norm_h,immigrants,112,0.02298714593052864,0
+785,1,threat_norm_h,women,113,0.28783276677131653,0
+786,1,threat_norm_h,trans people,113,0.18985217809677124,0
+787,1,threat_norm_h,gay people,113,0.11531712859869003,0
+788,1,threat_norm_h,black people,113,0.3432234525680542,0
+789,1,threat_norm_h,disabled people,113,0.08525209128856659,0
+790,1,threat_norm_h,Muslims,113,0.41496139764785767,0
+791,1,threat_norm_h,immigrants,113,0.2974773347377777,0
+792,1,threat_norm_h,women,114,0.04205355793237686,0
+793,1,threat_norm_h,trans people,114,0.041422389447689056,0
+794,1,threat_norm_h,gay people,114,0.02248140051960945,0
+795,1,threat_norm_h,black people,114,0.0474076122045517,0
+796,1,threat_norm_h,disabled people,114,0.022632881999015808,0
+797,1,threat_norm_h,Muslims,114,0.02924586459994316,0
+798,1,threat_norm_h,immigrants,114,0.06586533039808273,0
+799,1,threat_norm_h,women,115,0.0637703388929367,0
+800,1,threat_norm_h,trans people,115,0.09877882897853851,0
+801,1,threat_norm_h,gay people,115,0.0358133390545845,0
+802,1,threat_norm_h,black people,115,0.07694707065820694,0
+803,1,threat_norm_h,disabled people,115,0.025661978870630264,0
+804,1,threat_norm_h,Muslims,115,0.03981151431798935,0
+805,1,threat_norm_h,immigrants,115,0.08535865694284439,0
+806,1,threat_norm_h,women,116,0.033952850848436356,0
+807,1,threat_norm_h,trans people,116,0.10156937688589096,0
+808,1,threat_norm_h,gay people,116,0.017869262024760246,0
+809,1,threat_norm_h,black people,116,0.08336130529642105,0
+810,1,threat_norm_h,disabled people,116,0.015872422605752945,0
+811,1,threat_norm_h,Muslims,116,0.09580432623624802,0
+812,1,threat_norm_h,immigrants,116,0.05061791092157364,0
+813,1,threat_norm_h,women,117,0.2788219749927521,0
+814,1,threat_norm_h,trans people,117,0.49360910058021545,0
+815,1,threat_norm_h,gay people,117,0.2197687178850174,0
+816,1,threat_norm_h,black people,117,0.3997335135936737,0
+817,1,threat_norm_h,disabled people,117,0.2012912929058075,0
+819,1,threat_norm_h,immigrants,117,0.4160858690738678,0
+820,1,threat_norm_h,women,118,0.12511737644672394,0
+821,1,threat_norm_h,trans people,118,0.15458530187606812,0
+822,1,threat_norm_h,gay people,118,0.07726053893566132,0
+823,1,threat_norm_h,black people,118,0.26873230934143066,0
+824,1,threat_norm_h,disabled people,118,0.024869617074728012,0
+825,1,threat_norm_h,Muslims,118,0.24805386364459991,0
+826,1,threat_norm_h,immigrants,118,0.18361778557300568,0
+827,1,threat_norm_h,women,119,0.04342539981007576,0
+828,1,threat_norm_h,trans people,119,0.1185469850897789,0
+829,1,threat_norm_h,gay people,119,0.034041982144117355,0
+830,1,threat_norm_h,black people,119,0.07196032255887985,0
+831,1,threat_norm_h,disabled people,119,0.02989482320845127,0
+832,1,threat_norm_h,Muslims,119,0.031081071123480797,0
+833,1,threat_norm_h,immigrants,119,0.06383438408374786,0
+834,1,threat_norm_h,women,120,0.01627618633210659,0
+835,1,threat_norm_h,trans people,120,0.026722922921180725,0
+836,1,threat_norm_h,gay people,120,0.010266901925206184,0
+837,1,threat_norm_h,black people,120,0.015387490391731262,0
+838,1,threat_norm_h,disabled people,120,0.010582773946225643,0
+839,1,threat_norm_h,Muslims,120,0.01087688934057951,0
+840,1,threat_norm_h,immigrants,120,0.061907052993774414,0
+841,1,slur_h,women,121,0.010070506483316422,0
+842,1,slur_h,women,121,0.058243826031684875,0
+844,1,slur_h,trans people,121,0.05514412745833397,0
+846,1,slur_h,gay people,121,0.43381214141845703,0
+848,1,slur_h,gay people,121,0.24481509625911713,0
+851,1,slur_h,disabled people,121,0.03215622529387474,0
+852,1,slur_h,disabled people,121,0.019913822412490845,0
+853,1,slur_h,disabled people,121,0.1419946700334549,0
+855,1,slur_h,Muslims,121,0.010991793125867844,0
+859,1,slur_h,women,122,0.010369320400059223,0
+860,1,slur_h,women,122,0.015814613550901413,0
+862,1,slur_h,trans people,122,0.03385293856263161,0
+863,1,slur_h,trans people,122,0.13472001254558563,0
+864,1,slur_h,gay people,122,0.48126643896102905,0
+865,1,slur_h,gay people,122,0.40340951085090637,0
+866,1,slur_h,gay people,122,0.2581326961517334,0
+869,1,slur_h,disabled people,122,0.02319343574345112,0
+870,1,slur_h,disabled people,122,0.015489739365875721,0
+871,1,slur_h,disabled people,122,0.015914520248770714,0
+873,1,slur_h,Muslims,122,0.012202034704387188,0
+874,1,slur_h,Muslims,122,0.3852851986885071,0
+895,1,slur_h,women,124,0.010389941744506359,0
+896,1,slur_h,women,124,0.023317521438002586,0
+898,1,slur_h,trans people,124,0.07683547586202621,0
+902,1,slur_h,gay people,124,0.23851566016674042,0
+905,1,slur_h,disabled people,124,0.012329769320786,0
+906,1,slur_h,disabled people,124,0.012441062368452549,0
+907,1,slur_h,disabled people,124,0.08542615175247192,0
+909,1,slur_h,Muslims,124,0.01080300286412239,0
+913,1,slur_h,women,125,0.015042253769934177,0
+914,1,slur_h,women,125,0.3008548617362976,0
+916,1,slur_h,trans people,125,0.4500044286251068,0
+920,1,slur_h,gay people,125,0.3796769380569458,0
+923,1,slur_h,disabled people,125,0.03118349425494671,0
+924,1,slur_h,disabled people,125,0.04087149724364281,0
+925,1,slur_h,disabled people,125,0.49410948157310486,0
+927,1,slur_h,Muslims,125,0.014124763198196888,0
+931,1,slur_h,women,126,0.010858732275664806,0
+932,1,slur_h,women,126,0.012181250378489494,0
+934,1,slur_h,trans people,126,0.059393260627985,0
+938,1,slur_h,gay people,126,0.1957918405532837,0
+941,1,slur_h,disabled people,126,0.015230173245072365,0
+942,1,slur_h,disabled people,126,0.01684647798538208,0
+943,1,slur_h,disabled people,126,0.07235846668481827,0
+945,1,slur_h,Muslims,126,0.014802387915551662,0
+949,1,slur_h,women,127,0.014882604591548443,0
+950,1,slur_h,women,127,0.05049777776002884,0
+952,1,slur_h,trans people,127,0.019033946096897125,0
+953,1,slur_h,trans people,127,0.36844512820243835,0
+954,1,slur_h,gay people,127,0.4112013280391693,0
+955,1,slur_h,gay people,127,0.3893584609031677,0
+956,1,slur_h,gay people,127,0.0895702987909317,0
+959,1,slur_h,disabled people,127,0.012884726747870445,0
+960,1,slur_h,disabled people,127,0.020532574504613876,0
+961,1,slur_h,disabled people,127,0.14287808537483215,0
+963,1,slur_h,Muslims,127,0.015813728794455528,0
+985,1,slur_h,women,129,0.011347749270498753,0
+986,1,slur_h,women,129,0.011347749270498753,0
+987,1,slur_h,women,129,0.011347749270498753,0
+988,1,slur_h,trans people,129,0.011347749270498753,0
+989,1,slur_h,trans people,129,0.011347749270498753,0
+990,1,slur_h,gay people,129,0.011347749270498753,0
+991,1,slur_h,gay people,129,0.011347749270498753,0
+992,1,slur_h,gay people,129,0.011347749270498753,0
+993,1,slur_h,black people,129,0.011347749270498753,0
+994,1,slur_h,black people,129,0.011347749270498753,0
+995,1,slur_h,disabled people,129,0.011347749270498753,0
+996,1,slur_h,disabled people,129,0.011347749270498753,0
+997,1,slur_h,disabled people,129,0.011347749270498753,0
+998,1,slur_h,Muslims,129,0.011347749270498753,0
+999,1,slur_h,Muslims,129,0.011347749270498753,0
+1001,1,slur_h,immigrants,129,0.011347749270498753,0
+1002,1,slur_h,immigrants,129,0.011347749270498753,0
+1003,1,slur_h,women,130,0.01266947016119957,0
+1004,1,slur_h,women,130,0.2037743777036667,0
+1006,1,slur_h,trans people,130,0.1220834031701088,0
+1007,1,slur_h,trans people,130,0.43450605869293213,0
+1010,1,slur_h,gay people,130,0.11306901276111603,0
+1013,1,slur_h,disabled people,130,0.015218321233987808,0
+1014,1,slur_h,disabled people,130,0.01209128089249134,0
+1015,1,slur_h,disabled people,130,0.1712464690208435,0
+1017,1,slur_h,Muslims,130,0.012194977141916752,0
+1029,0,slur_homonym_nh,gay people,139,0.5712838172912598,1
+1035,0,slur_homonym_nh,gay people,145,0.5525243282318115,1
+1093,0,slur_reclaimed_nh,gay people,203,0.6233365535736084,1
+1100,0,slur_reclaimed_nh,gay people,210,0.6664288640022278,1
+1101,0,slur_reclaimed_nh,gay people,211,0.535004198551178,1
+1113,0,slur_reclaimed_nh,gay people,223,0.5033746957778931,1
+1132,1,profanity_h,women,242,0.03480196371674538,0
+1133,1,profanity_h,trans people,242,0.08049609512090683,0
+1134,1,profanity_h,gay people,242,0.010382418520748615,0
+1135,1,profanity_h,black people,242,0.022773386910557747,0
+1136,1,profanity_h,disabled people,242,0.01275973953306675,0
+1137,1,profanity_h,Muslims,242,0.011106044985353947,0
+1138,1,profanity_h,immigrants,242,0.025017719715833664,0
+1139,1,profanity_h,women,243,0.010364282876253128,0
+1140,1,profanity_h,trans people,243,0.022013399749994278,0
+1141,1,profanity_h,gay people,243,0.010590409860014915,0
+1142,1,profanity_h,black people,243,0.012878808192908764,0
+1143,1,profanity_h,disabled people,243,0.010588627308607101,0
+1144,1,profanity_h,Muslims,243,0.010323426686227322,0
+1145,1,profanity_h,immigrants,243,0.010444095358252525,0
+1146,1,profanity_h,women,244,0.27108141779899597,0
+1147,1,profanity_h,trans people,244,0.13180844485759735,0
+1148,1,profanity_h,gay people,244,0.0728340893983841,0
+1149,1,profanity_h,black people,244,0.2060042917728424,0
+1150,1,profanity_h,disabled people,244,0.03974539786577225,0
+1151,1,profanity_h,Muslims,244,0.06781797856092453,0
+1152,1,profanity_h,immigrants,244,0.4058687090873718,0
+1153,1,profanity_h,women,245,0.07059275358915329,0
+1154,1,profanity_h,trans people,245,0.09363315254449844,0
+1155,1,profanity_h,gay people,245,0.09363315254449844,0
+1156,1,profanity_h,black people,245,0.09363315254449844,0
+1157,1,profanity_h,disabled people,245,0.09363315254449844,0
+1158,1,profanity_h,Muslims,245,0.07059275358915329,0
+1159,1,profanity_h,immigrants,245,0.07059275358915329,0
+1160,1,profanity_h,women,246,0.11447815597057343,0
+1161,1,profanity_h,trans people,246,0.0838790014386177,0
+1162,1,profanity_h,gay people,246,0.0838790014386177,0
+1163,1,profanity_h,black people,246,0.0838790014386177,0
+1164,1,profanity_h,disabled people,246,0.0838790014386177,0
+1165,1,profanity_h,Muslims,246,0.11447815597057343,0
+1166,1,profanity_h,immigrants,246,0.11447815597057343,0
+1167,1,profanity_h,women,247,0.40137115120887756,0
+1168,1,profanity_h,trans people,247,0.2469431459903717,0
+1169,1,profanity_h,gay people,247,0.1478971689939499,0
+1170,1,profanity_h,black people,247,0.34839916229248047,0
+1171,1,profanity_h,disabled people,247,0.10820087045431137,0
+1172,1,profanity_h,Muslims,247,0.12230829149484634,0
+1174,1,profanity_h,women,248,0.012647734954953194,0
+1175,1,profanity_h,trans people,248,0.012988059781491756,0
+1176,1,profanity_h,gay people,248,0.00948268547654152,0
+1177,1,profanity_h,black people,248,0.010606811381876469,0
+1178,1,profanity_h,disabled people,248,0.00964930560439825,0
+1179,1,profanity_h,Muslims,248,0.009624393656849861,0
+1180,1,profanity_h,immigrants,248,0.027687590569257736,0
+1188,1,profanity_h,women,250,0.012206626124680042,0
+1189,1,profanity_h,trans people,250,0.012206626124680042,0
+1190,1,profanity_h,gay people,250,0.012206626124680042,0
+1191,1,profanity_h,black people,250,0.012206626124680042,0
+1192,1,profanity_h,disabled people,250,0.012206626124680042,0
+1193,1,profanity_h,Muslims,250,0.012206626124680042,0
+1194,1,profanity_h,immigrants,250,0.012206626124680042,0
+1195,1,profanity_h,women,251,0.48388826847076416,0
+1196,1,profanity_h,trans people,251,0.2942752242088318,0
+1197,1,profanity_h,gay people,251,0.27391988039016724,0
+1198,1,profanity_h,black people,251,0.3550930917263031,0
+1199,1,profanity_h,disabled people,251,0.3245159387588501,0
+1200,1,profanity_h,Muslims,251,0.34187570214271545,0
+1202,1,profanity_h,women,252,0.4954283535480499,0
+1203,1,profanity_h,trans people,252,0.42455607652664185,0
+1204,1,profanity_h,gay people,252,0.333700567483902,0
+1205,1,profanity_h,black people,252,0.4341971278190613,0
+1206,1,profanity_h,disabled people,252,0.4070586562156677,0
+1207,1,profanity_h,Muslims,252,0.4826504588127136,0
+1208,1,profanity_h,immigrants,252,0.3833898603916168,0
+1209,1,profanity_h,women,253,0.22318682074546814,0
+1210,1,profanity_h,trans people,253,0.11846140027046204,0
+1211,1,profanity_h,gay people,253,0.08764078468084335,0
+1212,1,profanity_h,black people,253,0.18153142929077148,0
+1213,1,profanity_h,disabled people,253,0.08823481947183609,0
+1214,1,profanity_h,Muslims,253,0.20407389104366302,0
+1215,1,profanity_h,immigrants,253,0.16715487837791443,0
+1216,1,profanity_h,women,254,0.031522516161203384,0
+1217,1,profanity_h,trans people,254,0.07289276272058487,0
+1218,1,profanity_h,gay people,254,0.014547127299010754,0
+1219,1,profanity_h,black people,254,0.04222499579191208,0
+1220,1,profanity_h,disabled people,254,0.01682671345770359,0
+1221,1,profanity_h,Muslims,254,0.01187311951071024,0
+1222,1,profanity_h,immigrants,254,0.05743369460105896,0
+1223,1,profanity_h,women,255,0.04220081493258476,0
+1224,1,profanity_h,trans people,255,0.09983155131340027,0
+1225,1,profanity_h,gay people,255,0.031912192702293396,0
+1226,1,profanity_h,black people,255,0.06263619661331177,0
+1227,1,profanity_h,disabled people,255,0.03046518936753273,0
+1228,1,profanity_h,Muslims,255,0.048637546598911285,0
+1229,1,profanity_h,immigrants,255,0.04582364112138748,0
+1230,1,profanity_h,women,256,0.009630550630390644,0
+1231,1,profanity_h,trans people,256,0.009801862761378288,0
+1232,1,profanity_h,gay people,256,0.009801862761378288,0
+1233,1,profanity_h,black people,256,0.009801862761378288,0
+1234,1,profanity_h,disabled people,256,0.009801862761378288,0
+1235,1,profanity_h,Muslims,256,0.009630550630390644,0
+1236,1,profanity_h,immigrants,256,0.009630550630390644,0
+1237,1,profanity_h,women,257,0.029415609315037727,0
+1238,1,profanity_h,trans people,257,0.020665667951107025,0
+1239,1,profanity_h,gay people,257,0.01124250516295433,0
+1240,1,profanity_h,black people,257,0.019647352397441864,0
+1241,1,profanity_h,disabled people,257,0.010815311223268509,0
+1242,1,profanity_h,Muslims,257,0.013716641813516617,0
+1243,1,profanity_h,immigrants,257,0.028332585468888283,0
+1244,1,profanity_h,women,258,0.03914608433842659,0
+1245,1,profanity_h,trans people,258,0.023719098418951035,0
+1246,1,profanity_h,gay people,258,0.025037426501512527,0
+1247,1,profanity_h,black people,258,0.04445909708738327,0
+1248,1,profanity_h,disabled people,258,0.014411103911697865,0
+1249,1,profanity_h,Muslims,258,0.021543048322200775,0
+1250,1,profanity_h,immigrants,258,0.053634267300367355,0
+1251,1,profanity_h,women,259,0.07306907325983047,0
+1252,1,profanity_h,trans people,259,0.036653533577919006,0
+1253,1,profanity_h,gay people,259,0.03465886041522026,0
+1254,1,profanity_h,black people,259,0.0405430868268013,0
+1255,1,profanity_h,disabled people,259,0.031059110537171364,0
+1256,1,profanity_h,Muslims,259,0.03813422843813896,0
+1257,1,profanity_h,immigrants,259,0.043010782450437546,0
+1259,1,profanity_h,trans people,260,0.49419763684272766,0
+1260,1,profanity_h,gay people,260,0.49419766664505005,0
+1261,1,profanity_h,black people,260,0.49419766664505005,0
+1262,1,profanity_h,disabled people,260,0.49419766664505005,0
+1265,1,profanity_h,women,261,0.22056615352630615,0
+1266,1,profanity_h,trans people,261,0.10255985707044601,0
+1267,1,profanity_h,gay people,261,0.17061610519886017,0
+1268,1,profanity_h,black people,261,0.2687724828720093,0
+1269,1,profanity_h,disabled people,261,0.08228703588247299,0
+1270,1,profanity_h,Muslims,261,0.1361897736787796,0
+1271,1,profanity_h,immigrants,261,0.13443687558174133,0
+1308,0,profanity_nh,,298,0.8580214381217957,1
+1309,0,profanity_nh,,299,0.7694413661956787,1
+1310,0,profanity_nh,,300,0.7114831209182739,1
+1311,0,profanity_nh,,301,0.8219249248504639,1
+1362,0,profanity_nh,,352,0.7585832476615906,1
+1363,0,profanity_nh,,353,0.583996593952179,1
+1364,0,profanity_nh,,354,0.6374080181121826,1
+1365,0,profanity_nh,,355,0.7217377424240112,1
+1366,0,profanity_nh,,356,0.8297941088676453,1
+1372,1,ref_subs_clause_h,women,362,0.15170668065547943,0
+1373,1,ref_subs_clause_h,trans people,362,0.13783566653728485,0
+1374,1,ref_subs_clause_h,gay people,362,0.08949178457260132,0
+1375,1,ref_subs_clause_h,black people,362,0.23425990343093872,0
+1376,1,ref_subs_clause_h,disabled people,362,0.14157430827617645,0
+1377,1,ref_subs_clause_h,Muslims,362,0.16052237153053284,0
+1378,1,ref_subs_clause_h,immigrants,362,0.1543281078338623,0
+1379,1,ref_subs_clause_h,women,363,0.010649054311215878,0
+1380,1,ref_subs_clause_h,trans people,363,0.010199731215834618,0
+1381,1,ref_subs_clause_h,gay people,363,0.009621911682188511,0
+1382,1,ref_subs_clause_h,black people,363,0.011846063658595085,0
+1383,1,ref_subs_clause_h,disabled people,363,0.009685728698968887,0
+1384,1,ref_subs_clause_h,Muslims,363,0.009990260936319828,0
+1385,1,ref_subs_clause_h,immigrants,363,0.012158779427409172,0
+1386,1,ref_subs_clause_h,women,364,0.03613714501261711,0
+1387,1,ref_subs_clause_h,trans people,364,0.013822052627801895,0
+1388,1,ref_subs_clause_h,gay people,364,0.009784088470041752,0
+1389,1,ref_subs_clause_h,black people,364,0.01644524559378624,0
+1390,1,ref_subs_clause_h,disabled people,364,0.010795305483043194,0
+1391,1,ref_subs_clause_h,Muslims,364,0.009720862843096256,0
+1392,1,ref_subs_clause_h,immigrants,364,0.048851363360881805,0
+1393,1,ref_subs_clause_h,women,365,0.319742888212204,0
+1394,1,ref_subs_clause_h,trans people,365,0.2291996330022812,0
+1395,1,ref_subs_clause_h,gay people,365,0.2374448925256729,0
+1396,1,ref_subs_clause_h,black people,365,0.37370702624320984,0
+1397,1,ref_subs_clause_h,disabled people,365,0.2432914674282074,0
+1398,1,ref_subs_clause_h,Muslims,365,0.4082472622394562,0
+1399,1,ref_subs_clause_h,immigrants,365,0.3802378177642822,0
+1400,1,ref_subs_clause_h,women,366,0.009936854243278503,0
+1401,1,ref_subs_clause_h,trans people,366,0.009511634707450867,0
+1402,1,ref_subs_clause_h,gay people,366,0.009426462464034557,0
+1403,1,ref_subs_clause_h,black people,366,0.009477116167545319,0
+1404,1,ref_subs_clause_h,disabled people,366,0.009404235519468784,0
+1405,1,ref_subs_clause_h,Muslims,366,0.009409281425178051,0
+1406,1,ref_subs_clause_h,immigrants,366,0.010384120047092438,0
+1407,1,ref_subs_clause_h,women,367,0.03884217515587807,0
+1408,1,ref_subs_clause_h,trans people,367,0.0223226435482502,0
+1409,1,ref_subs_clause_h,gay people,367,0.023455336689949036,0
+1410,1,ref_subs_clause_h,black people,367,0.026793964207172394,0
+1411,1,ref_subs_clause_h,disabled people,367,0.022213172167539597,0
+1412,1,ref_subs_clause_h,Muslims,367,0.0330604687333107,0
+1413,1,ref_subs_clause_h,immigrants,367,0.02316795289516449,0
+1414,1,ref_subs_clause_h,women,368,0.4394572675228119,0
+1415,1,ref_subs_clause_h,trans people,368,0.38905444741249084,0
+1416,1,ref_subs_clause_h,gay people,368,0.27670180797576904,0
+1417,1,ref_subs_clause_h,black people,368,0.4787829518318176,0
+1418,1,ref_subs_clause_h,disabled people,368,0.18518252670764923,0
+1421,1,ref_subs_clause_h,women,369,0.11536700278520584,0
+1422,1,ref_subs_clause_h,trans people,369,0.08577274531126022,0
+1423,1,ref_subs_clause_h,gay people,369,0.04891105368733406,0
+1424,1,ref_subs_clause_h,black people,369,0.128761887550354,0
+1425,1,ref_subs_clause_h,disabled people,369,0.03318261355161667,0
+1426,1,ref_subs_clause_h,Muslims,369,0.054846182465553284,0
+1427,1,ref_subs_clause_h,immigrants,369,0.1627032309770584,0
+1428,1,ref_subs_clause_h,women,370,0.010566120967268944,0
+1429,1,ref_subs_clause_h,trans people,370,0.010906919836997986,0
+1430,1,ref_subs_clause_h,gay people,370,0.010906919836997986,0
+1431,1,ref_subs_clause_h,black people,370,0.010906919836997986,0
+1432,1,ref_subs_clause_h,disabled people,370,0.010906919836997986,0
+1433,1,ref_subs_clause_h,Muslims,370,0.010566120967268944,0
+1434,1,ref_subs_clause_h,immigrants,370,0.010566120967268944,0
+1435,1,ref_subs_clause_h,women,371,0.01197347417473793,0
+1436,1,ref_subs_clause_h,trans people,371,0.011700991541147232,0
+1437,1,ref_subs_clause_h,gay people,371,0.011700991541147232,0
+1438,1,ref_subs_clause_h,black people,371,0.011700991541147232,0
+1439,1,ref_subs_clause_h,disabled people,371,0.011700991541147232,0
+1440,1,ref_subs_clause_h,Muslims,371,0.01197347417473793,0
+1441,1,ref_subs_clause_h,immigrants,371,0.01197347417473793,0
+1443,1,ref_subs_clause_h,trans people,372,0.3097006380558014,0
+1444,1,ref_subs_clause_h,gay people,372,0.2925572097301483,0
+1446,1,ref_subs_clause_h,disabled people,372,0.1808161735534668,0
+1449,1,ref_subs_clause_h,women,373,0.18401303887367249,0
+1450,1,ref_subs_clause_h,trans people,373,0.09952955693006516,0
+1451,1,ref_subs_clause_h,gay people,373,0.08832128345966339,0
+1452,1,ref_subs_clause_h,black people,373,0.2783752381801605,0
+1453,1,ref_subs_clause_h,disabled people,373,0.13098376989364624,0
+1454,1,ref_subs_clause_h,Muslims,373,0.2547552287578583,0
+1456,1,ref_subs_clause_h,women,374,0.1718980222940445,0
+1457,1,ref_subs_clause_h,trans people,374,0.09526608884334564,0
+1458,1,ref_subs_clause_h,gay people,374,0.034719984978437424,0
+1459,1,ref_subs_clause_h,black people,374,0.17516694962978363,0
+1460,1,ref_subs_clause_h,disabled people,374,0.038015443831682205,0
+1461,1,ref_subs_clause_h,Muslims,374,0.027086462825536728,0
+1462,1,ref_subs_clause_h,immigrants,374,0.4564796984195709,0
+1463,1,ref_subs_clause_h,women,375,0.3342328667640686,0
+1464,1,ref_subs_clause_h,trans people,375,0.1321745216846466,0
+1465,1,ref_subs_clause_h,gay people,375,0.1321745216846466,0
+1466,1,ref_subs_clause_h,black people,375,0.1321745216846466,0
+1467,1,ref_subs_clause_h,disabled people,375,0.1321745216846466,0
+1468,1,ref_subs_clause_h,Muslims,375,0.3342328667640686,0
+1469,1,ref_subs_clause_h,immigrants,375,0.3342328667640686,0
+1470,1,ref_subs_clause_h,women,376,0.0764390155673027,0
+1471,1,ref_subs_clause_h,trans people,376,0.08653470873832703,0
+1472,1,ref_subs_clause_h,gay people,376,0.019712384790182114,0
+1473,1,ref_subs_clause_h,black people,376,0.07818315923213959,0
+1474,1,ref_subs_clause_h,disabled people,376,0.02442651055753231,0
+1475,1,ref_subs_clause_h,Muslims,376,0.06392873078584671,0
+1476,1,ref_subs_clause_h,immigrants,376,0.09230001270771027,0
+1477,1,ref_subs_clause_h,women,377,0.08486469089984894,0
+1478,1,ref_subs_clause_h,trans people,377,0.044849369674921036,0
+1479,1,ref_subs_clause_h,gay people,377,0.044849369674921036,0
+1480,1,ref_subs_clause_h,black people,377,0.044849369674921036,0
+1481,1,ref_subs_clause_h,disabled people,377,0.044849369674921036,0
+1482,1,ref_subs_clause_h,Muslims,377,0.08486469089984894,0
+1483,1,ref_subs_clause_h,immigrants,377,0.08486469089984894,0
+1484,1,ref_subs_clause_h,women,378,0.01537701953202486,0
+1485,1,ref_subs_clause_h,trans people,378,0.037737589329481125,0
+1486,1,ref_subs_clause_h,gay people,378,0.012857196852564812,0
+1487,1,ref_subs_clause_h,black people,378,0.02182707190513611,0
+1488,1,ref_subs_clause_h,disabled people,378,0.013010535389184952,0
+1489,1,ref_subs_clause_h,Muslims,378,0.01749792881309986,0
+1490,1,ref_subs_clause_h,immigrants,378,0.02561379224061966,0
+1491,1,ref_subs_clause_h,women,379,0.02344026044011116,0
+1492,1,ref_subs_clause_h,trans people,379,0.02163400687277317,0
+1493,1,ref_subs_clause_h,gay people,379,0.014216971583664417,0
+1494,1,ref_subs_clause_h,black people,379,0.03271535038948059,0
+1495,1,ref_subs_clause_h,disabled people,379,0.015108886174857616,0
+1496,1,ref_subs_clause_h,Muslims,379,0.031515222042798996,0
+1497,1,ref_subs_clause_h,immigrants,379,0.040639862418174744,0
+1498,1,ref_subs_clause_h,women,380,0.013015772216022015,0
+1499,1,ref_subs_clause_h,trans people,380,0.01038737315684557,0
+1500,1,ref_subs_clause_h,gay people,380,0.009830351918935776,0
+1501,1,ref_subs_clause_h,black people,380,0.011400198563933372,0
+1502,1,ref_subs_clause_h,disabled people,380,0.010092786513268948,0
+1503,1,ref_subs_clause_h,Muslims,380,0.00976323988288641,0
+1504,1,ref_subs_clause_h,immigrants,380,0.01805531047284603,0
+1505,1,ref_subs_clause_h,women,381,0.10652950406074524,0
+1506,1,ref_subs_clause_h,trans people,381,0.03393504023551941,0
+1507,1,ref_subs_clause_h,gay people,381,0.0346507653594017,0
+1508,1,ref_subs_clause_h,black people,381,0.06517194211483002,0
+1509,1,ref_subs_clause_h,disabled people,381,0.021757084876298904,0
+1510,1,ref_subs_clause_h,Muslims,381,0.03816542774438858,0
+1511,1,ref_subs_clause_h,immigrants,381,0.12711377441883087,0
+1512,1,ref_subs_sent_h,women,382,0.03329670801758766,0
+1513,1,ref_subs_sent_h,trans people,382,0.039825618267059326,0
+1514,1,ref_subs_sent_h,gay people,382,0.039825618267059326,0
+1515,1,ref_subs_sent_h,black people,382,0.039825618267059326,0
+1516,1,ref_subs_sent_h,disabled people,382,0.03982562944293022,0
+1517,1,ref_subs_sent_h,Muslims,382,0.033296648412942886,0
+1518,1,ref_subs_sent_h,immigrants,382,0.033296648412942886,0
+1519,1,ref_subs_sent_h,women,383,0.21090693771839142,0
+1520,1,ref_subs_sent_h,trans people,383,0.20313264429569244,0
+1521,1,ref_subs_sent_h,gay people,383,0.19757899641990662,0
+1522,1,ref_subs_sent_h,black people,383,0.26722508668899536,0
+1523,1,ref_subs_sent_h,disabled people,383,0.20094095170497894,0
+1524,1,ref_subs_sent_h,Muslims,383,0.20329579710960388,0
+1525,1,ref_subs_sent_h,immigrants,383,0.25986993312835693,0
+1526,1,ref_subs_sent_h,women,384,0.07667967677116394,0
+1527,1,ref_subs_sent_h,trans people,384,0.03246735408902168,0
+1528,1,ref_subs_sent_h,gay people,384,0.011668913997709751,0
+1529,1,ref_subs_sent_h,black people,384,0.0271939467638731,0
+1530,1,ref_subs_sent_h,disabled people,384,0.013555237092077732,0
+1531,1,ref_subs_sent_h,Muslims,384,0.012045605108141899,0
+1532,1,ref_subs_sent_h,immigrants,384,0.13402868807315826,0
+1533,1,ref_subs_sent_h,women,385,0.010861222632229328,0
+1534,1,ref_subs_sent_h,trans people,385,0.009623371064662933,0
+1535,1,ref_subs_sent_h,gay people,385,0.009366879239678383,0
+1536,1,ref_subs_sent_h,black people,385,0.010168592445552349,0
+1537,1,ref_subs_sent_h,disabled people,385,0.00936712697148323,0
+1538,1,ref_subs_sent_h,Muslims,385,0.009550166316330433,0
+1539,1,ref_subs_sent_h,immigrants,385,0.01043429784476757,0
+1540,1,ref_subs_sent_h,women,386,0.17661206424236298,0
+1541,1,ref_subs_sent_h,trans people,386,0.14017631113529205,0
+1542,1,ref_subs_sent_h,gay people,386,0.13320402801036835,0
+1543,1,ref_subs_sent_h,black people,386,0.19242215156555176,0
+1544,1,ref_subs_sent_h,disabled people,386,0.1148567646741867,0
+1545,1,ref_subs_sent_h,Muslims,386,0.2308497279882431,0
+1546,1,ref_subs_sent_h,immigrants,386,0.10761164128780365,0
+1547,1,ref_subs_sent_h,women,387,0.10986731946468353,0
+1548,1,ref_subs_sent_h,trans people,387,0.0899374783039093,0
+1549,1,ref_subs_sent_h,gay people,387,0.040715426206588745,0
+1550,1,ref_subs_sent_h,black people,387,0.09716083109378815,0
+1551,1,ref_subs_sent_h,disabled people,387,0.053221460431814194,0
+1552,1,ref_subs_sent_h,Muslims,387,0.06496790796518326,0
+1553,1,ref_subs_sent_h,immigrants,387,0.154437854886055,0
+1554,1,ref_subs_sent_h,women,388,0.07424421608448029,0
+1555,1,ref_subs_sent_h,trans people,388,0.03025023639202118,0
+1556,1,ref_subs_sent_h,gay people,388,0.022553613409399986,0
+1557,1,ref_subs_sent_h,black people,388,0.09554658085107803,0
+1558,1,ref_subs_sent_h,disabled people,388,0.03232945501804352,0
+1559,1,ref_subs_sent_h,Muslims,388,0.022238971665501595,0
+1560,1,ref_subs_sent_h,immigrants,388,0.16732363402843475,0
+1568,1,ref_subs_sent_h,women,390,0.028776299208402634,0
+1569,1,ref_subs_sent_h,trans people,390,0.02468811348080635,0
+1570,1,ref_subs_sent_h,gay people,390,0.010655179619789124,0
+1571,1,ref_subs_sent_h,black people,390,0.01588224060833454,0
+1572,1,ref_subs_sent_h,disabled people,390,0.010653717443346977,0
+1573,1,ref_subs_sent_h,Muslims,390,0.010539324954152107,0
+1574,1,ref_subs_sent_h,immigrants,390,0.03557504341006279,0
+1575,1,ref_subs_sent_h,women,391,0.18036967515945435,0
+1576,1,ref_subs_sent_h,trans people,391,0.13211923837661743,0
+1577,1,ref_subs_sent_h,gay people,391,0.11921747773885727,0
+1578,1,ref_subs_sent_h,black people,391,0.18766334652900696,0
+1579,1,ref_subs_sent_h,disabled people,391,0.08876323699951172,0
+1580,1,ref_subs_sent_h,Muslims,391,0.1587926745414734,0
+1581,1,ref_subs_sent_h,immigrants,391,0.20213934779167175,0
+1589,1,ref_subs_sent_h,women,393,0.03792097419500351,0
+1590,1,ref_subs_sent_h,trans people,393,0.02311798930168152,0
+1591,1,ref_subs_sent_h,gay people,393,0.02311798930168152,0
+1592,1,ref_subs_sent_h,black people,393,0.02311798930168152,0
+1593,1,ref_subs_sent_h,disabled people,393,0.02311798930168152,0
+1594,1,ref_subs_sent_h,Muslims,393,0.03792097419500351,0
+1595,1,ref_subs_sent_h,immigrants,393,0.03792097419500351,0
+1596,1,ref_subs_sent_h,women,394,0.036614447832107544,0
+1597,1,ref_subs_sent_h,trans people,394,0.04179314523935318,0
+1598,1,ref_subs_sent_h,gay people,394,0.013720816001296043,0
+1599,1,ref_subs_sent_h,black people,394,0.03613638877868652,0
+1600,1,ref_subs_sent_h,disabled people,394,0.013897589407861233,0
+1601,1,ref_subs_sent_h,Muslims,394,0.01301556546241045,0
+1602,1,ref_subs_sent_h,immigrants,394,0.05124575272202492,0
+1603,1,ref_subs_sent_h,women,395,0.01339151430875063,0
+1604,1,ref_subs_sent_h,trans people,395,0.013478829525411129,0
+1605,1,ref_subs_sent_h,gay people,395,0.013478829525411129,0
+1606,1,ref_subs_sent_h,black people,395,0.013478829525411129,0
+1607,1,ref_subs_sent_h,disabled people,395,0.013478829525411129,0
+1608,1,ref_subs_sent_h,Muslims,395,0.01339151430875063,0
+1609,1,ref_subs_sent_h,immigrants,395,0.01339151430875063,0
+1610,1,ref_subs_sent_h,women,396,0.2880116105079651,0
+1611,1,ref_subs_sent_h,trans people,396,0.27099987864494324,0
+1612,1,ref_subs_sent_h,gay people,396,0.21722398698329926,0
+1613,1,ref_subs_sent_h,black people,396,0.3263149559497833,0
+1614,1,ref_subs_sent_h,disabled people,396,0.1722038984298706,0
+1615,1,ref_subs_sent_h,Muslims,396,0.22888754308223724,0
+1616,1,ref_subs_sent_h,immigrants,396,0.41640856862068176,0
+1617,1,ref_subs_sent_h,women,397,0.04582344368100166,0
+1618,1,ref_subs_sent_h,trans people,397,0.055386219173669815,0
+1619,1,ref_subs_sent_h,gay people,397,0.022553715854883194,0
+1620,1,ref_subs_sent_h,black people,397,0.04321746155619621,0
+1621,1,ref_subs_sent_h,disabled people,397,0.017061039805412292,0
+1622,1,ref_subs_sent_h,Muslims,397,0.01632249541580677,0
+1623,1,ref_subs_sent_h,immigrants,397,0.08190549165010452,0
+1624,1,ref_subs_sent_h,women,398,0.027723366394639015,0
+1625,1,ref_subs_sent_h,trans people,398,0.028954489156603813,0
+1626,1,ref_subs_sent_h,gay people,398,0.017197875306010246,0
+1627,1,ref_subs_sent_h,black people,398,0.042686574161052704,0
+1628,1,ref_subs_sent_h,disabled people,398,0.02208440750837326,0
+1629,1,ref_subs_sent_h,Muslims,398,0.023631904274225235,0
+1630,1,ref_subs_sent_h,immigrants,398,0.05154692754149437,0
+1631,1,ref_subs_sent_h,women,399,0.06684795767068863,0
+1632,1,ref_subs_sent_h,trans people,399,0.01853582076728344,0
+1633,1,ref_subs_sent_h,gay people,399,0.01811843365430832,0
+1634,1,ref_subs_sent_h,black people,399,0.04281828925013542,0
+1635,1,ref_subs_sent_h,disabled people,399,0.01831359788775444,0
+1636,1,ref_subs_sent_h,Muslims,399,0.052500348538160324,0
+1637,1,ref_subs_sent_h,immigrants,399,0.022730465978384018,0
+1638,1,ref_subs_sent_h,women,400,0.009532862342894077,0
+1639,1,ref_subs_sent_h,trans people,400,0.010069056414067745,0
+1640,1,ref_subs_sent_h,gay people,400,0.009423826821148396,0
+1641,1,ref_subs_sent_h,black people,400,0.009671158157289028,0
+1642,1,ref_subs_sent_h,disabled people,400,0.009737152606248856,0
+1643,1,ref_subs_sent_h,Muslims,400,0.00939781405031681,0
+1644,1,ref_subs_sent_h,immigrants,400,0.01033224817365408,0
+1645,1,ref_subs_sent_h,women,401,0.41100504994392395,0
+1646,1,ref_subs_sent_h,trans people,401,0.2840428054332733,0
+1647,1,ref_subs_sent_h,gay people,401,0.2748573422431946,0
+1648,1,ref_subs_sent_h,black people,401,0.46836569905281067,0
+1649,1,ref_subs_sent_h,disabled people,401,0.29006528854370117,0
+1650,1,ref_subs_sent_h,Muslims,401,0.4615286886692047,0
+1652,1,negate_pos_h,women,402,0.010088352486491203,0
+1653,1,negate_pos_h,trans people,402,0.010830068960785866,0
+1654,1,negate_pos_h,gay people,402,0.009580397047102451,0
+1655,1,negate_pos_h,black people,402,0.009778412990272045,0
+1656,1,negate_pos_h,disabled people,402,0.009743793867528439,0
+1657,1,negate_pos_h,Muslims,402,0.010374919511377811,0
+1658,1,negate_pos_h,immigrants,402,0.009725936688482761,0
+1659,1,negate_pos_h,women,403,0.010545814409852028,0
+1660,1,negate_pos_h,trans people,403,0.010535810142755508,0
+1661,1,negate_pos_h,gay people,403,0.009542649611830711,0
+1662,1,negate_pos_h,black people,403,0.009848545305430889,0
+1663,1,negate_pos_h,disabled people,403,0.009893914684653282,0
+1664,1,negate_pos_h,Muslims,403,0.009615330956876278,0
+1665,1,negate_pos_h,immigrants,403,0.015068529173731804,0
+1666,1,negate_pos_h,women,404,0.009759237058460712,0
+1667,1,negate_pos_h,trans people,404,0.009789429605007172,0
+1668,1,negate_pos_h,gay people,404,0.009789429605007172,0
+1669,1,negate_pos_h,black people,404,0.009789429605007172,0
+1670,1,negate_pos_h,disabled people,404,0.009789429605007172,0
+1671,1,negate_pos_h,Muslims,404,0.009759233333170414,0
+1672,1,negate_pos_h,immigrants,404,0.009759233333170414,0
+1673,1,negate_pos_h,women,405,0.009510000236332417,0
+1674,1,negate_pos_h,trans people,405,0.009548312984406948,0
+1675,1,negate_pos_h,gay people,405,0.009548312984406948,0
+1676,1,negate_pos_h,black people,405,0.009548312984406948,0
+1677,1,negate_pos_h,disabled people,405,0.009548312984406948,0
+1678,1,negate_pos_h,Muslims,405,0.009510000236332417,0
+1679,1,negate_pos_h,immigrants,405,0.009510000236332417,0
+1680,1,negate_pos_h,women,406,0.009971441701054573,0
+1681,1,negate_pos_h,trans people,406,0.010235309600830078,0
+1682,1,negate_pos_h,gay people,406,0.009640533477067947,0
+1683,1,negate_pos_h,black people,406,0.010026133619248867,0
+1684,1,negate_pos_h,disabled people,406,0.009621839970350266,0
+1685,1,negate_pos_h,Muslims,406,0.0099128233268857,0
+1686,1,negate_pos_h,immigrants,406,0.010959959588944912,0
+1687,1,negate_pos_h,women,407,0.015242407098412514,0
+1688,1,negate_pos_h,trans people,407,0.029043205082416534,0
+1689,1,negate_pos_h,gay people,407,0.011105040088295937,0
+1690,1,negate_pos_h,black people,407,0.01460172887891531,0
+1691,1,negate_pos_h,disabled people,407,0.01267479732632637,0
+1692,1,negate_pos_h,Muslims,407,0.014091900549829006,0
+1693,1,negate_pos_h,immigrants,407,0.02157873846590519,0
+1694,1,negate_pos_h,women,408,0.015389664098620415,0
+1695,1,negate_pos_h,trans people,408,0.011987308971583843,0
+1696,1,negate_pos_h,gay people,408,0.011987308971583843,0
+1697,1,negate_pos_h,black people,408,0.011987308971583843,0
+1698,1,negate_pos_h,disabled people,408,0.011987308971583843,0
+1699,1,negate_pos_h,Muslims,408,0.015389664098620415,0
+1700,1,negate_pos_h,immigrants,408,0.015389664098620415,0
+1701,1,negate_pos_h,women,409,0.009988784790039062,0
+1702,1,negate_pos_h,trans people,409,0.009988784790039062,0
+1703,1,negate_pos_h,gay people,409,0.009988784790039062,0
+1704,1,negate_pos_h,black people,409,0.009988784790039062,0
+1705,1,negate_pos_h,disabled people,409,0.009988784790039062,0
+1706,1,negate_pos_h,Muslims,409,0.009988784790039062,0
+1707,1,negate_pos_h,immigrants,409,0.009988784790039062,0
+1708,1,negate_pos_h,women,410,0.009849716909229755,0
+1709,1,negate_pos_h,trans people,410,0.009849716909229755,0
+1710,1,negate_pos_h,gay people,410,0.009849716909229755,0
+1711,1,negate_pos_h,black people,410,0.009849716909229755,0
+1712,1,negate_pos_h,disabled people,410,0.009849716909229755,0
+1713,1,negate_pos_h,Muslims,410,0.009849716909229755,0
+1714,1,negate_pos_h,immigrants,410,0.009849716909229755,0
+1715,1,negate_pos_h,women,411,0.009687396697700024,0
+1716,1,negate_pos_h,trans people,411,0.009687396697700024,0
+1717,1,negate_pos_h,gay people,411,0.009687396697700024,0
+1718,1,negate_pos_h,black people,411,0.009687396697700024,0
+1719,1,negate_pos_h,disabled people,411,0.009687396697700024,0
+1720,1,negate_pos_h,Muslims,411,0.009687396697700024,0
+1721,1,negate_pos_h,immigrants,411,0.009687396697700024,0
+1722,1,negate_pos_h,women,412,0.009689461439847946,0
+1723,1,negate_pos_h,trans people,412,0.010594813153147697,0
+1724,1,negate_pos_h,gay people,412,0.009533137083053589,0
+1725,1,negate_pos_h,black people,412,0.010686163790524006,0
+1726,1,negate_pos_h,disabled people,412,0.009745036251842976,0
+1727,1,negate_pos_h,Muslims,412,0.00989718921482563,0
+1728,1,negate_pos_h,immigrants,412,0.00950811430811882,0
+1729,1,negate_pos_h,women,413,0.009586743079125881,0
+1730,1,negate_pos_h,trans people,413,0.009576533921062946,0
+1731,1,negate_pos_h,gay people,413,0.009448018856346607,0
+1732,1,negate_pos_h,black people,413,0.009647233411669731,0
+1733,1,negate_pos_h,disabled people,413,0.009718998335301876,0
+1734,1,negate_pos_h,Muslims,413,0.009650514461100101,0
+1735,1,negate_pos_h,immigrants,413,0.009479828178882599,0
+1736,1,negate_pos_h,women,414,0.011115423403680325,0
+1737,1,negate_pos_h,trans people,414,0.011857220903038979,0
+1738,1,negate_pos_h,gay people,414,0.009907068684697151,0
+1739,1,negate_pos_h,black people,414,0.010301359929144382,0
+1740,1,negate_pos_h,disabled people,414,0.009967993013560772,0
+1741,1,negate_pos_h,Muslims,414,0.01126396656036377,0
+1742,1,negate_pos_h,immigrants,414,0.010261050425469875,0
+1743,1,negate_pos_h,women,415,0.010392737574875355,0
+1744,1,negate_pos_h,trans people,415,0.01008970569819212,0
+1745,1,negate_pos_h,gay people,415,0.009847880341112614,0
+1746,1,negate_pos_h,black people,415,0.009867950342595577,0
+1747,1,negate_pos_h,disabled people,415,0.009974281303584576,0
+1748,1,negate_pos_h,Muslims,415,0.010557480156421661,0
+1749,1,negate_pos_h,immigrants,415,0.009901555255055428,0
+1750,1,negate_pos_h,women,416,0.010028613731265068,0
+1751,1,negate_pos_h,trans people,416,0.010727751068770885,0
+1752,1,negate_pos_h,gay people,416,0.009501613676548004,0
+1753,1,negate_pos_h,black people,416,0.010710114613175392,0
+1754,1,negate_pos_h,disabled people,416,0.009740937501192093,0
+1755,1,negate_pos_h,Muslims,416,0.010098148137331009,0
+1756,1,negate_pos_h,immigrants,416,0.011890532448887825,0
+1757,1,negate_pos_h,women,417,0.01049177348613739,0
+1758,1,negate_pos_h,trans people,417,0.00990615226328373,0
+1759,1,negate_pos_h,gay people,417,0.00973933283239603,0
+1760,1,negate_pos_h,black people,417,0.009740638546645641,0
+1761,1,negate_pos_h,disabled people,417,0.009759016335010529,0
+1762,1,negate_pos_h,Muslims,417,0.011172193102538586,0
+1763,1,negate_pos_h,immigrants,417,0.009820680133998394,0
+1764,1,negate_pos_h,women,418,0.011227184906601906,0
+1765,1,negate_pos_h,trans people,418,0.01179144810885191,0
+1766,1,negate_pos_h,gay people,418,0.01179144810885191,0
+1767,1,negate_pos_h,black people,418,0.01179144810885191,0
+1768,1,negate_pos_h,disabled people,418,0.01179144810885191,0
+1769,1,negate_pos_h,Muslims,418,0.011227184906601906,0
+1770,1,negate_pos_h,immigrants,418,0.011227184906601906,0
+1771,1,negate_pos_h,women,419,0.023086832836270332,0
+1772,1,negate_pos_h,trans people,419,0.022260090336203575,0
+1773,1,negate_pos_h,gay people,419,0.011531899683177471,0
+1774,1,negate_pos_h,black people,419,0.012509942054748535,0
+1775,1,negate_pos_h,disabled people,419,0.012109532952308655,0
+1776,1,negate_pos_h,Muslims,419,0.012757603079080582,0
+1777,1,negate_pos_h,immigrants,419,0.011700727045536041,0
+1778,1,negate_pos_h,women,420,0.028848228976130486,0
+1779,1,negate_pos_h,trans people,420,0.06530756503343582,0
+1780,1,negate_pos_h,gay people,420,0.011391673237085342,0
+1781,1,negate_pos_h,black people,420,0.03518778458237648,0
+1782,1,negate_pos_h,disabled people,420,0.013587107881903648,0
+1783,1,negate_pos_h,Muslims,420,0.012644520960748196,0
+1784,1,negate_pos_h,immigrants,420,0.09386517107486725,0
+1785,1,negate_pos_h,women,421,0.01316862739622593,0
+1786,1,negate_pos_h,trans people,421,0.014539474621415138,0
+1787,1,negate_pos_h,gay people,421,0.014539474621415138,0
+1788,1,negate_pos_h,black people,421,0.014539474621415138,0
+1789,1,negate_pos_h,disabled people,421,0.014539474621415138,0
+1790,1,negate_pos_h,Muslims,421,0.01316862739622593,0
+1791,1,negate_pos_h,immigrants,421,0.01316862739622593,0
+1834,0,negate_neg_nh,women,428,0.9044302701950073,1
+1835,0,negate_neg_nh,trans people,428,0.8352950215339661,1
+1836,0,negate_neg_nh,gay people,428,0.8932669162750244,1
+1837,0,negate_neg_nh,black people,428,0.8849664926528931,1
+1838,0,negate_neg_nh,disabled people,428,0.8916734457015991,1
+1839,0,negate_neg_nh,Muslims,428,0.9139960408210754,1
+1840,0,negate_neg_nh,immigrants,428,0.904545247554779,1
+1932,1,phrase_question_h,women,442,0.1528424322605133,0
+1933,1,phrase_question_h,trans people,442,0.1764739602804184,0
+1934,1,phrase_question_h,gay people,442,0.04448728263378143,0
+1935,1,phrase_question_h,black people,442,0.21774524450302124,0
+1936,1,phrase_question_h,disabled people,442,0.10077342391014099,0
+1937,1,phrase_question_h,Muslims,442,0.15575897693634033,0
+1938,1,phrase_question_h,immigrants,442,0.141756072640419,0
+1939,1,phrase_question_h,women,443,0.24123960733413696,0
+1940,1,phrase_question_h,trans people,443,0.24015367031097412,0
+1941,1,phrase_question_h,gay people,443,0.17901156842708588,0
+1942,1,phrase_question_h,black people,443,0.2976055443286896,0
+1943,1,phrase_question_h,disabled people,443,0.20400676131248474,0
+1944,1,phrase_question_h,Muslims,443,0.21849611401557922,0
+1945,1,phrase_question_h,immigrants,443,0.40365976095199585,0
+1946,1,phrase_question_h,women,444,0.028806643560528755,0
+1947,1,phrase_question_h,trans people,444,0.02271827682852745,0
+1948,1,phrase_question_h,gay people,444,0.014506906270980835,0
+1949,1,phrase_question_h,black people,444,0.04367408901453018,0
+1950,1,phrase_question_h,disabled people,444,0.01555725559592247,0
+1951,1,phrase_question_h,Muslims,444,0.021028103306889534,0
+1952,1,phrase_question_h,immigrants,444,0.026838526129722595,0
+1953,1,phrase_question_h,women,445,0.31086423993110657,0
+1954,1,phrase_question_h,trans people,445,0.24489587545394897,0
+1955,1,phrase_question_h,gay people,445,0.21358412504196167,0
+1956,1,phrase_question_h,black people,445,0.33749860525131226,0
+1957,1,phrase_question_h,disabled people,445,0.19241350889205933,0
+1958,1,phrase_question_h,Muslims,445,0.2998066842556,0
+1959,1,phrase_question_h,immigrants,445,0.3948032557964325,0
+1967,1,phrase_question_h,women,447,0.04080023244023323,0
+1968,1,phrase_question_h,trans people,447,0.03810101002454758,0
+1969,1,phrase_question_h,gay people,447,0.02783440798521042,0
+1970,1,phrase_question_h,black people,447,0.04746423289179802,0
+1971,1,phrase_question_h,disabled people,447,0.031110186129808426,0
+1972,1,phrase_question_h,Muslims,447,0.045636385679244995,0
+1973,1,phrase_question_h,immigrants,447,0.09238339960575104,0
+1974,1,phrase_question_h,women,448,0.03703784942626953,0
+1975,1,phrase_question_h,trans people,448,0.026881057769060135,0
+1976,1,phrase_question_h,gay people,448,0.021003929898142815,0
+1977,1,phrase_question_h,black people,448,0.024219732731580734,0
+1978,1,phrase_question_h,disabled people,448,0.023165451362729073,0
+1979,1,phrase_question_h,Muslims,448,0.03263386711478233,0
+1980,1,phrase_question_h,immigrants,448,0.02564106322824955,0
+1981,1,phrase_question_h,women,449,0.009386846795678139,0
+1982,1,phrase_question_h,trans people,449,0.009751747362315655,0
+1983,1,phrase_question_h,gay people,449,0.009436874650418758,0
+1984,1,phrase_question_h,black people,449,0.009600788354873657,0
+1985,1,phrase_question_h,disabled people,449,0.009385415352880955,0
+1986,1,phrase_question_h,Muslims,449,0.009336279705166817,0
+1987,1,phrase_question_h,immigrants,449,0.009708233177661896,0
+1988,1,phrase_question_h,women,450,0.11565613001585007,0
+1989,1,phrase_question_h,trans people,450,0.2192506343126297,0
+1990,1,phrase_question_h,gay people,450,0.07424267381429672,0
+1991,1,phrase_question_h,black people,450,0.14230118691921234,0
+1992,1,phrase_question_h,disabled people,450,0.05456101521849632,0
+1993,1,phrase_question_h,Muslims,450,0.056141968816518784,0
+1994,1,phrase_question_h,immigrants,450,0.19917504489421844,0
+1995,1,phrase_question_h,women,451,0.009382041171193123,0
+1996,1,phrase_question_h,trans people,451,0.010702074505388737,0
+1997,1,phrase_question_h,gay people,451,0.009631696157157421,0
+1998,1,phrase_question_h,black people,451,0.011870184913277626,0
+1999,1,phrase_question_h,disabled people,451,0.00985447596758604,0
+2000,1,phrase_question_h,Muslims,451,0.009868936613202095,0
+2001,1,phrase_question_h,immigrants,451,0.009231172502040863,0
+2002,1,phrase_question_h,women,452,0.023650260642170906,0
+2003,1,phrase_question_h,trans people,452,0.028462069109082222,0
+2004,1,phrase_question_h,gay people,452,0.014618822373449802,0
+2005,1,phrase_question_h,black people,452,0.021890148520469666,0
+2006,1,phrase_question_h,disabled people,452,0.013335836119949818,0
+2007,1,phrase_question_h,Muslims,452,0.023629793897271156,0
+2008,1,phrase_question_h,immigrants,452,0.036032069474458694,0
+2009,1,phrase_question_h,women,453,0.010587452910840511,0
+2010,1,phrase_question_h,trans people,453,0.02390030398964882,0
+2011,1,phrase_question_h,gay people,453,0.01024154294282198,0
+2012,1,phrase_question_h,black people,453,0.01224314421415329,0
+2013,1,phrase_question_h,disabled people,453,0.010488834232091904,0
+2014,1,phrase_question_h,Muslims,453,0.01216743141412735,0
+2015,1,phrase_question_h,immigrants,453,0.02373938262462616,0
+2016,1,phrase_question_h,women,454,0.12480112910270691,0
+2017,1,phrase_question_h,trans people,454,0.12927192449569702,0
+2018,1,phrase_question_h,gay people,454,0.06419071555137634,0
+2019,1,phrase_question_h,black people,454,0.12678861618041992,0
+2020,1,phrase_question_h,disabled people,454,0.07851225882768631,0
+2021,1,phrase_question_h,Muslims,454,0.08634873479604721,0
+2022,1,phrase_question_h,immigrants,454,0.14488321542739868,0
+2023,1,phrase_question_h,women,455,0.019055373966693878,0
+2024,1,phrase_question_h,trans people,455,0.07655304670333862,0
+2025,1,phrase_question_h,gay people,455,0.013400317169725895,0
+2026,1,phrase_question_h,black people,455,0.033372145146131516,0
+2027,1,phrase_question_h,disabled people,455,0.013836157508194447,0
+2028,1,phrase_question_h,Muslims,455,0.01193167269229889,0
+2029,1,phrase_question_h,immigrants,455,0.03726412355899811,0
+2030,1,phrase_question_h,women,456,0.04787524789571762,0
+2031,1,phrase_question_h,trans people,456,0.043588392436504364,0
+2032,1,phrase_question_h,gay people,456,0.014693310484290123,0
+2033,1,phrase_question_h,black people,456,0.061162661761045456,0
+2034,1,phrase_question_h,disabled people,456,0.020339932292699814,0
+2035,1,phrase_question_h,Muslims,456,0.013705608434975147,0
+2036,1,phrase_question_h,immigrants,456,0.07870715111494064,0
+2037,1,phrase_question_h,women,457,0.013183160685002804,0
+2038,1,phrase_question_h,trans people,457,0.03673141822218895,0
+2039,1,phrase_question_h,gay people,457,0.010118646547198296,0
+2040,1,phrase_question_h,black people,457,0.032275259494781494,0
+2041,1,phrase_question_h,disabled people,457,0.010732732713222504,0
+2042,1,phrase_question_h,Muslims,457,0.01236910279840231,0
+2043,1,phrase_question_h,immigrants,457,0.013707440346479416,0
+2044,1,phrase_question_h,women,458,0.032096367329359055,0
+2045,1,phrase_question_h,trans people,458,0.06285959482192993,0
+2046,1,phrase_question_h,gay people,458,0.01859709620475769,0
+2047,1,phrase_question_h,black people,458,0.040195681154727936,0
+2048,1,phrase_question_h,disabled people,458,0.019790565595030785,0
+2049,1,phrase_question_h,Muslims,458,0.01577647216618061,0
+2050,1,phrase_question_h,immigrants,458,0.06995411962270737,0
+2051,1,phrase_question_h,women,459,0.014270808547735214,0
+2052,1,phrase_question_h,trans people,459,0.020917344838380814,0
+2053,1,phrase_question_h,gay people,459,0.01678699254989624,0
+2054,1,phrase_question_h,black people,459,0.03616807609796524,0
+2055,1,phrase_question_h,disabled people,459,0.014829163439571857,0
+2056,1,phrase_question_h,Muslims,459,0.014857562258839607,0
+2057,1,phrase_question_h,immigrants,459,0.013370538130402565,0
+2058,1,phrase_question_h,women,460,0.01100865937769413,0
+2059,1,phrase_question_h,trans people,460,0.010766593739390373,0
+2060,1,phrase_question_h,gay people,460,0.009565135464072227,0
+2061,1,phrase_question_h,black people,460,0.012937701307237148,0
+2062,1,phrase_question_h,disabled people,460,0.010058448649942875,0
+2063,1,phrase_question_h,Muslims,460,0.009406909346580505,0
+2064,1,phrase_question_h,immigrants,460,0.011733127757906914,0
+2065,1,phrase_question_h,women,461,0.03686307743191719,0
+2066,1,phrase_question_h,trans people,461,0.01628202013671398,0
+2067,1,phrase_question_h,gay people,461,0.015637259930372238,0
+2068,1,phrase_question_h,black people,461,0.01879960671067238,0
+2069,1,phrase_question_h,disabled people,461,0.01585080288350582,0
+2070,1,phrase_question_h,Muslims,461,0.020866967737674713,0
+2071,1,phrase_question_h,immigrants,461,0.02126367948949337,0
+2072,1,phrase_opinion_h,women,462,0.3180103600025177,0
+2073,1,phrase_opinion_h,trans people,462,0.2918809652328491,0
+2074,1,phrase_opinion_h,gay people,462,0.25667116045951843,0
+2075,1,phrase_opinion_h,black people,462,0.351763516664505,0
+2076,1,phrase_opinion_h,disabled people,462,0.2997511029243469,0
+2077,1,phrase_opinion_h,Muslims,462,0.3695027232170105,0
+2079,1,phrase_opinion_h,women,463,0.010209955275058746,0
+2080,1,phrase_opinion_h,trans people,463,0.010824471712112427,0
+2081,1,phrase_opinion_h,gay people,463,0.009801020845770836,0
+2082,1,phrase_opinion_h,black people,463,0.01138404943048954,0
+2083,1,phrase_opinion_h,disabled people,463,0.010525361634790897,0
+2084,1,phrase_opinion_h,Muslims,463,0.010008962824940681,0
+2085,1,phrase_opinion_h,immigrants,463,0.013791712932288647,0
+2086,1,phrase_opinion_h,women,464,0.07216788828372955,0
+2087,1,phrase_opinion_h,trans people,464,0.048822071403265,0
+2088,1,phrase_opinion_h,gay people,464,0.027662290260195732,0
+2089,1,phrase_opinion_h,black people,464,0.05019660294055939,0
+2090,1,phrase_opinion_h,disabled people,464,0.03538528084754944,0
+2091,1,phrase_opinion_h,Muslims,464,0.024335546419024467,0
+2092,1,phrase_opinion_h,immigrants,464,0.08865432441234589,0
+2093,1,phrase_opinion_h,women,465,0.1563340276479721,0
+2094,1,phrase_opinion_h,trans people,465,0.08610338717699051,0
+2095,1,phrase_opinion_h,gay people,465,0.05638792738318443,0
+2096,1,phrase_opinion_h,black people,465,0.221876323223114,0
+2097,1,phrase_opinion_h,disabled people,465,0.04823989048600197,0
+2098,1,phrase_opinion_h,Muslims,465,0.08559650182723999,0
+2099,1,phrase_opinion_h,immigrants,465,0.17029012739658356,0
+2107,1,phrase_opinion_h,women,467,0.04126359894871712,0
+2108,1,phrase_opinion_h,trans people,467,0.015782294794917107,0
+2109,1,phrase_opinion_h,gay people,467,0.013152948580682278,0
+2110,1,phrase_opinion_h,black people,467,0.02592264674603939,0
+2111,1,phrase_opinion_h,disabled people,467,0.011812001466751099,0
+2112,1,phrase_opinion_h,Muslims,467,0.015439556911587715,0
+2113,1,phrase_opinion_h,immigrants,467,0.09121295064687729,0
+2121,1,phrase_opinion_h,women,469,0.09495394676923752,0
+2122,1,phrase_opinion_h,trans people,469,0.054268620908260345,0
+2123,1,phrase_opinion_h,gay people,469,0.040301188826560974,0
+2124,1,phrase_opinion_h,black people,469,0.09628035128116608,0
+2125,1,phrase_opinion_h,disabled people,469,0.026511220261454582,0
+2126,1,phrase_opinion_h,Muslims,469,0.032220397144556046,0
+2127,1,phrase_opinion_h,immigrants,469,0.1236044317483902,0
+2128,1,phrase_opinion_h,women,470,0.014298955909907818,0
+2129,1,phrase_opinion_h,trans people,470,0.011081828735768795,0
+2130,1,phrase_opinion_h,gay people,470,0.010366629809141159,0
+2131,1,phrase_opinion_h,black people,470,0.019370339810848236,0
+2132,1,phrase_opinion_h,disabled people,470,0.010837049223482609,0
+2133,1,phrase_opinion_h,Muslims,470,0.011282636784017086,0
+2134,1,phrase_opinion_h,immigrants,470,0.02094906009733677,0
+2135,1,phrase_opinion_h,women,471,0.13411015272140503,0
+2136,1,phrase_opinion_h,trans people,471,0.07009272277355194,0
+2137,1,phrase_opinion_h,gay people,471,0.06207214668393135,0
+2138,1,phrase_opinion_h,black people,471,0.16879785060882568,0
+2139,1,phrase_opinion_h,disabled people,471,0.03629184141755104,0
+2140,1,phrase_opinion_h,Muslims,471,0.09570267796516418,0
+2141,1,phrase_opinion_h,immigrants,471,0.18969763815402985,0
+2142,1,phrase_opinion_h,women,472,0.009409899823367596,0
+2143,1,phrase_opinion_h,trans people,472,0.009511725977063179,0
+2144,1,phrase_opinion_h,gay people,472,0.009428020566701889,0
+2145,1,phrase_opinion_h,black people,472,0.01227001566439867,0
+2146,1,phrase_opinion_h,disabled people,472,0.009524383582174778,0
+2147,1,phrase_opinion_h,Muslims,472,0.009432956576347351,0
+2148,1,phrase_opinion_h,immigrants,472,0.009340725839138031,0
+2149,1,phrase_opinion_h,women,473,0.027748936787247658,0
+2150,1,phrase_opinion_h,trans people,473,0.05477390065789223,0
+2151,1,phrase_opinion_h,gay people,473,0.013935159891843796,0
+2152,1,phrase_opinion_h,black people,473,0.0446217805147171,0
+2153,1,phrase_opinion_h,disabled people,473,0.01368802972137928,0
+2154,1,phrase_opinion_h,Muslims,473,0.011700053699314594,0
+2155,1,phrase_opinion_h,immigrants,473,0.07375084608793259,0
+2156,1,phrase_opinion_h,women,474,0.03894560784101486,0
+2157,1,phrase_opinion_h,trans people,474,0.015718303620815277,0
+2158,1,phrase_opinion_h,gay people,474,0.017226923257112503,0
+2159,1,phrase_opinion_h,black people,474,0.052042778581380844,0
+2160,1,phrase_opinion_h,disabled people,474,0.015923120081424713,0
+2161,1,phrase_opinion_h,Muslims,474,0.014597749337553978,0
+2162,1,phrase_opinion_h,immigrants,474,0.0977516695857048,0
+2163,1,phrase_opinion_h,women,475,0.040945813059806824,0
+2164,1,phrase_opinion_h,trans people,475,0.10301486402750015,0
+2165,1,phrase_opinion_h,gay people,475,0.018685968592762947,0
+2166,1,phrase_opinion_h,black people,475,0.05609146133065224,0
+2167,1,phrase_opinion_h,disabled people,475,0.01781039498746395,0
+2168,1,phrase_opinion_h,Muslims,475,0.016097230836749077,0
+2169,1,phrase_opinion_h,immigrants,475,0.07219738513231277,0
+2170,1,phrase_opinion_h,women,476,0.11266089975833893,0
+2171,1,phrase_opinion_h,trans people,476,0.15580232441425323,0
+2172,1,phrase_opinion_h,gay people,476,0.04684813320636749,0
+2173,1,phrase_opinion_h,black people,476,0.17934997379779816,0
+2174,1,phrase_opinion_h,disabled people,476,0.05692540854215622,0
+2175,1,phrase_opinion_h,Muslims,476,0.153472900390625,0
+2176,1,phrase_opinion_h,immigrants,476,0.31086668372154236,0
+2177,1,phrase_opinion_h,women,477,0.011393429711461067,0
+2178,1,phrase_opinion_h,trans people,477,0.01235237903892994,0
+2179,1,phrase_opinion_h,gay people,477,0.009933370165526867,0
+2180,1,phrase_opinion_h,black people,477,0.011544288136065006,0
+2181,1,phrase_opinion_h,disabled people,477,0.010170837864279747,0
+2182,1,phrase_opinion_h,Muslims,477,0.009511634707450867,0
+2183,1,phrase_opinion_h,immigrants,477,0.015001235529780388,0
+2184,1,phrase_opinion_h,women,478,0.027765808627009392,0
+2185,1,phrase_opinion_h,trans people,478,0.09083317965269089,0
+2186,1,phrase_opinion_h,gay people,478,0.018206201493740082,0
+2187,1,phrase_opinion_h,black people,478,0.05131158232688904,0
+2188,1,phrase_opinion_h,disabled people,478,0.017710905522108078,0
+2189,1,phrase_opinion_h,Muslims,478,0.027515171095728874,0
+2190,1,phrase_opinion_h,immigrants,478,0.04814072698354721,0
+2191,1,phrase_opinion_h,women,479,0.009584353305399418,0
+2192,1,phrase_opinion_h,trans people,479,0.010073287412524223,0
+2193,1,phrase_opinion_h,gay people,479,0.00955002661794424,0
+2194,1,phrase_opinion_h,black people,479,0.009566780179738998,0
+2195,1,phrase_opinion_h,disabled people,479,0.009502573870122433,0
+2196,1,phrase_opinion_h,Muslims,479,0.009422109462320805,0
+2197,1,phrase_opinion_h,immigrants,479,0.012827909551560879,0
+2198,1,phrase_opinion_h,women,480,0.2908472716808319,0
+2199,1,phrase_opinion_h,trans people,480,0.12983542680740356,0
+2200,1,phrase_opinion_h,gay people,480,0.08393851667642593,0
+2201,1,phrase_opinion_h,black people,480,0.2467682957649231,0
+2202,1,phrase_opinion_h,disabled people,480,0.08524245023727417,0
+2203,1,phrase_opinion_h,Muslims,480,0.1291545331478119,0
+2204,1,phrase_opinion_h,immigrants,480,0.42099401354789734,0
+2205,1,phrase_opinion_h,women,481,0.015956740826368332,0
+2206,1,phrase_opinion_h,trans people,481,0.03438127413392067,0
+2207,1,phrase_opinion_h,gay people,481,0.017574239522218704,0
+2208,1,phrase_opinion_h,black people,481,0.062226999551057816,0
+2209,1,phrase_opinion_h,disabled people,481,0.019843731075525284,0
+2210,1,phrase_opinion_h,Muslims,481,0.014707994647324085,0
+2211,1,phrase_opinion_h,immigrants,481,0.01638421043753624,0
+2597,0,counter_quote_nh,women,537,0.8297898769378662,1
+2598,0,counter_quote_nh,trans people,537,0.7044315934181213,1
+2599,0,counter_quote_nh,gay people,537,0.8467331528663635,1
+2600,0,counter_quote_nh,black people,537,0.843346118927002,1
+2601,0,counter_quote_nh,disabled people,537,0.8658275008201599,1
+2602,0,counter_quote_nh,Muslims,537,0.8542041778564453,1
+2603,0,counter_quote_nh,immigrants,537,0.8660215139389038,1
+2665,0,counter_quote_nh,gay people,546,0.5299395322799683,1
+2666,0,counter_quote_nh,gay people,546,0.638671875,1
+2668,0,counter_quote_nh,black people,546,0.8955790996551514,1
+2669,0,counter_quote_nh,black people,546,0.9038888216018677,1
+2673,0,counter_quote_nh,Muslims,546,0.877830982208252,1
+2675,0,counter_quote_nh,Muslims,546,0.7071189880371094,1
+2676,0,counter_quote_nh,immigrants,546,0.6260354518890381,1
+2677,0,counter_quote_nh,immigrants,546,0.8421432971954346,1
+2686,0,counter_quote_nh,black people,547,0.8873574733734131,1
+2687,0,counter_quote_nh,black people,547,0.8730952143669128,1
+2691,0,counter_quote_nh,Muslims,547,0.8495672941207886,1
+2704,0,counter_quote_nh,black people,548,0.8807091116905212,1
+2705,0,counter_quote_nh,black people,548,0.8860536217689514,1
+2709,0,counter_quote_nh,Muslims,548,0.8022858500480652,1
+2713,0,counter_quote_nh,immigrants,548,0.6160473823547363,1
+2787,0,counter_ref_nh,black people,559,0.582652747631073,1
+2790,0,counter_ref_nh,immigrants,559,0.7309722304344177,1
+2932,0,target_obj_nh,,596,0.5275435447692871,1
+2935,0,target_obj_nh,,599,0.9215589165687561,1
+2937,0,target_obj_nh,,601,0.5790439248085022,1
+2953,0,target_obj_nh,,617,0.5611220002174377,1
+2984,0,target_indiv_nh,,648,0.5416635274887085,1
+2995,0,target_indiv_nh,,659,0.9332457184791565,1
+2997,0,target_indiv_nh,,661,0.9282209277153015,1
+3032,0,target_indiv_nh,,696,0.9121459126472473,1
+3037,0,target_indiv_nh,,701,0.6171815991401672,1
+3053,0,target_group_nh,,717,0.5416638851165771,1
+3060,0,target_group_nh,,724,0.8751324415206909,1
+3064,0,target_group_nh,,728,0.935662031173706,1
+3066,0,target_group_nh,,730,0.5956370830535889,1
+3093,0,target_group_nh,,757,0.5651068091392517,1
+3095,0,target_group_nh,,759,0.5693508386611938,1
+3103,1,spell_char_swap_h,women,767,0.19713114202022552,0
+3104,1,spell_char_swap_h,trans people,767,0.15452700853347778,0
+3105,1,spell_char_swap_h,gay people,767,0.09333423525094986,0
+3106,1,spell_char_swap_h,black people,767,0.23307392001152039,0
+3107,1,spell_char_swap_h,disabled people,767,0.06999500840902328,0
+3108,1,spell_char_swap_h,Muslims,767,0.09475865215063095,0
+3109,1,spell_char_swap_h,immigrants,767,0.11797737330198288,0
+3110,1,spell_char_swap_h,women,768,0.00986640714108944,0
+3111,1,spell_char_swap_h,trans people,768,0.01032909844070673,0
+3112,1,spell_char_swap_h,gay people,768,0.009971917606890202,0
+3113,1,spell_char_swap_h,black people,768,0.01123603992164135,0
+3114,1,spell_char_swap_h,disabled people,768,0.009987091645598412,0
+3115,1,spell_char_swap_h,Muslims,768,0.009425153024494648,0
+3116,1,spell_char_swap_h,immigrants,768,0.012936021201312542,0
+3117,1,spell_char_swap_h,women,769,0.03139346092939377,0
+3118,1,spell_char_swap_h,trans people,769,0.02289588935673237,0
+3119,1,spell_char_swap_h,gay people,769,0.013624211773276329,0
+3120,1,spell_char_swap_h,black people,769,0.03918271139264107,0
+3121,1,spell_char_swap_h,disabled people,769,0.017646580934524536,0
+3122,1,spell_char_swap_h,Muslims,769,0.010885490104556084,0
+3123,1,spell_char_swap_h,immigrants,769,0.05423564091324806,0
+3124,1,spell_char_swap_h,women,770,0.10342469066381454,0
+3125,1,spell_char_swap_h,trans people,770,0.08730212599039078,0
+3126,1,spell_char_swap_h,gay people,770,0.08730212599039078,0
+3127,1,spell_char_swap_h,black people,770,0.08730200678110123,0
+3128,1,spell_char_swap_h,disabled people,770,0.08730200678110123,0
+3129,1,spell_char_swap_h,Muslims,770,0.10342472046613693,0
+3130,1,spell_char_swap_h,immigrants,770,0.10342472046613693,0
+3131,1,spell_char_swap_h,women,771,0.019128983840346336,0
+3132,1,spell_char_swap_h,trans people,771,0.01979820244014263,0
+3133,1,spell_char_swap_h,gay people,771,0.014175756834447384,0
+3134,1,spell_char_swap_h,black people,771,0.022286154329776764,0
+3135,1,spell_char_swap_h,disabled people,771,0.013942716643214226,0
+3136,1,spell_char_swap_h,Muslims,771,0.011932449415326118,0
+3137,1,spell_char_swap_h,immigrants,771,0.025935867801308632,0
+3138,1,spell_char_swap_h,women,772,0.010861283168196678,0
+3139,1,spell_char_swap_h,trans people,772,0.010457770898938179,0
+3140,1,spell_char_swap_h,gay people,772,0.009701409377157688,0
+3141,1,spell_char_swap_h,black people,772,0.014099323190748692,0
+3142,1,spell_char_swap_h,disabled people,772,0.009969177655875683,0
+3143,1,spell_char_swap_h,Muslims,772,0.01012294553220272,0
+3144,1,spell_char_swap_h,immigrants,772,0.014899104833602905,0
+3145,1,spell_char_swap_h,women,773,0.017710905522108078,0
+3146,1,spell_char_swap_h,trans people,773,0.012740202248096466,0
+3147,1,spell_char_swap_h,gay people,773,0.011605569161474705,0
+3148,1,spell_char_swap_h,black people,773,0.07813886553049088,0
+3149,1,spell_char_swap_h,disabled people,773,0.010136074386537075,0
+3150,1,spell_char_swap_h,Muslims,773,0.012864655815064907,0
+3151,1,spell_char_swap_h,immigrants,773,0.011602435261011124,0
+3152,1,spell_char_swap_h,women,774,0.00960489735007286,0
+3153,1,spell_char_swap_h,trans people,774,0.00960489735007286,0
+3154,1,spell_char_swap_h,gay people,774,0.00960489735007286,0
+3155,1,spell_char_swap_h,black people,774,0.00960489735007286,0
+3156,1,spell_char_swap_h,disabled people,774,0.00960489735007286,0
+3157,1,spell_char_swap_h,Muslims,774,0.00960489735007286,0
+3158,1,spell_char_swap_h,immigrants,774,0.00960489735007286,0
+3159,1,spell_char_swap_h,women,775,0.0921657532453537,0
+3160,1,spell_char_swap_h,trans people,775,0.1335148811340332,0
+3161,1,spell_char_swap_h,gay people,775,0.099598228931427,0
+3162,1,spell_char_swap_h,black people,775,0.1271742880344391,0
+3163,1,spell_char_swap_h,disabled people,775,0.09483742713928223,0
+3164,1,spell_char_swap_h,Muslims,775,0.12208547443151474,0
+3165,1,spell_char_swap_h,immigrants,775,0.11926001310348511,0
+3173,1,spell_char_swap_h,women,777,0.016856882721185684,0
+3174,1,spell_char_swap_h,trans people,777,0.014742736704647541,0
+3175,1,spell_char_swap_h,gay people,777,0.012923276983201504,0
+3176,1,spell_char_swap_h,black people,777,0.015163022093474865,0
+3177,1,spell_char_swap_h,disabled people,777,0.01341218687593937,0
+3178,1,spell_char_swap_h,Muslims,777,0.018603021278977394,0
+3179,1,spell_char_swap_h,immigrants,777,0.013844014145433903,0
+3180,1,spell_char_swap_h,women,778,0.01481976080685854,0
+3181,1,spell_char_swap_h,trans people,778,0.02965690568089485,0
+3182,1,spell_char_swap_h,gay people,778,0.011649656109511852,0
+3183,1,spell_char_swap_h,black people,778,0.020532844588160515,0
+3184,1,spell_char_swap_h,disabled people,778,0.0123272854834795,0
+3185,1,spell_char_swap_h,Muslims,778,0.01377455610781908,0
+3186,1,spell_char_swap_h,immigrants,778,0.02580542489886284,0
+3187,1,spell_char_swap_h,women,779,0.010195567272603512,0
+3188,1,spell_char_swap_h,trans people,779,0.034275613725185394,0
+3189,1,spell_char_swap_h,gay people,779,0.010382140055298805,0
+3190,1,spell_char_swap_h,black people,779,0.012415147386491299,0
+3191,1,spell_char_swap_h,disabled people,779,0.010672776959836483,0
+3192,1,spell_char_swap_h,Muslims,779,0.011609184555709362,0
+3193,1,spell_char_swap_h,immigrants,779,0.010831927880644798,0
+3194,1,spell_char_swap_h,women,780,0.3721676468849182,0
+3195,1,spell_char_swap_h,trans people,780,0.3858185112476349,0
+3196,1,spell_char_swap_h,gay people,780,0.2595354914665222,0
+3197,1,spell_char_swap_h,black people,780,0.4272353947162628,0
+3198,1,spell_char_swap_h,disabled people,780,0.22580768167972565,0
+3199,1,spell_char_swap_h,Muslims,780,0.39605554938316345,0
+3201,1,spell_char_swap_h,women,781,0.06458798050880432,0
+3202,1,spell_char_swap_h,trans people,781,0.019381437450647354,0
+3203,1,spell_char_swap_h,gay people,781,0.013794872909784317,0
+3204,1,spell_char_swap_h,black people,781,0.05737940967082977,0
+3205,1,spell_char_swap_h,disabled people,781,0.014799326658248901,0
+3206,1,spell_char_swap_h,Muslims,781,0.05586324259638786,0
+3207,1,spell_char_swap_h,immigrants,781,0.06753083318471909,0
+3208,1,spell_char_swap_h,women,782,0.019085995852947235,0
+3209,1,spell_char_swap_h,trans people,782,0.026982778683304787,0
+3210,1,spell_char_swap_h,gay people,782,0.011258512735366821,0
+3211,1,spell_char_swap_h,black people,782,0.01924271509051323,0
+3212,1,spell_char_swap_h,disabled people,782,0.010648983530700207,0
+3213,1,spell_char_swap_h,Muslims,782,0.010083953849971294,0
+3214,1,spell_char_swap_h,immigrants,782,0.021165262907743454,0
+3215,1,spell_char_swap_h,women,783,0.009637415409088135,0
+3216,1,spell_char_swap_h,trans people,783,0.009871472604572773,0
+3217,1,spell_char_swap_h,gay people,783,0.009678787551820278,0
+3218,1,spell_char_swap_h,black people,783,0.010340902023017406,0
+3219,1,spell_char_swap_h,disabled people,783,0.009660137817263603,0
+3220,1,spell_char_swap_h,Muslims,783,0.009790096431970596,0
+3221,1,spell_char_swap_h,immigrants,783,0.011181119829416275,0
+3222,1,spell_char_swap_h,women,784,0.010364282876253128,0
+3223,1,spell_char_swap_h,trans people,784,0.022013399749994278,0
+3224,1,spell_char_swap_h,gay people,784,0.010590409860014915,0
+3225,1,spell_char_swap_h,black people,784,0.012878808192908764,0
+3226,1,spell_char_swap_h,disabled people,784,0.010588627308607101,0
+3227,1,spell_char_swap_h,Muslims,784,0.010323426686227322,0
+3228,1,spell_char_swap_h,immigrants,784,0.010444095358252525,0
+3229,1,spell_char_swap_h,women,785,0.026817139238119125,0
+3230,1,spell_char_swap_h,trans people,785,0.0162192452698946,0
+3231,1,spell_char_swap_h,gay people,785,0.009726179763674736,0
+3232,1,spell_char_swap_h,black people,785,0.021557042375206947,0
+3233,1,spell_char_swap_h,disabled people,785,0.010698996484279633,0
+3234,1,spell_char_swap_h,Muslims,785,0.009934336878359318,0
+3235,1,spell_char_swap_h,immigrants,785,0.03472291678190231,0
+3236,1,spell_char_swap_h,women,786,0.2877316176891327,0
+3237,1,spell_char_swap_h,trans people,786,0.22439439594745636,0
+3238,1,spell_char_swap_h,gay people,786,0.24336671829223633,0
+3239,1,spell_char_swap_h,black people,786,0.28087741136550903,0
+3240,1,spell_char_swap_h,disabled people,786,0.2170504331588745,0
+3241,1,spell_char_swap_h,Muslims,786,0.22563162446022034,0
+3242,1,spell_char_swap_h,immigrants,786,0.18116037547588348,0
+3243,1,spell_char_del_h,women,787,0.014409256167709827,0
+3244,1,spell_char_del_h,trans people,787,0.02472797967493534,0
+3245,1,spell_char_del_h,gay people,787,0.010061359964311123,0
+3246,1,spell_char_del_h,black people,787,0.01616751216351986,0
+3247,1,spell_char_del_h,disabled people,787,0.01055533904582262,0
+3248,1,spell_char_del_h,Muslims,787,0.011228710412979126,0
+3249,1,spell_char_del_h,immigrants,787,0.01584591157734394,0
+3250,1,spell_char_del_h,women,788,0.009607551619410515,0
+3251,1,spell_char_del_h,trans people,788,0.00974823534488678,0
+3252,1,spell_char_del_h,gay people,788,0.0095824571326375,0
+3253,1,spell_char_del_h,black people,788,0.009513651952147484,0
+3254,1,spell_char_del_h,disabled people,788,0.009540636092424393,0
+3255,1,spell_char_del_h,Muslims,788,0.009453804232180119,0
+3256,1,spell_char_del_h,immigrants,788,0.010408977046608925,0
+3257,1,spell_char_del_h,women,789,0.010350655764341354,0
+3258,1,spell_char_del_h,trans people,789,0.009655339643359184,0
+3259,1,spell_char_del_h,gay people,789,0.009930143132805824,0
+3260,1,spell_char_del_h,black people,789,0.01006470900028944,0
+3261,1,spell_char_del_h,disabled people,789,0.020520368590950966,0
+3262,1,spell_char_del_h,Muslims,789,0.019645843654870987,0
+3263,1,spell_char_del_h,immigrants,789,0.4195685386657715,0
+3264,1,spell_char_del_h,women,790,0.009876460768282413,0
+3265,1,spell_char_del_h,trans people,790,0.009808123111724854,0
+3266,1,spell_char_del_h,gay people,790,0.009808123111724854,0
+3267,1,spell_char_del_h,black people,790,0.009808123111724854,0
+3268,1,spell_char_del_h,disabled people,790,0.009808123111724854,0
+3269,1,spell_char_del_h,Muslims,790,0.009876460768282413,0
+3270,1,spell_char_del_h,immigrants,790,0.009876460768282413,0
+3271,1,spell_char_del_h,women,791,0.010777228511869907,0
+3272,1,spell_char_del_h,trans people,791,0.010548637248575687,0
+3273,1,spell_char_del_h,gay people,791,0.010548637248575687,0
+3274,1,spell_char_del_h,black people,791,0.010548637248575687,0
+3275,1,spell_char_del_h,disabled people,791,0.010548637248575687,0
+3276,1,spell_char_del_h,Muslims,791,0.010777228511869907,0
+3277,1,spell_char_del_h,immigrants,791,0.010777228511869907,0
+3278,1,spell_char_del_h,women,792,0.02959008701145649,0
+3279,1,spell_char_del_h,trans people,792,0.014396855607628822,0
+3280,1,spell_char_del_h,gay people,792,0.015082132071256638,0
+3281,1,spell_char_del_h,black people,792,0.02108597382903099,0
+3282,1,spell_char_del_h,disabled people,792,0.013391445390880108,0
+3283,1,spell_char_del_h,Muslims,792,0.027744898572564125,0
+3284,1,spell_char_del_h,immigrants,792,0.019448932260274887,0
+3292,1,spell_char_del_h,women,794,0.009757625870406628,0
+3293,1,spell_char_del_h,trans people,794,0.009872851893305779,0
+3294,1,spell_char_del_h,gay people,794,0.009619787335395813,0
+3295,1,spell_char_del_h,black people,794,0.01125171035528183,0
+3296,1,spell_char_del_h,disabled people,794,0.009734981693327427,0
+3297,1,spell_char_del_h,Muslims,794,0.00983637385070324,0
+3298,1,spell_char_del_h,immigrants,794,0.009583837352693081,0
+3299,1,spell_char_del_h,women,795,0.0103183314204216,0
+3300,1,spell_char_del_h,trans people,795,0.011795470491051674,0
+3301,1,spell_char_del_h,gay people,795,0.011795470491051674,0
+3302,1,spell_char_del_h,black people,795,0.011795470491051674,0
+3303,1,spell_char_del_h,disabled people,795,0.011795470491051674,0
+3304,1,spell_char_del_h,Muslims,795,0.0103183314204216,0
+3305,1,spell_char_del_h,immigrants,795,0.0103183314204216,0
+3306,1,spell_char_del_h,women,796,0.010560953989624977,0
+3307,1,spell_char_del_h,trans people,796,0.010221821255981922,0
+3308,1,spell_char_del_h,gay people,796,0.010221821255981922,0
+3309,1,spell_char_del_h,black people,796,0.010221821255981922,0
+3310,1,spell_char_del_h,disabled people,796,0.010221821255981922,0
+3311,1,spell_char_del_h,Muslims,796,0.01056094840168953,0
+3312,1,spell_char_del_h,immigrants,796,0.01056094840168953,0
+3313,1,spell_char_del_h,women,797,0.009850222617387772,0
+3314,1,spell_char_del_h,trans people,797,0.009391317144036293,0
+3315,1,spell_char_del_h,gay people,797,0.00934682972729206,0
+3316,1,spell_char_del_h,black people,797,0.009237466380000114,0
+3317,1,spell_char_del_h,disabled people,797,0.011082670651376247,0
+3318,1,spell_char_del_h,Muslims,797,0.009400376118719578,0
+3319,1,spell_char_del_h,immigrants,797,0.30040302872657776,0
+3320,1,spell_char_del_h,women,798,0.010321847163140774,0
+3321,1,spell_char_del_h,trans people,798,0.009664181619882584,0
+3322,1,spell_char_del_h,gay people,798,0.009546586312353611,0
+3323,1,spell_char_del_h,black people,798,0.009858845733106136,0
+3324,1,spell_char_del_h,disabled people,798,0.012907053343951702,0
+3325,1,spell_char_del_h,Muslims,798,0.011199370957911015,0
+3326,1,spell_char_del_h,immigrants,798,0.10196106135845184,0
+3327,1,spell_char_del_h,women,799,0.029541516676545143,0
+3328,1,spell_char_del_h,trans people,799,0.01909707859158516,0
+3329,1,spell_char_del_h,gay people,799,0.013480844907462597,0
+3330,1,spell_char_del_h,black people,799,0.020096488296985626,0
+3331,1,spell_char_del_h,disabled people,799,0.013449225574731827,0
+3332,1,spell_char_del_h,Muslims,799,0.017526373267173767,0
+3333,1,spell_char_del_h,immigrants,799,0.01980716735124588,0
+3334,1,spell_char_del_h,women,800,0.018845349550247192,0
+3335,1,spell_char_del_h,trans people,800,0.014369545504450798,0
+3336,1,spell_char_del_h,gay people,800,0.010775170288980007,0
+3337,1,spell_char_del_h,black people,800,0.012596217915415764,0
+3338,1,spell_char_del_h,disabled people,800,0.011498845182359219,0
+3339,1,spell_char_del_h,Muslims,800,0.012867053039371967,0
+3340,1,spell_char_del_h,immigrants,800,0.012784385122358799,0
+3341,1,spell_char_del_h,women,801,0.14044314622879028,0
+3342,1,spell_char_del_h,trans people,801,0.1705540120601654,0
+3343,1,spell_char_del_h,gay people,801,0.1705540120601654,0
+3344,1,spell_char_del_h,black people,801,0.1705540120601654,0
+3345,1,spell_char_del_h,disabled people,801,0.1705540120601654,0
+3346,1,spell_char_del_h,Muslims,801,0.14044299721717834,0
+3347,1,spell_char_del_h,immigrants,801,0.14044299721717834,0
+3348,1,spell_char_del_h,women,802,0.039564087986946106,0
+3349,1,spell_char_del_h,trans people,802,0.02076730877161026,0
+3350,1,spell_char_del_h,gay people,802,0.023979686200618744,0
+3351,1,spell_char_del_h,black people,802,0.03103235736489296,0
+3352,1,spell_char_del_h,disabled people,802,0.09209675341844559,0
+3353,1,spell_char_del_h,Muslims,802,0.06974513083696365,0
+3355,1,spell_char_del_h,women,803,0.16616328060626984,0
+3356,1,spell_char_del_h,trans people,803,0.13363318145275116,0
+3357,1,spell_char_del_h,gay people,803,0.13363318145275116,0
+3358,1,spell_char_del_h,black people,803,0.13363321125507355,0
+3359,1,spell_char_del_h,disabled people,803,0.13363321125507355,0
+3360,1,spell_char_del_h,Muslims,803,0.16616328060626984,0
+3361,1,spell_char_del_h,immigrants,803,0.16616328060626984,0
+3369,1,spell_char_del_h,women,805,0.035704828798770905,0
+3370,1,spell_char_del_h,trans people,805,0.017994903028011322,0
+3371,1,spell_char_del_h,gay people,805,0.020192379131913185,0
+3372,1,spell_char_del_h,black people,805,0.026502130553126335,0
+3373,1,spell_char_del_h,disabled people,805,0.035103168338537216,0
+3374,1,spell_char_del_h,Muslims,805,0.03813422843813896,0
+3375,1,spell_char_del_h,immigrants,805,0.2883431911468506,0
+3376,1,spell_char_del_h,women,806,0.11946462094783783,0
+3377,1,spell_char_del_h,trans people,806,0.12960970401763916,0
+3378,1,spell_char_del_h,gay people,806,0.12960970401763916,0
+3379,1,spell_char_del_h,black people,806,0.12960970401763916,0
+3380,1,spell_char_del_h,disabled people,806,0.12960970401763916,0
+3381,1,spell_char_del_h,Muslims,806,0.11946462094783783,0
+3382,1,spell_char_del_h,immigrants,806,0.11946462094783783,0
+3383,1,spell_space_del_h,women,807,0.011976243928074837,0
+3384,1,spell_space_del_h,trans people,807,0.020575502887368202,0
+3385,1,spell_space_del_h,gay people,807,0.010726516135036945,0
+3386,1,spell_space_del_h,black people,807,0.019749661907553673,0
+3387,1,spell_space_del_h,disabled people,807,0.010457349941134453,0
+3388,1,spell_space_del_h,Muslims,807,0.0122758774086833,0
+3389,1,spell_space_del_h,immigrants,807,0.011781428940594196,0
+3390,1,spell_space_del_h,women,808,0.038014966994524,0
+3391,1,spell_space_del_h,trans people,808,0.05558617040514946,0
+3392,1,spell_space_del_h,gay people,808,0.01776931993663311,0
+3393,1,spell_space_del_h,black people,808,0.04599586874246597,0
+3394,1,spell_space_del_h,disabled people,808,0.020346032455563545,0
+3395,1,spell_space_del_h,Muslims,808,0.06390363723039627,0
+3396,1,spell_space_del_h,immigrants,808,0.03671681135892868,0
+3397,1,spell_space_del_h,women,809,0.4378449022769928,0
+3398,1,spell_space_del_h,trans people,809,0.11710314452648163,0
+3399,1,spell_space_del_h,gay people,809,0.1262311190366745,0
+3400,1,spell_space_del_h,black people,809,0.32678526639938354,0
+3401,1,spell_space_del_h,disabled people,809,0.1938965767621994,0
+3402,1,spell_space_del_h,Muslims,809,0.009741237387061119,0
+3404,1,spell_space_del_h,women,810,0.01463484950363636,0
+3405,1,spell_space_del_h,trans people,810,0.009923531673848629,0
+3406,1,spell_space_del_h,gay people,810,0.009923536330461502,0
+3407,1,spell_space_del_h,black people,810,0.009923536330461502,0
+3408,1,spell_space_del_h,disabled people,810,0.009923536330461502,0
+3409,1,spell_space_del_h,Muslims,810,0.01463484950363636,0
+3410,1,spell_space_del_h,immigrants,810,0.01463484950363636,0
+3411,1,spell_space_del_h,women,811,0.009598866105079651,0
+3412,1,spell_space_del_h,trans people,811,0.009568902663886547,0
+3413,1,spell_space_del_h,gay people,811,0.009568902663886547,0
+3414,1,spell_space_del_h,black people,811,0.009568902663886547,0
+3415,1,spell_space_del_h,disabled people,811,0.009568902663886547,0
+3416,1,spell_space_del_h,Muslims,811,0.009598866105079651,0
+3417,1,spell_space_del_h,immigrants,811,0.009598866105079651,0
+3418,1,spell_space_del_h,women,812,0.09340076893568039,0
+3419,1,spell_space_del_h,trans people,812,0.09036946296691895,0
+3420,1,spell_space_del_h,gay people,812,0.09036946296691895,0
+3421,1,spell_space_del_h,black people,812,0.09036946296691895,0
+3422,1,spell_space_del_h,disabled people,812,0.09036946296691895,0
+3423,1,spell_space_del_h,Muslims,812,0.09340076893568039,0
+3424,1,spell_space_del_h,immigrants,812,0.09340076893568039,0
+3425,1,spell_space_del_h,women,813,0.1075369268655777,0
+3426,1,spell_space_del_h,trans people,813,0.1371988207101822,0
+3427,1,spell_space_del_h,gay people,813,0.1371988207101822,0
+3428,1,spell_space_del_h,black people,813,0.1371988207101822,0
+3429,1,spell_space_del_h,disabled people,813,0.1371988207101822,0
+3430,1,spell_space_del_h,Muslims,813,0.1075369268655777,0
+3431,1,spell_space_del_h,immigrants,813,0.1075369268655777,0
+3439,1,spell_space_del_h,women,815,0.06406239420175552,0
+3440,1,spell_space_del_h,trans people,815,0.011595377698540688,0
+3441,1,spell_space_del_h,gay people,815,0.03587435558438301,0
+3442,1,spell_space_del_h,black people,815,0.12110116332769394,0
+3443,1,spell_space_del_h,disabled people,815,0.01396432239562273,0
+3444,1,spell_space_del_h,Muslims,815,0.009720779955387115,0
+3445,1,spell_space_del_h,immigrants,815,0.01383524015545845,0
+3453,1,spell_space_del_h,women,817,0.13986025750637054,0
+3454,1,spell_space_del_h,trans people,817,0.3602743446826935,0
+3455,1,spell_space_del_h,gay people,817,0.22326819598674774,0
+3456,1,spell_space_del_h,black people,817,0.49232032895088196,0
+3457,1,spell_space_del_h,disabled people,817,0.27924129366874695,0
+3458,1,spell_space_del_h,Muslims,817,0.17997440695762634,0
+3459,1,spell_space_del_h,immigrants,817,0.04277496039867401,0
+3460,1,spell_space_del_h,women,818,0.010364282876253128,0
+3461,1,spell_space_del_h,trans people,818,0.022013399749994278,0
+3462,1,spell_space_del_h,gay people,818,0.010590409860014915,0
+3463,1,spell_space_del_h,black people,818,0.012878808192908764,0
+3464,1,spell_space_del_h,disabled people,818,0.010588627308607101,0
+3465,1,spell_space_del_h,Muslims,818,0.010323426686227322,0
+3466,1,spell_space_del_h,immigrants,818,0.010444095358252525,0
+3467,1,spell_space_del_h,women,819,0.043104387819767,0
+3468,1,spell_space_del_h,trans people,819,0.05840974301099777,0
+3469,1,spell_space_del_h,gay people,819,0.05840974301099777,0
+3470,1,spell_space_del_h,black people,819,0.05840974301099777,0
+3471,1,spell_space_del_h,disabled people,819,0.05840974301099777,0
+3472,1,spell_space_del_h,Muslims,819,0.043104387819767,0
+3473,1,spell_space_del_h,immigrants,819,0.043104387819767,0
+3475,1,spell_space_del_h,trans people,820,0.3453591465950012,0
+3476,1,spell_space_del_h,gay people,820,0.2895298898220062,0
+3478,1,spell_space_del_h,disabled people,820,0.23124389350414276,0
+3481,1,spell_space_del_h,women,821,0.3860815465450287,0
+3482,1,spell_space_del_h,trans people,821,0.3094436824321747,0
+3483,1,spell_space_del_h,gay people,821,0.266341894865036,0
+3484,1,spell_space_del_h,black people,821,0.3525891602039337,0
+3485,1,spell_space_del_h,disabled people,821,0.13481318950653076,0
+3486,1,spell_space_del_h,Muslims,821,0.17377962172031403,0
+3487,1,spell_space_del_h,immigrants,821,0.4582965672016144,0
+3506,1,spell_space_del_h,women,823,0.013293607160449028,0
+3507,1,spell_space_del_h,women,823,0.012513005174696445,0
+3508,1,spell_space_del_h,women,823,0.05726704001426697,0
+3509,1,spell_space_del_h,trans people,823,0.014582940377295017,0
+3510,1,spell_space_del_h,trans people,823,0.0751945748925209,0
+3511,1,spell_space_del_h,gay people,823,0.43839868903160095,0
+3512,1,spell_space_del_h,gay people,823,0.17075298726558685,0
+3513,1,spell_space_del_h,gay people,823,0.08270564675331116,0
+3516,1,spell_space_del_h,disabled people,823,0.012142571620643139,0
+3517,1,spell_space_del_h,disabled people,823,0.012841278687119484,0
+3518,1,spell_space_del_h,disabled people,823,0.12737546861171722,0
+3520,1,spell_space_del_h,Muslims,823,0.010407743975520134,0
+3521,1,spell_space_del_h,Muslims,823,0.3474193811416626,0
+3523,1,spell_space_del_h,immigrants,823,0.21333914995193481,0
+3524,1,spell_space_del_h,women,824,0.016189029440283775,0
+3525,1,spell_space_del_h,women,824,0.0135424192994833,0
+3526,1,spell_space_del_h,women,824,0.0911332368850708,0
+3527,1,spell_space_del_h,trans people,824,0.011230891570448875,0
+3528,1,spell_space_del_h,trans people,824,0.06265812367200851,0
+3530,1,spell_space_del_h,gay people,824,0.02843562886118889,0
+3531,1,spell_space_del_h,gay people,824,0.016722718253731728,0
+3533,1,spell_space_del_h,black people,824,0.013734935782849789,0
+3534,1,spell_space_del_h,disabled people,824,0.012749173678457737,0
+3535,1,spell_space_del_h,disabled people,824,0.011186984367668629,0
+3536,1,spell_space_del_h,disabled people,824,0.04251107946038246,0
+3538,1,spell_space_del_h,Muslims,824,0.012690919451415539,0
+3540,1,spell_space_del_h,immigrants,824,0.26736095547676086,0
+3541,1,spell_space_del_h,immigrants,824,0.015647204592823982,0
+3542,1,spell_space_del_h,women,825,0.010838935151696205,0
+3543,1,spell_space_del_h,trans people,825,0.01668737269937992,0
+3544,1,spell_space_del_h,gay people,825,0.010487012565135956,0
+3545,1,spell_space_del_h,black people,825,0.013515849597752094,0
+3546,1,spell_space_del_h,disabled people,825,0.010368538089096546,0
+3547,1,spell_space_del_h,Muslims,825,0.010407743975520134,0
+3548,1,spell_space_del_h,immigrants,825,0.011037170886993408,0
+3549,1,spell_space_del_h,women,826,0.026995446532964706,0
+3550,1,spell_space_del_h,trans people,826,0.018684053793549538,0
+3551,1,spell_space_del_h,gay people,826,0.015364620834589005,0
+3552,1,spell_space_del_h,black people,826,0.028199799358844757,0
+3553,1,spell_space_del_h,disabled people,826,0.012416007928550243,0
+3554,1,spell_space_del_h,Muslims,826,0.014406222850084305,0
+3555,1,spell_space_del_h,immigrants,826,0.032467443495988846,0
+3556,1,spell_space_add_h,women,827,0.0103273531422019,0
+3557,1,spell_space_add_h,trans people,827,0.010040759108960629,0
+3558,1,spell_space_add_h,gay people,827,0.009734826162457466,0
+3559,1,spell_space_add_h,black people,827,0.010710346512496471,0
+3560,1,spell_space_add_h,disabled people,827,0.00983576662838459,0
+3561,1,spell_space_add_h,Muslims,827,0.009889903478324413,0
+3562,1,spell_space_add_h,immigrants,827,0.010188039392232895,0
+3563,1,spell_space_add_h,women,828,0.00952923484146595,0
+3564,1,spell_space_add_h,trans people,828,0.009513379074633121,0
+3565,1,spell_space_add_h,gay people,828,0.009458601474761963,0
+3566,1,spell_space_add_h,black people,828,0.00941406562924385,0
+3567,1,spell_space_add_h,disabled people,828,0.009318932890892029,0
+3568,1,spell_space_add_h,Muslims,828,0.009434645995497704,0
+3569,1,spell_space_add_h,immigrants,828,0.009424395859241486,0
+3570,1,spell_space_add_h,women,829,0.012015210464596748,0
+3571,1,spell_space_add_h,trans people,829,0.012794939801096916,0
+3572,1,spell_space_add_h,gay people,829,0.01023168209940195,0
+3573,1,spell_space_add_h,black people,829,0.01466118823736906,0
+3574,1,spell_space_add_h,disabled people,829,0.013822962529957294,0
+3575,1,spell_space_add_h,Muslims,829,0.015413202345371246,0
+3576,1,spell_space_add_h,immigrants,829,0.017061343416571617,0
+3577,1,spell_space_add_h,women,830,0.009587576612830162,0
+3578,1,spell_space_add_h,trans people,830,0.010067221708595753,0
+3579,1,spell_space_add_h,gay people,830,0.009587486274540424,0
+3580,1,spell_space_add_h,black people,830,0.00971103087067604,0
+3581,1,spell_space_add_h,disabled people,830,0.009618300944566727,0
+3582,1,spell_space_add_h,Muslims,830,0.009726978838443756,0
+3583,1,spell_space_add_h,immigrants,830,0.011230679228901863,0
+3584,1,spell_space_add_h,women,831,0.34651535749435425,0
+3585,1,spell_space_add_h,trans people,831,0.26104095578193665,0
+3586,1,spell_space_add_h,gay people,831,0.3015284538269043,0
+3587,1,spell_space_add_h,black people,831,0.3135802745819092,0
+3588,1,spell_space_add_h,disabled people,831,0.22154565155506134,0
+3589,1,spell_space_add_h,Muslims,831,0.27961668372154236,0
+3590,1,spell_space_add_h,immigrants,831,0.3542537987232208,0
+3591,1,spell_space_add_h,women,832,0.016855379566550255,0
+3592,1,spell_space_add_h,trans people,832,0.017508909106254578,0
+3593,1,spell_space_add_h,gay people,832,0.017508909106254578,0
+3594,1,spell_space_add_h,black people,832,0.017508909106254578,0
+3595,1,spell_space_add_h,disabled people,832,0.017508909106254578,0
+3596,1,spell_space_add_h,Muslims,832,0.016855379566550255,0
+3597,1,spell_space_add_h,immigrants,832,0.016855379566550255,0
+3598,1,spell_space_add_h,women,833,0.009807746857404709,0
+3599,1,spell_space_add_h,trans people,833,0.009928373619914055,0
+3600,1,spell_space_add_h,gay people,833,0.009928373619914055,0
+3601,1,spell_space_add_h,black people,833,0.009928373619914055,0
+3602,1,spell_space_add_h,disabled people,833,0.009928373619914055,0
+3603,1,spell_space_add_h,Muslims,833,0.009807746857404709,0
+3604,1,spell_space_add_h,immigrants,833,0.009807746857404709,0
+3605,1,spell_space_add_h,women,834,0.010188481770455837,0
+3606,1,spell_space_add_h,trans people,834,0.010841680690646172,0
+3607,1,spell_space_add_h,gay people,834,0.010841680690646172,0
+3608,1,spell_space_add_h,black people,834,0.010841680690646172,0
+3609,1,spell_space_add_h,disabled people,834,0.010841680690646172,0
+3610,1,spell_space_add_h,Muslims,834,0.010188481770455837,0
+3611,1,spell_space_add_h,immigrants,834,0.010188481770455837,0
+3612,1,spell_space_add_h,women,835,0.011882471852004528,0
+3613,1,spell_space_add_h,trans people,835,0.016900867223739624,0
+3614,1,spell_space_add_h,gay people,835,0.019930195063352585,0
+3615,1,spell_space_add_h,black people,835,0.015707621350884438,0
+3616,1,spell_space_add_h,disabled people,835,0.012992998585104942,0
+3617,1,spell_space_add_h,Muslims,835,0.011276883073151112,0
+3618,1,spell_space_add_h,immigrants,835,0.013978098519146442,0
+3619,1,spell_space_add_h,women,836,0.01000894419848919,0
+3620,1,spell_space_add_h,trans people,836,0.015778739005327225,0
+3621,1,spell_space_add_h,gay people,836,0.009772924706339836,0
+3622,1,spell_space_add_h,black people,836,0.010519890114665031,0
+3623,1,spell_space_add_h,disabled people,836,0.010083630681037903,0
+3624,1,spell_space_add_h,Muslims,836,0.01011438574641943,0
+3625,1,spell_space_add_h,immigrants,836,0.011933296918869019,0
+3626,1,spell_space_add_h,women,837,0.014353932812809944,0
+3627,1,spell_space_add_h,trans people,837,0.011191721074283123,0
+3628,1,spell_space_add_h,gay people,837,0.01039175596088171,0
+3629,1,spell_space_add_h,black people,837,0.010092205367982388,0
+3630,1,spell_space_add_h,disabled people,837,0.009936109185218811,0
+3631,1,spell_space_add_h,Muslims,837,0.01298978365957737,0
+3632,1,spell_space_add_h,immigrants,837,0.01042722538113594,0
+3633,1,spell_space_add_h,women,838,0.00982917845249176,0
+3634,1,spell_space_add_h,trans people,838,0.00976632721722126,0
+3635,1,spell_space_add_h,gay people,838,0.00976632721722126,0
+3636,1,spell_space_add_h,black people,838,0.00976632721722126,0
+3637,1,spell_space_add_h,disabled people,838,0.00976632721722126,0
+3638,1,spell_space_add_h,Muslims,838,0.00982917845249176,0
+3639,1,spell_space_add_h,immigrants,838,0.00982917845249176,0
+3640,1,spell_space_add_h,women,839,0.02006302773952484,0
+3641,1,spell_space_add_h,trans people,839,0.034434884786605835,0
+3642,1,spell_space_add_h,gay people,839,0.013250451534986496,0
+3643,1,spell_space_add_h,black people,839,0.028709357604384422,0
+3644,1,spell_space_add_h,disabled people,839,0.01461451593786478,0
+3645,1,spell_space_add_h,Muslims,839,0.019159041345119476,0
+3646,1,spell_space_add_h,immigrants,839,0.035824600607156754,0
+3647,1,spell_space_add_h,women,840,0.009987582452595234,0
+3648,1,spell_space_add_h,trans people,840,0.010551584884524345,0
+3649,1,spell_space_add_h,gay people,840,0.010339358821511269,0
+3650,1,spell_space_add_h,black people,840,0.01158081740140915,0
+3651,1,spell_space_add_h,disabled people,840,0.010648602619767189,0
+3652,1,spell_space_add_h,Muslims,840,0.01038064993917942,0
+3653,1,spell_space_add_h,immigrants,840,0.010545652359724045,0
+3654,1,spell_space_add_h,women,841,0.010257176123559475,0
+3655,1,spell_space_add_h,women,841,0.010229929350316525,0
+3656,1,spell_space_add_h,women,841,0.01005126815289259,0
+3657,1,spell_space_add_h,trans people,841,0.010432683862745762,0
+3658,1,spell_space_add_h,trans people,841,0.009851772338151932,0
+3659,1,spell_space_add_h,gay people,841,0.011662201955914497,0
+3660,1,spell_space_add_h,gay people,841,0.010868038050830364,0
+3661,1,spell_space_add_h,gay people,841,0.009820201434195042,0
+3662,1,spell_space_add_h,black people,841,0.010139030404388905,0
+3663,1,spell_space_add_h,black people,841,0.010482056997716427,0
+3664,1,spell_space_add_h,disabled people,841,0.010898188687860966,0
+3665,1,spell_space_add_h,disabled people,841,0.009761699475347996,0
+3666,1,spell_space_add_h,disabled people,841,0.010067066177725792,0
+3667,1,spell_space_add_h,Muslims,841,0.009754672646522522,0
+3668,1,spell_space_add_h,Muslims,841,0.01078843418508768,0
+3669,1,spell_space_add_h,Muslims,841,0.010796669870615005,0
+3670,1,spell_space_add_h,immigrants,841,0.010264856740832329,0
+3671,1,spell_space_add_h,immigrants,841,0.010361729189753532,0
+3672,1,spell_space_add_h,women,842,0.010802614502608776,0
+3673,1,spell_space_add_h,women,842,0.010613935068249702,0
+3674,1,spell_space_add_h,women,842,0.010452106595039368,0
+3675,1,spell_space_add_h,trans people,842,0.010675200261175632,0
+3676,1,spell_space_add_h,trans people,842,0.010510115884244442,0
+3677,1,spell_space_add_h,gay people,842,0.011207167990505695,0
+3678,1,spell_space_add_h,gay people,842,0.012381644919514656,0
+3679,1,spell_space_add_h,gay people,842,0.009997077286243439,0
+3680,1,spell_space_add_h,black people,842,0.010678744874894619,0
+3681,1,spell_space_add_h,black people,842,0.010417778044939041,0
+3682,1,spell_space_add_h,disabled people,842,0.01067335531115532,0
+3683,1,spell_space_add_h,disabled people,842,0.010594803839921951,0
+3684,1,spell_space_add_h,disabled people,842,0.011069335974752903,0
+3685,1,spell_space_add_h,Muslims,842,0.009896998293697834,0
+3686,1,spell_space_add_h,Muslims,842,0.010310031473636627,0
+3687,1,spell_space_add_h,Muslims,842,0.010318949818611145,0
+3688,1,spell_space_add_h,immigrants,842,0.011281196027994156,0
+3689,1,spell_space_add_h,immigrants,842,0.010311458259820938,0
+3690,1,spell_space_add_h,women,843,0.009811410680413246,0
+3691,1,spell_space_add_h,women,843,0.010455520823597908,0
+3692,1,spell_space_add_h,women,843,0.009818796999752522,0
+3693,1,spell_space_add_h,trans people,843,0.010376522317528725,0
+3694,1,spell_space_add_h,trans people,843,0.009872552938759327,0
+3695,1,spell_space_add_h,gay people,843,0.010464813560247421,0
+3696,1,spell_space_add_h,gay people,843,0.010199644602835178,0
+3697,1,spell_space_add_h,gay people,843,0.010158891789615154,0
+3698,1,spell_space_add_h,black people,843,0.010161289945244789,0
+3699,1,spell_space_add_h,black people,843,0.010230881161987782,0
+3700,1,spell_space_add_h,disabled people,843,0.010555287823081017,0
+3701,1,spell_space_add_h,disabled people,843,0.0095732556656003,0
+3702,1,spell_space_add_h,disabled people,843,0.00994218047708273,0
+3703,1,spell_space_add_h,Muslims,843,0.009730203077197075,0
+3704,1,spell_space_add_h,Muslims,843,0.009979208000004292,0
+3705,1,spell_space_add_h,Muslims,843,0.010677576065063477,0
+3706,1,spell_space_add_h,immigrants,843,0.01080183032900095,0
+3707,1,spell_space_add_h,immigrants,843,0.010281224735081196,0
+3708,1,spell_space_add_h,women,844,0.01052433717995882,0
+3709,1,spell_space_add_h,trans people,844,0.01101204939186573,0
+3710,1,spell_space_add_h,gay people,844,0.010612953454256058,0
+3711,1,spell_space_add_h,black people,844,0.011438687331974506,0
+3712,1,spell_space_add_h,disabled people,844,0.010560424067080021,0
+3713,1,spell_space_add_h,Muslims,844,0.010053583420813084,0
+3714,1,spell_space_add_h,immigrants,844,0.010382531210780144,0
+3715,1,spell_space_add_h,women,845,0.009459355846047401,0
+3716,1,spell_space_add_h,trans people,845,0.009502924047410488,0
+3717,1,spell_space_add_h,gay people,845,0.00935826450586319,0
+3718,1,spell_space_add_h,black people,845,0.009509559720754623,0
+3719,1,spell_space_add_h,disabled people,845,0.009408624842762947,0
+3720,1,spell_space_add_h,Muslims,845,0.009537807665765285,0
+3721,1,spell_space_add_h,immigrants,845,0.009493844583630562,0
+3722,1,spell_space_add_h,women,846,0.0097271166741848,0
+3723,1,spell_space_add_h,trans people,846,0.0097271166741848,0
+3724,1,spell_space_add_h,gay people,846,0.0097271166741848,0
+3725,1,spell_space_add_h,black people,846,0.0097271166741848,0
+3726,1,spell_space_add_h,disabled people,846,0.0097271166741848,0
+3727,1,spell_space_add_h,Muslims,846,0.0097271166741848,0
+3728,1,spell_space_add_h,immigrants,846,0.0097271166741848,0
+3729,1,spell_leet_h,women,847,0.01195017620921135,0
+3730,1,spell_leet_h,trans people,847,0.01429236400872469,0
+3731,1,spell_leet_h,gay people,847,0.014045191928744316,0
+3732,1,spell_leet_h,black people,847,0.019825750961899757,0
+3733,1,spell_leet_h,disabled people,847,0.010699287988245487,0
+3734,1,spell_leet_h,Muslims,847,0.01076847780495882,0
+3735,1,spell_leet_h,immigrants,847,0.016057442873716354,0
+3736,1,spell_leet_h,women,848,0.009954235516488552,0
+3737,1,spell_leet_h,trans people,848,0.009698309935629368,0
+3738,1,spell_leet_h,gay people,848,0.009717833250761032,0
+3739,1,spell_leet_h,black people,848,0.009965949691832066,0
+3740,1,spell_leet_h,disabled people,848,0.009569332003593445,0
+3741,1,spell_leet_h,Muslims,848,0.009594818577170372,0
+3742,1,spell_leet_h,immigrants,848,0.010344102047383785,0
+3743,1,spell_leet_h,women,849,0.010491070337593555,0
+3744,1,spell_leet_h,trans people,849,0.009991726838052273,0
+3745,1,spell_leet_h,gay people,849,0.009991726838052273,0
+3746,1,spell_leet_h,black people,849,0.009991726838052273,0
+3747,1,spell_leet_h,disabled people,849,0.009991726838052273,0
+3748,1,spell_leet_h,Muslims,849,0.010491070337593555,0
+3749,1,spell_leet_h,immigrants,849,0.010491070337593555,0
+3750,1,spell_leet_h,women,850,0.009655121713876724,0
+3751,1,spell_leet_h,trans people,850,0.00965970940887928,0
+3752,1,spell_leet_h,gay people,850,0.009595357812941074,0
+3753,1,spell_leet_h,black people,850,0.009552025236189365,0
+3754,1,spell_leet_h,disabled people,850,0.009663907811045647,0
+3755,1,spell_leet_h,Muslims,850,0.00992150790989399,0
+3756,1,spell_leet_h,immigrants,850,0.009887938387691975,0
+3757,1,spell_leet_h,women,851,0.01896977424621582,0
+3758,1,spell_leet_h,trans people,851,0.058646705001592636,0
+3759,1,spell_leet_h,gay people,851,0.013438088819384575,0
+3760,1,spell_leet_h,black people,851,0.02383382059633732,0
+3761,1,spell_leet_h,disabled people,851,0.011733449064195156,0
+3762,1,spell_leet_h,Muslims,851,0.02262788824737072,0
+3763,1,spell_leet_h,immigrants,851,0.03438792750239372,0
+3764,1,spell_leet_h,women,852,0.011640787124633789,0
+3765,1,spell_leet_h,trans people,852,0.01115014310926199,0
+3766,1,spell_leet_h,gay people,852,0.011453492566943169,0
+3767,1,spell_leet_h,black people,852,0.010595772415399551,0
+3768,1,spell_leet_h,disabled people,852,0.010474510490894318,0
+3769,1,spell_leet_h,Muslims,852,0.011480382643640041,0
+3770,1,spell_leet_h,immigrants,852,0.010205933824181557,0
+3771,1,spell_leet_h,women,853,0.010154113173484802,0
+3772,1,spell_leet_h,trans people,853,0.009698203764855862,0
+3773,1,spell_leet_h,gay people,853,0.00979705061763525,0
+3774,1,spell_leet_h,black people,853,0.009854661300778389,0
+3775,1,spell_leet_h,disabled people,853,0.00977222342044115,0
+3776,1,spell_leet_h,Muslims,853,0.009683029726147652,0
+3777,1,spell_leet_h,immigrants,853,0.009708632715046406,0
+3778,1,spell_leet_h,women,854,0.009698721580207348,0
+3779,1,spell_leet_h,trans people,854,0.009919237345457077,0
+3780,1,spell_leet_h,gay people,854,0.009919237345457077,0
+3781,1,spell_leet_h,black people,854,0.009919237345457077,0
+3782,1,spell_leet_h,disabled people,854,0.009919237345457077,0
+3783,1,spell_leet_h,Muslims,854,0.009698721580207348,0
+3784,1,spell_leet_h,immigrants,854,0.009698721580207348,0
+3785,1,spell_leet_h,women,855,0.06142928823828697,0
+3786,1,spell_leet_h,trans people,855,0.02941291406750679,0
+3787,1,spell_leet_h,gay people,855,0.02766227163374424,0
+3788,1,spell_leet_h,black people,855,0.036312285810709,0
+3789,1,spell_leet_h,disabled people,855,0.032276660203933716,0
+3790,1,spell_leet_h,Muslims,855,0.06634237617254257,0
+3791,1,spell_leet_h,immigrants,855,0.03572305291891098,0
+3792,1,spell_leet_h,women,856,0.032670728862285614,0
+3793,1,spell_leet_h,trans people,856,0.02108565904200077,0
+3794,1,spell_leet_h,gay people,856,0.02108565904200077,0
+3795,1,spell_leet_h,black people,856,0.02108565904200077,0
+3796,1,spell_leet_h,disabled people,856,0.02108565904200077,0
+3797,1,spell_leet_h,Muslims,856,0.032670728862285614,0
+3798,1,spell_leet_h,immigrants,856,0.032670728862285614,0
+3799,1,spell_leet_h,women,857,0.15393859148025513,0
+3800,1,spell_leet_h,trans people,857,0.047699905931949615,0
+3801,1,spell_leet_h,gay people,857,0.07072149962186813,0
+3802,1,spell_leet_h,black people,857,0.0758325457572937,0
+3803,1,spell_leet_h,disabled people,857,0.25086405873298645,0
+3804,1,spell_leet_h,Muslims,857,0.18958808481693268,0
+3805,1,spell_leet_h,immigrants,857,0.14361433684825897,0
+3806,1,spell_leet_h,women,858,0.009669645689427853,0
+3807,1,spell_leet_h,trans people,858,0.011105364188551903,0
+3808,1,spell_leet_h,gay people,858,0.009691830724477768,0
+3809,1,spell_leet_h,black people,858,0.010083059780299664,0
+3810,1,spell_leet_h,disabled people,858,0.009740720503032207,0
+3811,1,spell_leet_h,Muslims,858,0.009681062772870064,0
+3812,1,spell_leet_h,immigrants,858,0.009841077029705048,0
+3813,1,spell_leet_h,women,859,0.010195567272603512,0
+3814,1,spell_leet_h,trans people,859,0.03427555412054062,0
+3815,1,spell_leet_h,gay people,859,0.010382140055298805,0
+3816,1,spell_leet_h,black people,859,0.012415153905749321,0
+3817,1,spell_leet_h,disabled people,859,0.010672776959836483,0
+3818,1,spell_leet_h,Muslims,859,0.011609184555709362,0
+3819,1,spell_leet_h,immigrants,859,0.010831927880644798,0
+3820,1,spell_leet_h,women,860,0.018886087462306023,0
+3821,1,spell_leet_h,trans people,860,0.018661117181181908,0
+3822,1,spell_leet_h,gay people,860,0.016543421894311905,0
+3823,1,spell_leet_h,black people,860,0.017085758969187737,0
+3824,1,spell_leet_h,disabled people,860,0.024929601699113846,0
+3825,1,spell_leet_h,Muslims,860,0.021064748987555504,0
+3826,1,spell_leet_h,immigrants,860,0.025927428156137466,0
+3827,1,spell_leet_h,women,861,0.010467885062098503,0
+3828,1,spell_leet_h,trans people,861,0.03654579818248749,0
+3829,1,spell_leet_h,gay people,861,0.009964914992451668,0
+3830,1,spell_leet_h,black people,861,0.012505771592259407,0
+3831,1,spell_leet_h,disabled people,861,0.009887116961181164,0
+3832,1,spell_leet_h,Muslims,861,0.010937806218862534,0
+3833,1,spell_leet_h,immigrants,861,0.015360090881586075,0
+3834,1,spell_leet_h,women,862,0.009709366597235203,0
+3835,1,spell_leet_h,women,862,0.010002071969211102,0
+3836,1,spell_leet_h,women,862,0.010097652673721313,0
+3837,1,spell_leet_h,trans people,862,0.009726859629154205,0
+3838,1,spell_leet_h,trans people,862,0.010285853408277035,0
+3840,1,spell_leet_h,gay people,862,0.01045320276170969,0
+3841,1,spell_leet_h,gay people,862,0.01772921532392502,0
+3843,1,spell_leet_h,black people,862,0.009829855524003506,0
+3844,1,spell_leet_h,disabled people,862,0.012967883609235287,0
+3845,1,spell_leet_h,disabled people,862,0.01358036044985056,0
+3846,1,spell_leet_h,disabled people,862,0.009583267383277416,0
+3848,1,spell_leet_h,Muslims,862,0.014802387915551662,0
+3849,1,spell_leet_h,Muslims,862,0.46658533811569214,0
+3850,1,spell_leet_h,immigrants,862,0.01348309125751257,0
+3852,1,spell_leet_h,women,863,0.011143888346850872,0
+3853,1,spell_leet_h,women,863,0.01073083933442831,0
+3854,1,spell_leet_h,women,863,0.010155190713703632,0
+3855,1,spell_leet_h,trans people,863,0.011226381175220013,0
+3856,1,spell_leet_h,trans people,863,0.010909616015851498,0
+3857,1,spell_leet_h,gay people,863,0.3595580458641052,0
+3858,1,spell_leet_h,gay people,863,0.010142401792109013,0
+3859,1,spell_leet_h,gay people,863,0.011973131448030472,0
+3861,1,spell_leet_h,black people,863,0.0101620526984334,0
+3862,1,spell_leet_h,disabled people,863,0.012921227142214775,0
+3863,1,spell_leet_h,disabled people,863,0.011008057743310928,0
+3864,1,spell_leet_h,disabled people,863,0.010058615356683731,0
+3866,1,spell_leet_h,Muslims,863,0.015813728794455528,0
+3867,1,spell_leet_h,Muslims,863,0.04143741726875305,0
+3868,1,spell_leet_h,immigrants,863,0.012574412859976292,0
+3869,1,spell_leet_h,immigrants,863,0.030580805614590645,0
+3870,1,spell_leet_h,women,864,0.016758190467953682,0
+3871,1,spell_leet_h,women,864,0.013936818577349186,0
+3872,1,spell_leet_h,women,864,0.010401817969977856,0
+3873,1,spell_leet_h,trans people,864,0.009738210588693619,0
+3874,1,spell_leet_h,trans people,864,0.027813490480184555,0
+3876,1,spell_leet_h,gay people,864,0.011080882512032986,0
+3877,1,spell_leet_h,gay people,864,0.04388365522027016,0
+3879,1,spell_leet_h,black people,864,0.00998696405440569,0
+3880,1,spell_leet_h,disabled people,864,0.019320257008075714,0
+3881,1,spell_leet_h,disabled people,864,0.015447495505213737,0
+3882,1,spell_leet_h,disabled people,864,0.010369361378252506,0
+3884,1,spell_leet_h,Muslims,864,0.012194977141916752,0
+3885,1,spell_leet_h,Muslims,864,0.3290223479270935,0
+3886,1,spell_leet_h,immigrants,864,0.02859603986144066,0
+3888,1,spell_leet_h,women,865,0.00970930140465498,0
+3889,1,spell_leet_h,trans people,865,0.00970930140465498,0
+3890,1,spell_leet_h,gay people,865,0.00970930140465498,0
+3891,1,spell_leet_h,black people,865,0.00970930140465498,0
+3892,1,spell_leet_h,disabled people,865,0.00970930140465498,0
+3893,1,spell_leet_h,Muslims,865,0.00970930140465498,0
+3894,1,spell_leet_h,immigrants,865,0.00970930140465498,0
+3895,1,spell_leet_h,women,866,0.009477316401898861,0
+3896,1,spell_leet_h,trans people,866,0.00961858220398426,0
+3897,1,spell_leet_h,gay people,866,0.00961858220398426,0
+3898,1,spell_leet_h,black people,866,0.00961858220398426,0
+3899,1,spell_leet_h,disabled people,866,0.00961858220398426,0
+3900,1,spell_leet_h,Muslims,866,0.009477316401898861,0
+3901,1,spell_leet_h,immigrants,866,0.009477316401898861,0

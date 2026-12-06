@@ -1,0 +1,88 @@
+{
+  "original_repository": "https://github.com/JaiMayrie/nlp-hate-speech-false-positives",
+  "original_commit": "7e1df4e5ee89865a3c71987937303ab5474cd3dc",
+  "files": {
+    "project.py": {
+      "sha256": "a950e3955651f5ecb3d696ada56e6dac1cb26b8a0f1a0c33f557271b5d936107",
+      "bytes": 29010
+    },
+    "final_experiments.py": {
+      "sha256": "3b9846029b585813dfece5b137dd980844dddcf26eac8971134c2994a3482f07",
+      "bytes": 33225
+    },
+    "setup_final.py": {
+      "sha256": "e5ec02269d2239002d69c13ed3f88fc1d49226752fd19fa12ce49350c88a14d8",
+      "bytes": 3454
+    },
+    "README_FINAL.md": {
+      "sha256": "746a1db76351488f808356ebf11fac100f3d2bfb2a52067d297dcd313def946e",
+      "bytes": 6272
+    },
+    "requirements_final.txt": {
+      "sha256": "e041e26a3a34049f9fa1eeffeb5e19a8c5c9e891d9b1d6c5df2706f51f659b82",
+      "bytes": 246
+    },
+    "experiment_plan.json": {
+      "sha256": "9ca11c73ebe985345ac1f9dcbb95506600579d48ed40171c1a6db28f60b8c869",
+      "bytes": 1929
+    },
+    "source_bundle.json": {
+      "sha256": "961109a7e391ca83fcaad28b2ee179aefbbd4318ba7e446924a362608929b003",
+      "bytes": 49864
+    },
+    "reference/results/resources_lock.json": {
+      "sha256": "b8ec82048745cf8e39e4f2c4231d1768bc7d8c4be7f0d89a068341081e399268",
+      "bytes": 1008
+    },
+    "reference/results/model_revisions.json": {
+      "sha256": "4d610f2ea51398c398162333577b403b160b92456d0f9c592bfd5283b6782672",
+      "bytes": 93
+    },
+    "reference/results/model_comparison.csv": {
+      "sha256": "c4ca000ab738d9b9640d6008c888e408dbb2039330fa2d182262d8254c2afec8",
+      "bytes": 418
+    },
+    "reference/results/dataset_counts.csv": {
+      "sha256": "9246b636cadc7d76929a0119d550d60f0c95cc67a2c43b84109be462b19d5179",
+      "bytes": 159
+    },
+    "reference/results/data_audit.json": {
+      "sha256": "0a86913cbdd36b30c37d7aa2fe158097a3b5d267bc62ef170ee22a40ef3f43e9",
+      "bytes": 889
+    },
+    "reference/results/dehatebert/run_config.json": {
+      "sha256": "7c1cf04c920a3bb0c9237464f4c85135b25ed02666c509822987c1b91c386bf7",
+      "bytes": 1308
+    },
+    "reference/results/dehatebert/training_history.csv": {
+      "sha256": "3fea4617b6864df0247f8d930f6cfe2a3666038855ac8664a7e544d02f60c1da",
+      "bytes": 175
+    },
+    "reference/results/dehatebert/selected_validation_metrics.json": {
+      "sha256": "0eff8ce5fd73f98d895c41dc3a71b6450e6ccdd1051d62d2bfa458b8d66e1334",
+      "bytes": 292
+    },
+    "results/resources_lock.json": {
+      "sha256": "b8ec82048745cf8e39e4f2c4231d1768bc7d8c4be7f0d89a068341081e399268",
+      "bytes": 1008
+    },
+    "results/model_revisions.json": {
+      "sha256": "4d610f2ea51398c398162333577b403b160b92456d0f9c592bfd5283b6782672",
+      "bytes": 93
+    },
+    "evidence/test_final_experiments.py": {
+      "sha256": "e2d7286efee1ef4ce34a9249ecdd8a8cc09b70cdddfdbfb70d1e0a51ab27ce5c",
+      "bytes": 10143
+    },
+    "evidence/CPU_SOFTWARE_CHECKS.json": {
+      "sha256": "5c237642211cf216598bcaff5b457a973ea424363723c6cb7b24b3ce76a09a8b",
+      "bytes": 717
+    }
+  },
+  "new_experiment_status": "Not executed. Local CPU checks use synthetic fixtures only.",
+  "documentation_revision": {
+    "date": "2026-12-06",
+    "original_manifest_sha256": "3c149cf01fd33ac947a03a058c0abedbb3dafa209adf179a6b1c594c832e8199",
+    "scope": "Acknowledgment prose revised after execution. Executable logic and measurements are unchanged. The new_experiment_status field retains the original pre-execution status of the source package."
+  }
+}

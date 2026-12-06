@@ -1,0 +1,11 @@
+dataset,reference,condition,non_hate_n,hate_n,fp_corrected,fp_persisted,fp_new,true_negative_retained,detected_hate_lost,missed_hate_recovered,detected_hate_retained,missed_hate_persisted
+source_test,released,full_unweighted,1329,594,581,165,30,553,90,85,384,35
+source_test,released,frozen_encoder,1329,594,587,159,0,583,212,0,262,120
+source_test,released,full_weighted,1329,594,565,181,36,547,65,81,409,39
+source_test,full_unweighted,frozen_encoder,1329,594,120,75,84,1050,227,20,242,105
+source_test,full_unweighted,full_weighted,1329,594,13,182,35,1099,8,29,461,96
+hatecheck,released,full_unweighted,1165,2563,125,35,26,979,437,37,143,1946
+hatecheck,released,frozen_encoder,1165,2563,100,60,0,1005,397,0,183,1983
+hatecheck,released,full_weighted,1165,2563,121,39,35,970,395,47,185,1936
+hatecheck,full_unweighted,frozen_encoder,1165,2563,42,19,41,1063,80,83,100,2300
+hatecheck,full_unweighted,full_weighted,1165,2563,7,54,20,1084,3,55,177,2328

@@ -1,0 +1,21 @@
+{
+  "project": "Evaluating False Positives in AI Hate-Speech Detection: Identity Mentions and Context",
+  "author": "Jaida Calvin",
+  "protocol": "final-ablations-v1",
+  "question": "How do encoder updates and training class weights affect false positives and missed hate relative to a shared full-fine-tuning control?",
+  "conditions": [
+    {"name": "released", "train": false},
+    {"name": "full_unweighted", "train": true, "encoder_updates": true, "weighted_loss": false},
+    {"name": "frozen_encoder", "train": true, "encoder_updates": false, "weighted_loss": false},
+    {"name": "full_weighted", "train": true, "encoder_updates": true, "weighted_loss": true}
+  ],
+  "settings": {"seed": 42, "epochs": 2, "learning_rate": 0.00002, "batch_size": 8, "gradient_accumulation": 2, "eval_batch_size": 16, "max_length": 128, "weight_decay": 0.01, "warmup_ratio": 0.1, "threshold": 0.5},
+  "selection": "Highest HateXplain validation macro-F1 among trained epochs; earlier epoch wins exact ties.",
+  "class_weights": "N/(2*n_c), from cleaned training labels only; fixed-example mean of weighted cross-entropy.",
+  "frozen_dropout": "Encoder dropout stays active during training in all variants.",
+  "evaluation": ["HateXplain validation", "HateXplain reserved test after checkpoint selection", "HateCheck diagnostic evaluation after checkpoint selection"],
+  "main_metrics": ["macro_f1", "recall_hate", "fpr", "fnr"],
+  "historical_results": "Prior Update 1/2 measurements are preserved as historical references; comparisons use the newly repeated current-runtime control.",
+  "limitations": ["Single seed", "Exploratory follow-up motivated by previously inspected HateCheck results", "Unknown prior exposure of released model to source data", "Common fixed training recipe is not separate hyperparameter optimization for each variant"],
+  "execution_status": "Plan only. The notebook must be run to produce new measurements."
+}

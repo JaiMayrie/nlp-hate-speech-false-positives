@@ -1,0 +1,54 @@
+{
+  "kind": "post_execution_documentation_revision",
+  "date": "2026-12-06",
+  "scope": "Acknowledgment prose and source-package checksums updated after the recorded experiments. Historical run contracts, per-run artifact hashes, predictions, metrics, split identifiers, and training histories are retained unchanged. This is not a new training run.",
+  "original_export_manifest_sha256": "37df62e0cdcdb84bef89bf92dc0482ab62e25fbc126e355b7f4fca16b1a6763b",
+  "original_notebook_sha256": "8a703233c531f99b34afa7d5631a3e2c7766c0dd6af832796454520262bca79e",
+  "revised_notebook_sha256": "bffd850e21179bbb289e885866f57a28d867d70856ff6221f4add39744f9db88",
+  "original_notebook_bundle_sha256": "a773c421119f314ed0642055376264b55e0409d73a438cfc5b772c9c2960092f",
+  "revised_notebook_bundle_sha256": "1a363d2b780c48f65fa5435efe18b582add3aa189c86bb1715aa5e407a40530e",
+  "notebook_outputs_sha256": "331dd10662a04915e3ceaf151d22ece56ecca447cc3d51f694237a26db3cb8f1",
+  "files": {
+    "project.py": {
+      "original_sha256": "27b2c40f8e2c023e8167bac3b634e5a48abfdf9fcdfa247b24bdacf95d0eb35b",
+      "original_bytes": 28931,
+      "revised_sha256": "a950e3955651f5ecb3d696ada56e6dac1cb26b8a0f1a0c33f557271b5d936107",
+      "revised_bytes": 29010,
+      "change_kind": "module_docstring",
+      "semantic_sha256": "16d5af40a78070a2159cb1c987387ee5d80904754a1f112077f7292707d83bf6"
+    },
+    "final_experiments.py": {
+      "original_sha256": "d78bdd864a7cf57003e94717eb86903141f2242e657064a414bc4cb39f8047c6",
+      "original_bytes": 33130,
+      "revised_sha256": "3b9846029b585813dfece5b137dd980844dddcf26eac8971134c2994a3482f07",
+      "revised_bytes": 33225,
+      "change_kind": "module_docstring",
+      "semantic_sha256": "23ff6b8c21397be9076e7fc104aed30e12b5a4a82055064430c216a86d63b790"
+    },
+    "README_FINAL.md": {
+      "original_sha256": "63d22b161d136f17c7ebf28d1728299f711238187837ddf4ac96e720b3886178",
+      "original_bytes": 6373,
+      "revised_sha256": "746a1db76351488f808356ebf11fac100f3d2bfb2a52067d297dcd313def946e",
+      "revised_bytes": 6272,
+      "change_kind": "acknowledgment_prose"
+    },
+    "source_bundle.json": {
+      "original_sha256": "55d0ae191f01665c8aa4519d7b519f022210e4a31b2fbc1418bd494e5e4e293f",
+      "original_bytes": 49047,
+      "revised_sha256": "961109a7e391ca83fcaad28b2ee179aefbbd4318ba7e446924a362608929b003",
+      "revised_bytes": 49864,
+      "change_kind": "stored_source_acknowledgments",
+      "python_content_semantic_sha256": {
+        "project.py": "16d5af40a78070a2159cb1c987387ee5d80904754a1f112077f7292707d83bf6",
+        "update2/analyze_update2.py": "20327b7fc1bd369462e93f07125096a49b16aab6629cb2d12653fd9cec0de713"
+      }
+    },
+    "SOURCE_MANIFEST.json": {
+      "original_sha256": "3c149cf01fd33ac947a03a058c0abedbb3dafa209adf179a6b1c594c832e8199",
+      "original_bytes": 3133,
+      "revised_sha256": "992477578e084e2a4e4c3fa713d2d6ddd68803e3c60669a88d4258dbeab9c9db",
+      "revised_bytes": 3501,
+      "change_kind": "packaging_manifest"
+    }
+  }
+}

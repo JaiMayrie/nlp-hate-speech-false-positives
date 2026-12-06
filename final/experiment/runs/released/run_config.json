@@ -1,0 +1,92 @@
+{
+  "contract": {
+    "protocol_version": "final-ablations-v1",
+    "condition": "released",
+    "model_id": "Hate-speech-CNERG/dehatebert-mono-english",
+    "model_revision": "25d0e4d9122d2a5c283e07405a325e3dfd4a73b3",
+    "original_repository_commit": "7e1df4e5ee89865a3c71987937303ab5474cd3dc",
+    "config": {
+      "seed": 42,
+      "epochs": 2,
+      "learning_rate": 2e-05,
+      "batch_size": 8,
+      "eval_batch_size": 16,
+      "gradient_accumulation": 2,
+      "max_length": 128,
+      "weight_decay": 0.01,
+      "warmup_ratio": 0.1,
+      "threshold": 0.5
+    },
+    "datasets": {
+      "hatecheck": {
+        "n": 3728,
+        "non_hate": 1165,
+        "hate": 2563,
+        "ordered_data_sha256": "796f0835c2570f7a83b2b69a1a5313165b00083115dc9124713cc45a17d0d1c4"
+      },
+      "test": {
+        "n": 1923,
+        "non_hate": 1329,
+        "hate": 594,
+        "ordered_data_sha256": "e54123802f107c0f9b84279bad7d869c5f4e79f80af04e71cd016303fea37b26"
+      },
+      "val": {
+        "n": 1921,
+        "non_hate": 1328,
+        "hate": 593,
+        "ordered_data_sha256": "922a53020cf61699a181e6edf07748695023f44d48e0d20258ef8df139148ea4"
+      },
+      "train": {
+        "n": 15344,
+        "non_hate": 10601,
+        "hate": 4743,
+        "ordered_data_sha256": "222ad3dd0a8bd2753f3b2787c20f5680a8f4e7cfe3f0b377f08845849a6460f4"
+      }
+    },
+    "environment": {
+      "python": "3.13.16",
+      "libraries": {
+        "torch": "2.14.1+cu130",
+        "transformers": "4.57.3",
+        "huggingface_hub": "0.36.2",
+        "numpy": "2.4.6",
+        "pandas": "2.2.3",
+        "scikit-learn": "1.6.1",
+        "requests": "2.32.4"
+      },
+      "cuda": true,
+      "gpu": "Tesla T4"
+    },
+    "source_sha256": {
+      "project.py": "27b2c40f8e2c023e8167bac3b634e5a48abfdf9fcdfa247b24bdacf95d0eb35b",
+      "final_experiments.py": "d78bdd864a7cf57003e94717eb86903141f2242e657064a414bc4cb39f8047c6",
+      "resources_lock.json": "b8ec82048745cf8e39e4f2c4231d1768bc7d8c4be7f0d89a068341081e399268",
+      "model_revisions.json": "4d610f2ea51398c398162333577b403b160b92456d0f9c592bfd5283b6782672",
+      "setup_final.py": "e5ec02269d2239002d69c13ed3f88fc1d49226752fd19fa12ce49350c88a14d8",
+      "experiment_plan.json": "9ca11c73ebe985345ac1f9dcbb95506600579d48ed40171c1a6db28f60b8c869",
+      "source_bundle.json": "55d0ae191f01665c8aa4519d7b519f022210e4a31b2fbc1418bd494e5e4e293f"
+    },
+    "selection": "none; pinned released checkpoint",
+    "loss_normalization": "mean over examples of per-example CE; weighted run uses N/(2*n_class) from train only; gradients average microbatch losses within each accumulation group",
+    "evaluation": "threshold 0.5 for all splits; source test and HateCheck are evaluated only after checkpoint selection",
+    "caveats": [
+      "HateCheck-informed follow-up studies are exploratory.",
+      "Released-model upstream data exposure is not fully known; source-test results are held out from this project's training, not guaranteed unseen upstream.",
+      "One training seed; deterministic-algorithm warnings may allow small numerical differences."
+    ]
+  },
+  "started_utc": "2026-12-06T15:49:07.437558+00:00",
+  "hate_index": 1,
+  "id2label": {
+    "0": "NON_HATE",
+    "1": "HATE"
+  },
+  "truncated_examples": {
+    "train": 1,
+    "validation": 0,
+    "source_test": 0,
+    "hatecheck": 0
+  },
+  "trainable_parameters": 0,
+  "parameter_updates": false
+}

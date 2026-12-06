@@ -1,0 +1,28 @@
+{
+  "checked_utc": "2026-12-06T15:47:12.856478+00:00",
+  "splits": {
+    "train": {
+      "n": 15344,
+      "ids_and_labels_match_original": true,
+      "source_commit": "7e1df4e5ee89865a3c71987937303ab5474cd3dc",
+      "source_blob_sha1": "8920b31fed04bbf6e0bc86eaaa0b13105d1ec56d",
+      "source_file_sha256": "ab8d9dcb1fb04724cf894cd1a64ea7cb8b9bc79572987679dad70d2f1615772d"
+    },
+    "val": {
+      "n": 1921,
+      "ids_and_labels_match_original": true,
+      "source_commit": "7e1df4e5ee89865a3c71987937303ab5474cd3dc",
+      "source_blob_sha1": "97b9d4aa236b8e99d9e8302b38630e83b7ca7154",
+      "source_file_sha256": "0053b5e9b833e90ead509a3cb0396a25b4f011513edac411f27b0a69a3812935"
+    },
+    "test": {
+      "n": 1923,
+      "ids_and_labels_match_original": true,
+      "source_commit": "7e1df4e5ee89865a3c71987937303ab5474cd3dc",
+      "source_blob_sha1": "9c4ddd2e4b423af65464df70b40ae1b410aa1e77",
+      "source_file_sha256": "e0a576f8da77c9478636ec6efd4245f53683977fa6804b8127dbe9c72a8ac823"
+    }
+  },
+  "hatecheck_counts_match": true,
+  "note": "Data verification, not a model-performance experiment."
+}

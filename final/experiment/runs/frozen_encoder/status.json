@@ -1,0 +1,11 @@
+{
+  "status": "completed",
+  "condition": "frozen_encoder",
+  "epochs_completed": 2,
+  "started_utc": "2026-12-06T16:05:50.823221+00:00",
+  "selected_epoch_so_far": 1,
+  "updated_utc": "2026-12-06T16:07:40.026917+00:00",
+  "selected_epoch": 1,
+  "completed_utc": "2026-12-06T16:07:57.639875+00:00",
+  "artifacts_manifest_sha256": "f31fa29531354d1b7ebd2ab6954a3648ca6b93550dae956c4a9943df72caf8a0"
+}

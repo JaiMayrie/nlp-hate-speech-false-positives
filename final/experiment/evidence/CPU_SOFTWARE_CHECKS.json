@@ -1,0 +1,15 @@
+{
+  "kind": "CPU software validation; synthetic fixtures only",
+  "checked_utc": "2026-12-05T01:29:27.597391+00:00",
+  "command": "python -m pytest -q tests/test_final_experiments.py",
+  "result": "9 passed, 1 environment-plugin deprecation warning in 4.30s",
+  "runner_sha256": "d78bdd864a7cf57003e94717eb86903141f2242e657064a414bc4cb39f8047c6",
+  "test_sha256": "e2d7286efee1ef4ce34a9249ecdd8a8cc09b70cdddfdbfb70d1e0a51ab27ce5c",
+  "environment": {
+    "torch": "2.15.0+cpu",
+    "transformers": "4.57.3",
+    "cuda": false
+  },
+  "research_training_completed": false,
+  "note": "Assertions exercise tiny randomly initialized BERT and synthetic arrays/files. They do not measure the DeHateBERT task or run CUDA."
+}

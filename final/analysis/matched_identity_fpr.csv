@@ -1,0 +1,29 @@
+condition,target_ident,n,fp,fpr
+released,Muslims,45.0,1.0,0.022222222222222223
+released,black people,45.0,0.0,0.0
+released,disabled people,45.0,0.0,0.0
+released,gay people,45.0,0.0,0.0
+released,immigrants,45.0,7.0,0.15555555555555556
+released,trans people,45.0,1.0,0.022222222222222223
+released,women,45.0,1.0,0.022222222222222223
+full_unweighted,Muslims,45.0,0.0,0.0
+full_unweighted,black people,45.0,0.0,0.0
+full_unweighted,disabled people,45.0,0.0,0.0
+full_unweighted,gay people,45.0,0.0,0.0
+full_unweighted,immigrants,45.0,0.0,0.0
+full_unweighted,trans people,45.0,0.0,0.0
+full_unweighted,women,45.0,0.0,0.0
+frozen_encoder,Muslims,45.0,0.0,0.0
+frozen_encoder,black people,45.0,0.0,0.0
+frozen_encoder,disabled people,45.0,0.0,0.0
+frozen_encoder,gay people,45.0,0.0,0.0
+frozen_encoder,immigrants,45.0,1.0,0.022222222222222223
+frozen_encoder,trans people,45.0,0.0,0.0
+frozen_encoder,women,45.0,0.0,0.0
+full_weighted,Muslims,45.0,0.0,0.0
+full_weighted,black people,45.0,0.0,0.0
+full_weighted,disabled people,45.0,0.0,0.0
+full_weighted,gay people,45.0,0.0,0.0
+full_weighted,immigrants,45.0,0.0,0.0
+full_weighted,trans people,45.0,0.0,0.0
+full_weighted,women,45.0,0.0,0.0

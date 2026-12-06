@@ -1,0 +1,10 @@
+# Use the existing CUDA-enabled PyTorch in a fresh Colab GPU runtime (>=2.6).
+# PyTorch is not replaced with a CPU package by this requirements file.
+transformers==4.57.3
+huggingface_hub==0.36.2
+numpy
+pandas
+scikit-learn
+requests
+tqdm
+matplotlib

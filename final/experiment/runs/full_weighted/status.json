@@ -1,0 +1,11 @@
+{
+  "status": "completed",
+  "condition": "full_weighted",
+  "epochs_completed": 2,
+  "started_utc": "2026-12-06T16:08:19.144371+00:00",
+  "selected_epoch_so_far": 1,
+  "updated_utc": "2026-12-06T16:16:05.795466+00:00",
+  "selected_epoch": 1,
+  "completed_utc": "2026-12-06T16:16:20.811641+00:00",
+  "artifacts_manifest_sha256": "37db0e335397b3dd8e48676d2ec4ab11a1b2f080d750a7c0dd379383558d0943"
+}

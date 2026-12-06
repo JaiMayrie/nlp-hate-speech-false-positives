@@ -1,0 +1,9 @@
+{
+  "status": "completed",
+  "condition": "released",
+  "epochs_completed": 0,
+  "started_utc": "2026-12-06T15:49:07.437858+00:00",
+  "selected_epoch": null,
+  "completed_utc": "2026-12-06T15:49:55.767453+00:00",
+  "artifacts_manifest_sha256": "368a9db3a9523e0a1c953960e61155d4659e04e60f6022c5321aa08b00a19312"
+}

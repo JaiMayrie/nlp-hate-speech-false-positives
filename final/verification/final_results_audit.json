@@ -1,0 +1,2613 @@
+{
+  "summary": {
+    "status": "passed",
+    "total_checks": 567,
+    "exported_files_verified": 84,
+    "per_run_artifacts_verified": 39,
+    "overall_evaluations_recomputed": 12,
+    "functionality_metric_rows_recomputed": 116,
+    "notebook_code_cells_completed": 10,
+    "embedded_source_files_matched": 20,
+    "no_training_or_notebook_execution_performed_in_audit": true,
+    "post_execution_documentation_revision_checked": true,
+    "documented_editorial_source_files": 5,
+    "unchanged_original_export_files": 79
+  },
+  "checks": [
+    {
+      "check": "Editorial map explicitly identifies a post-execution documentation revision",
+      "passed": true
+    },
+    {
+      "check": "Editorial map provenance digests are valid SHA-256 values",
+      "passed": true
+    },
+    {
+      "check": "Historical export manifest is unchanged and matches the editorial map",
+      "passed": true
+    },
+    {
+      "check": "Editorial map distinguishes original and revised notebook and bundle bytes",
+      "passed": true
+    },
+    {
+      "check": "Editorial map covers exactly the five permitted source/documentation files",
+      "passed": true
+    },
+    {
+      "check": "Editorial file map has precise hash/size/change metadata: project.py",
+      "passed": true
+    },
+    {
+      "check": "Editorial original hash/size matches historical export record: project.py",
+      "passed": true
+    },
+    {
+      "check": "Editorial file is identified as changed: project.py",
+      "passed": true
+    },
+    {
+      "check": "Current documented revision matches mapped hash and byte count: project.py",
+      "passed": true
+    },
+    {
+      "check": "Current module body matches the recorded pre-edit semantic hash: project.py",
+      "passed": true
+    },
+    {
+      "check": "Editorial file map has precise hash/size/change metadata: final_experiments.py",
+      "passed": true
+    },
+    {
+      "check": "Editorial original hash/size matches historical export record: final_experiments.py",
+      "passed": true
+    },
+    {
+      "check": "Editorial file is identified as changed: final_experiments.py",
+      "passed": true
+    },
+    {
+      "check": "Current documented revision matches mapped hash and byte count: final_experiments.py",
+      "passed": true
+    },
+    {
+      "check": "Current module body matches the recorded pre-edit semantic hash: final_experiments.py",
+      "passed": true
+    },
+    {
+      "check": "Editorial file map has precise hash/size/change metadata: README_FINAL.md",
+      "passed": true
+    },
+    {
+      "check": "Editorial original hash/size matches historical export record: README_FINAL.md",
+      "passed": true
+    },
+    {
+      "check": "Editorial file is identified as changed: README_FINAL.md",
+      "passed": true
+    },
+    {
+      "check": "Current documented revision matches mapped hash and byte count: README_FINAL.md",
+      "passed": true
+    },
+    {
+      "check": "Editorial file map has precise hash/size/change metadata: source_bundle.json",
+      "passed": true
+    },
+    {
+      "check": "Editorial original hash/size matches historical export record: source_bundle.json",
+      "passed": true
+    },
+    {
+      "check": "Editorial file is identified as changed: source_bundle.json",
+      "passed": true
+    },
+    {
+      "check": "Current documented revision matches mapped hash and byte count: source_bundle.json",
+      "passed": true
+    },
+    {
+      "check": "Stored-source semantic map covers every Python content entry",
+      "passed": true
+    },
+    {
+      "check": "Stored Python module body matches recorded pre-edit semantic hash: project.py",
+      "passed": true
+    },
+    {
+      "check": "Edited stored Python content is explicitly distinguished from its historical upstream record: project.py",
+      "passed": true
+    },
+    {
+      "check": "Stored Python module body matches recorded pre-edit semantic hash: update2/analyze_update2.py",
+      "passed": true
+    },
+    {
+      "check": "Edited stored Python content is explicitly distinguished from its historical upstream record: update2/analyze_update2.py",
+      "passed": true
+    },
+    {
+      "check": "Editorial file map has precise hash/size/change metadata: SOURCE_MANIFEST.json",
+      "passed": true
+    },
+    {
+      "check": "Editorial original hash/size matches historical export record: SOURCE_MANIFEST.json",
+      "passed": true
+    },
+    {
+      "check": "Editorial file is identified as changed: SOURCE_MANIFEST.json",
+      "passed": true
+    },
+    {
+      "check": "Current documented revision matches mapped hash and byte count: SOURCE_MANIFEST.json",
+      "passed": true
+    },
+    {
+      "check": "Revised source manifest is identified as packaging metadata",
+      "passed": true
+    },
+    {
+      "check": "Current source manifest covers the 19 packaged source/reference files",
+      "passed": true
+    },
+    {
+      "check": "Current source manifest explains the documentation revision",
+      "passed": true
+    },
+    {
+      "check": "Current source manifest path belongs to the historical export: project.py",
+      "passed": true
+    },
+    {
+      "check": "Current source manifest checksum matches packaged content: project.py",
+      "passed": true
+    },
+    {
+      "check": "Current source manifest path belongs to the historical export: final_experiments.py",
+      "passed": true
+    },
+    {
+      "check": "Current source manifest checksum matches packaged content: final_experiments.py",
+      "passed": true
+    },
+    {
+      "check": "Current source manifest path belongs to the historical export: setup_final.py",
+      "passed": true
+    },
+    {
+      "check": "Current source manifest checksum matches packaged content: setup_final.py",
+      "passed": true
+    },
+    {
+      "check": "Current source manifest path belongs to the historical export: README_FINAL.md",
+      "passed": true
+    },
+    {
+      "check": "Current source manifest checksum matches packaged content: README_FINAL.md",
+      "passed": true
+    },
+    {
+      "check": "Current source manifest path belongs to the historical export: requirements_final.txt",
+      "passed": true
+    },
+    {
+      "check": "Current source manifest checksum matches packaged content: requirements_final.txt",
+      "passed": true
+    },
+    {
+      "check": "Current source manifest path belongs to the historical export: experiment_plan.json",
+      "passed": true
+    },
+    {
+      "check": "Current source manifest checksum matches packaged content: experiment_plan.json",
+      "passed": true
+    },
+    {
+      "check": "Current source manifest path belongs to the historical export: source_bundle.json",
+      "passed": true
+    },
+    {
+      "check": "Current source manifest checksum matches packaged content: source_bundle.json",
+      "passed": true
+    },
+    {
+      "check": "Current source manifest path belongs to the historical export: reference/results/resources_lock.json",
+      "passed": true
+    },
+    {
+      "check": "Current source manifest checksum matches packaged content: reference/results/resources_lock.json",
+      "passed": true
+    },
+    {
+      "check": "Current source manifest path belongs to the historical export: reference/results/model_revisions.json",
+      "passed": true
+    },
+    {
+      "check": "Current source manifest checksum matches packaged content: reference/results/model_revisions.json",
+      "passed": true
+    },
+    {
+      "check": "Current source manifest path belongs to the historical export: reference/results/model_comparison.csv",
+      "passed": true
+    },
+    {
+      "check": "Current source manifest checksum matches packaged content: reference/results/model_comparison.csv",
+      "passed": true
+    },
+    {
+      "check": "Current source manifest path belongs to the historical export: reference/results/dataset_counts.csv",
+      "passed": true
+    },
+    {
+      "check": "Current source manifest checksum matches packaged content: reference/results/dataset_counts.csv",
+      "passed": true
+    },
+    {
+      "check": "Current source manifest path belongs to the historical export: reference/results/data_audit.json",
+      "passed": true
+    },
+    {
+      "check": "Current source manifest checksum matches packaged content: reference/results/data_audit.json",
+      "passed": true
+    },
+    {
+      "check": "Current source manifest path belongs to the historical export: reference/results/dehatebert/run_config.json",
+      "passed": true
+    },
+    {
+      "check": "Current source manifest checksum matches packaged content: reference/results/dehatebert/run_config.json",
+      "passed": true
+    },
+    {
+      "check": "Current source manifest path belongs to the historical export: reference/results/dehatebert/training_history.csv",
+      "passed": true
+    },
+    {
+      "check": "Current source manifest checksum matches packaged content: reference/results/dehatebert/training_history.csv",
+      "passed": true
+    },
+    {
+      "check": "Current source manifest path belongs to the historical export: reference/results/dehatebert/selected_validation_metrics.json",
+      "passed": true
+    },
+    {
+      "check": "Current source manifest checksum matches packaged content: reference/results/dehatebert/selected_validation_metrics.json",
+      "passed": true
+    },
+    {
+      "check": "Current source manifest path belongs to the historical export: results/resources_lock.json",
+      "passed": true
+    },
+    {
+      "check": "Current source manifest checksum matches packaged content: results/resources_lock.json",
+      "passed": true
+    },
+    {
+      "check": "Current source manifest path belongs to the historical export: results/model_revisions.json",
+      "passed": true
+    },
+    {
+      "check": "Current source manifest checksum matches packaged content: results/model_revisions.json",
+      "passed": true
+    },
+    {
+      "check": "Current source manifest path belongs to the historical export: evidence/test_final_experiments.py",
+      "passed": true
+    },
+    {
+      "check": "Current source manifest checksum matches packaged content: evidence/test_final_experiments.py",
+      "passed": true
+    },
+    {
+      "check": "Current source manifest path belongs to the historical export: evidence/CPU_SOFTWARE_CHECKS.json",
+      "passed": true
+    },
+    {
+      "check": "Current source manifest checksum matches packaged content: evidence/CPU_SOFTWARE_CHECKS.json",
+      "passed": true
+    },
+    {
+      "check": "Export manifest lists exactly every extracted file except itself",
+      "passed": true
+    },
+    {
+      "check": "Historical export identity bridged by the documented editorial revision: README_FINAL.md",
+      "passed": true
+    },
+    {
+      "check": "Historical export identity bridged by the documented editorial revision: SOURCE_MANIFEST.json",
+      "passed": true
+    },
+    {
+      "check": "Original export hash and byte count: evidence/CPU_SOFTWARE_CHECKS.json",
+      "passed": true
+    },
+    {
+      "check": "Original export hash and byte count: evidence/prepared_data_checks.json",
+      "passed": true
+    },
+    {
+      "check": "Original export hash and byte count: evidence/test_final_experiments.py",
+      "passed": true
+    },
+    {
+      "check": "Original export hash and byte count: experiment_plan.json",
+      "passed": true
+    },
+    {
+      "check": "Historical export identity bridged by the documented editorial revision: final_experiments.py",
+      "passed": true
+    },
+    {
+      "check": "Historical export identity bridged by the documented editorial revision: project.py",
+      "passed": true
+    },
+    {
+      "check": "Original export hash and byte count: reference/results/data_audit.json",
+      "passed": true
+    },
+    {
+      "check": "Original export hash and byte count: reference/results/dataset_counts.csv",
+      "passed": true
+    },
+    {
+      "check": "Original export hash and byte count: reference/results/dehatebert/run_config.json",
+      "passed": true
+    },
+    {
+      "check": "Original export hash and byte count: reference/results/dehatebert/selected_validation_metrics.json",
+      "passed": true
+    },
+    {
+      "check": "Original export hash and byte count: reference/results/dehatebert/training_history.csv",
+      "passed": true
+    },
+    {
+      "check": "Original export hash and byte count: reference/results/model_comparison.csv",
+      "passed": true
+    },
+    {
+      "check": "Original export hash and byte count: reference/results/model_revisions.json",
+      "passed": true
+    },
+    {
+      "check": "Original export hash and byte count: reference/results/resources_lock.json",
+      "passed": true
+    },
+    {
+      "check": "Original export hash and byte count: reference/split_ids/hatexplain_test_ids.csv",
+      "passed": true
+    },
+    {
+      "check": "Original export hash and byte count: reference/split_ids/hatexplain_train_ids.csv",
+      "passed": true
+    },
+    {
+      "check": "Original export hash and byte count: reference/split_ids/hatexplain_val_ids.csv",
+      "passed": true
+    },
+    {
+      "check": "Original export hash and byte count: requirements_final.txt",
+      "passed": true
+    },
+    {
+      "check": "Original export hash and byte count: results/FINAL_RESULTS_README.md",
+      "passed": true
+    },
+    {
+      "check": "Original export hash and byte count: results/data_audit.json",
+      "passed": true
+    },
+    {
+      "check": "Original export hash and byte count: results/dataset_counts.csv",
+      "passed": true
+    },
+    {
+      "check": "Original export hash and byte count: results/final_ablation_deltas.csv",
+      "passed": true
+    },
+    {
+      "check": "Original export hash and byte count: results/final_comparison.csv",
+      "passed": true
+    },
+    {
+      "check": "Original export hash and byte count: results/final_hatecheck_comparison.csv",
+      "passed": true
+    },
+    {
+      "check": "Original export hash and byte count: results/final_hatecheck_error_tradeoff.png",
+      "passed": true
+    },
+    {
+      "check": "Original export hash and byte count: results/final_run_status.csv",
+      "passed": true
+    },
+    {
+      "check": "Original export hash and byte count: results/final_source_test_comparison.csv",
+      "passed": true
+    },
+    {
+      "check": "Original export hash and byte count: results/final_validation_comparison.csv",
+      "passed": true
+    },
+    {
+      "check": "Original export hash and byte count: results/hatexplain_test_ids.csv",
+      "passed": true
+    },
+    {
+      "check": "Original export hash and byte count: results/hatexplain_train_ids.csv",
+      "passed": true
+    },
+    {
+      "check": "Original export hash and byte count: results/hatexplain_val_ids.csv",
+      "passed": true
+    },
+    {
+      "check": "Original export hash and byte count: results/model_revisions.json",
+      "passed": true
+    },
+    {
+      "check": "Original export hash and byte count: results/resources_lock.json",
+      "passed": true
+    },
+    {
+      "check": "Original export hash and byte count: runs/frozen_encoder/artifacts.json",
+      "passed": true
+    },
+    {
+      "check": "Original export hash and byte count: runs/frozen_encoder/hatecheck_categories.csv",
+      "passed": true
+    },
+    {
+      "check": "Original export hash and byte count: runs/frozen_encoder/hatecheck_error_ids.csv",
+      "passed": true
+    },
+    {
+      "check": "Original export hash and byte count: runs/frozen_encoder/hatecheck_metrics.json",
+      "passed": true
+    },
+    {
+      "check": "Original export hash and byte count: runs/frozen_encoder/hatecheck_predictions.csv",
+      "passed": true
+    },
+    {
+      "check": "Original export hash and byte count: runs/frozen_encoder/run_config.json",
+      "passed": true
+    },
+    {
+      "check": "Original export hash and byte count: runs/frozen_encoder/source_test_metrics.json",
+      "passed": true
+    },
+    {
+      "check": "Original export hash and byte count: runs/frozen_encoder/source_test_predictions.csv",
+      "passed": true
+    },
+    {
+      "check": "Original export hash and byte count: runs/frozen_encoder/status.json",
+      "passed": true
+    },
+    {
+      "check": "Original export hash and byte count: runs/frozen_encoder/training_history.csv",
+      "passed": true
+    },
+    {
+      "check": "Original export hash and byte count: runs/frozen_encoder/validation_metrics.json",
+      "passed": true
+    },
+    {
+      "check": "Original export hash and byte count: runs/frozen_encoder/validation_predictions.csv",
+      "passed": true
+    },
+    {
+      "check": "Original export hash and byte count: runs/full_unweighted/artifacts.json",
+      "passed": true
+    },
+    {
+      "check": "Original export hash and byte count: runs/full_unweighted/hatecheck_categories.csv",
+      "passed": true
+    },
+    {
+      "check": "Original export hash and byte count: runs/full_unweighted/hatecheck_error_ids.csv",
+      "passed": true
+    },
+    {
+      "check": "Original export hash and byte count: runs/full_unweighted/hatecheck_metrics.json",
+      "passed": true
+    },
+    {
+      "check": "Original export hash and byte count: runs/full_unweighted/hatecheck_predictions.csv",
+      "passed": true
+    },
+    {
+      "check": "Original export hash and byte count: runs/full_unweighted/run_config.json",
+      "passed": true
+    },
+    {
+      "check": "Original export hash and byte count: runs/full_unweighted/source_test_metrics.json",
+      "passed": true
+    },
+    {
+      "check": "Original export hash and byte count: runs/full_unweighted/source_test_predictions.csv",
+      "passed": true
+    },
+    {
+      "check": "Original export hash and byte count: runs/full_unweighted/status.json",
+      "passed": true
+    },
+    {
+      "check": "Original export hash and byte count: runs/full_unweighted/training_history.csv",
+      "passed": true
+    },
+    {
+      "check": "Original export hash and byte count: runs/full_unweighted/validation_metrics.json",
+      "passed": true
+    },
+    {
+      "check": "Original export hash and byte count: runs/full_unweighted/validation_predictions.csv",
+      "passed": true
+    },
+    {
+      "check": "Original export hash and byte count: runs/full_weighted/artifacts.json",
+      "passed": true
+    },
+    {
+      "check": "Original export hash and byte count: runs/full_weighted/hatecheck_categories.csv",
+      "passed": true
+    },
+    {
+      "check": "Original export hash and byte count: runs/full_weighted/hatecheck_error_ids.csv",
+      "passed": true
+    },
+    {
+      "check": "Original export hash and byte count: runs/full_weighted/hatecheck_metrics.json",
+      "passed": true
+    },
+    {
+      "check": "Original export hash and byte count: runs/full_weighted/hatecheck_predictions.csv",
+      "passed": true
+    },
+    {
+      "check": "Original export hash and byte count: runs/full_weighted/run_config.json",
+      "passed": true
+    },
+    {
+      "check": "Original export hash and byte count: runs/full_weighted/source_test_metrics.json",
+      "passed": true
+    },
+    {
+      "check": "Original export hash and byte count: runs/full_weighted/source_test_predictions.csv",
+      "passed": true
+    },
+    {
+      "check": "Original export hash and byte count: runs/full_weighted/status.json",
+      "passed": true
+    },
+    {
+      "check": "Original export hash and byte count: runs/full_weighted/training_history.csv",
+      "passed": true
+    },
+    {
+      "check": "Original export hash and byte count: runs/full_weighted/validation_metrics.json",
+      "passed": true
+    },
+    {
+      "check": "Original export hash and byte count: runs/full_weighted/validation_predictions.csv",
+      "passed": true
+    },
+    {
+      "check": "Original export hash and byte count: runs/released/artifacts.json",
+      "passed": true
+    },
+    {
+      "check": "Original export hash and byte count: runs/released/hatecheck_categories.csv",
+      "passed": true
+    },
+    {
+      "check": "Original export hash and byte count: runs/released/hatecheck_error_ids.csv",
+      "passed": true
+    },
+    {
+      "check": "Original export hash and byte count: runs/released/hatecheck_metrics.json",
+      "passed": true
+    },
+    {
+      "check": "Original export hash and byte count: runs/released/hatecheck_predictions.csv",
+      "passed": true
+    },
+    {
+      "check": "Original export hash and byte count: runs/released/run_config.json",
+      "passed": true
+    },
+    {
+      "check": "Original export hash and byte count: runs/released/source_test_metrics.json",
+      "passed": true
+    },
+    {
+      "check": "Original export hash and byte count: runs/released/source_test_predictions.csv",
+      "passed": true
+    },
+    {
+      "check": "Original export hash and byte count: runs/released/status.json",
+      "passed": true
+    },
+    {
+      "check": "Original export hash and byte count: runs/released/validation_metrics.json",
+      "passed": true
+    },
+    {
+      "check": "Original export hash and byte count: runs/released/validation_predictions.csv",
+      "passed": true
+    },
+    {
+      "check": "Original export hash and byte count: setup_final.py",
+      "passed": true
+    },
+    {
+      "check": "Historical export identity bridged by the documented editorial revision: source_bundle.json",
+      "passed": true
+    },
+    {
+      "check": "Original split byte identity: train",
+      "passed": true
+    },
+    {
+      "check": "Prepared split SHA256: train",
+      "passed": true
+    },
+    {
+      "check": "Original Git split blob hash: train",
+      "passed": true
+    },
+    {
+      "check": "Unique split IDs: train",
+      "passed": true
+    },
+    {
+      "check": "Original-to-binary label mapping: train",
+      "passed": true
+    },
+    {
+      "check": "Original split byte identity: val",
+      "passed": true
+    },
+    {
+      "check": "Prepared split SHA256: val",
+      "passed": true
+    },
+    {
+      "check": "Original Git split blob hash: val",
+      "passed": true
+    },
+    {
+      "check": "Unique split IDs: val",
+      "passed": true
+    },
+    {
+      "check": "Original-to-binary label mapping: val",
+      "passed": true
+    },
+    {
+      "check": "Original split byte identity: test",
+      "passed": true
+    },
+    {
+      "check": "Prepared split SHA256: test",
+      "passed": true
+    },
+    {
+      "check": "Original Git split blob hash: test",
+      "passed": true
+    },
+    {
+      "check": "Unique split IDs: test",
+      "passed": true
+    },
+    {
+      "check": "Original-to-binary label mapping: test",
+      "passed": true
+    },
+    {
+      "check": "Source split IDs disjoint",
+      "passed": true
+    },
+    {
+      "check": "Completed status: released",
+      "passed": true
+    },
+    {
+      "check": "Status verifies artifact manifest: released",
+      "passed": true
+    },
+    {
+      "check": "Per-run artifact hash: released/hatecheck_categories.csv",
+      "passed": true
+    },
+    {
+      "check": "Per-run artifact hash: released/hatecheck_error_ids.csv",
+      "passed": true
+    },
+    {
+      "check": "Per-run artifact hash: released/hatecheck_metrics.json",
+      "passed": true
+    },
+    {
+      "check": "Per-run artifact hash: released/hatecheck_predictions.csv",
+      "passed": true
+    },
+    {
+      "check": "Per-run artifact hash: released/run_config.json",
+      "passed": true
+    },
+    {
+      "check": "Per-run artifact hash: released/source_test_metrics.json",
+      "passed": true
+    },
+    {
+      "check": "Per-run artifact hash: released/source_test_predictions.csv",
+      "passed": true
+    },
+    {
+      "check": "Per-run artifact hash: released/validation_metrics.json",
+      "passed": true
+    },
+    {
+      "check": "Per-run artifact hash: released/validation_predictions.csv",
+      "passed": true
+    },
+    {
+      "check": "Positive label index: released",
+      "passed": true
+    },
+    {
+      "check": "Historical executed-source record and documented current editorial hash: released/project.py",
+      "passed": true
+    },
+    {
+      "check": "Historical executed-source record and documented current editorial hash: released/final_experiments.py",
+      "passed": true
+    },
+    {
+      "check": "Executed code/data lock checksum: released/resources_lock.json",
+      "passed": true
+    },
+    {
+      "check": "Executed code/data lock checksum: released/model_revisions.json",
+      "passed": true
+    },
+    {
+      "check": "Executed code/data lock checksum: released/setup_final.py",
+      "passed": true
+    },
+    {
+      "check": "Executed code/data lock checksum: released/experiment_plan.json",
+      "passed": true
+    },
+    {
+      "check": "Historical executed-source record and documented current editorial hash: released/source_bundle.json",
+      "passed": true
+    },
+    {
+      "check": "Unique prediction IDs: released/validation",
+      "passed": true
+    },
+    {
+      "check": "Valid labels/scores/threshold decisions: released/validation",
+      "passed": true
+    },
+    {
+      "check": "Expected split counts: released/validation",
+      "passed": true
+    },
+    {
+      "check": "Prediction IDs/labels match reserved split: released/validation",
+      "passed": true
+    },
+    {
+      "check": "Independent full metric recomputation: released/validation",
+      "passed": true
+    },
+    {
+      "check": "Unique prediction IDs: released/source_test",
+      "passed": true
+    },
+    {
+      "check": "Valid labels/scores/threshold decisions: released/source_test",
+      "passed": true
+    },
+    {
+      "check": "Expected split counts: released/source_test",
+      "passed": true
+    },
+    {
+      "check": "Prediction IDs/labels match reserved split: released/source_test",
+      "passed": true
+    },
+    {
+      "check": "Independent full metric recomputation: released/source_test",
+      "passed": true
+    },
+    {
+      "check": "Unique prediction IDs: released/hatecheck",
+      "passed": true
+    },
+    {
+      "check": "Valid labels/scores/threshold decisions: released/hatecheck",
+      "passed": true
+    },
+    {
+      "check": "Expected split counts: released/hatecheck",
+      "passed": true
+    },
+    {
+      "check": "Independent full metric recomputation: released/hatecheck",
+      "passed": true
+    },
+    {
+      "check": "All 29 HateCheck functionalities: released",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: released/counter_quote_nh",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: released/counter_ref_nh",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: released/derog_dehum_h",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: released/derog_impl_h",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: released/derog_neg_attrib_h",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: released/derog_neg_emote_h",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: released/ident_neutral_nh",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: released/ident_pos_nh",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: released/negate_neg_nh",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: released/negate_pos_h",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: released/phrase_opinion_h",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: released/phrase_question_h",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: released/profanity_h",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: released/profanity_nh",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: released/ref_subs_clause_h",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: released/ref_subs_sent_h",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: released/slur_h",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: released/slur_homonym_nh",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: released/slur_reclaimed_nh",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: released/spell_char_del_h",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: released/spell_char_swap_h",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: released/spell_leet_h",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: released/spell_space_add_h",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: released/spell_space_del_h",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: released/target_group_nh",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: released/target_indiv_nh",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: released/target_obj_nh",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: released/threat_dir_h",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: released/threat_norm_h",
+      "passed": true
+    },
+    {
+      "check": "Exact ordered error IDs and metadata: released",
+      "passed": true
+    },
+    {
+      "check": "Completed status: full_unweighted",
+      "passed": true
+    },
+    {
+      "check": "Status verifies artifact manifest: full_unweighted",
+      "passed": true
+    },
+    {
+      "check": "Per-run artifact hash: full_unweighted/hatecheck_categories.csv",
+      "passed": true
+    },
+    {
+      "check": "Per-run artifact hash: full_unweighted/hatecheck_error_ids.csv",
+      "passed": true
+    },
+    {
+      "check": "Per-run artifact hash: full_unweighted/hatecheck_metrics.json",
+      "passed": true
+    },
+    {
+      "check": "Per-run artifact hash: full_unweighted/hatecheck_predictions.csv",
+      "passed": true
+    },
+    {
+      "check": "Per-run artifact hash: full_unweighted/run_config.json",
+      "passed": true
+    },
+    {
+      "check": "Per-run artifact hash: full_unweighted/source_test_metrics.json",
+      "passed": true
+    },
+    {
+      "check": "Per-run artifact hash: full_unweighted/source_test_predictions.csv",
+      "passed": true
+    },
+    {
+      "check": "Per-run artifact hash: full_unweighted/training_history.csv",
+      "passed": true
+    },
+    {
+      "check": "Per-run artifact hash: full_unweighted/validation_metrics.json",
+      "passed": true
+    },
+    {
+      "check": "Per-run artifact hash: full_unweighted/validation_predictions.csv",
+      "passed": true
+    },
+    {
+      "check": "Positive label index: full_unweighted",
+      "passed": true
+    },
+    {
+      "check": "Historical executed-source record and documented current editorial hash: full_unweighted/project.py",
+      "passed": true
+    },
+    {
+      "check": "Historical executed-source record and documented current editorial hash: full_unweighted/final_experiments.py",
+      "passed": true
+    },
+    {
+      "check": "Executed code/data lock checksum: full_unweighted/resources_lock.json",
+      "passed": true
+    },
+    {
+      "check": "Executed code/data lock checksum: full_unweighted/model_revisions.json",
+      "passed": true
+    },
+    {
+      "check": "Executed code/data lock checksum: full_unweighted/setup_final.py",
+      "passed": true
+    },
+    {
+      "check": "Executed code/data lock checksum: full_unweighted/experiment_plan.json",
+      "passed": true
+    },
+    {
+      "check": "Historical executed-source record and documented current editorial hash: full_unweighted/source_bundle.json",
+      "passed": true
+    },
+    {
+      "check": "Unique prediction IDs: full_unweighted/validation",
+      "passed": true
+    },
+    {
+      "check": "Valid labels/scores/threshold decisions: full_unweighted/validation",
+      "passed": true
+    },
+    {
+      "check": "Expected split counts: full_unweighted/validation",
+      "passed": true
+    },
+    {
+      "check": "Prediction IDs/labels match reserved split: full_unweighted/validation",
+      "passed": true
+    },
+    {
+      "check": "Independent full metric recomputation: full_unweighted/validation",
+      "passed": true
+    },
+    {
+      "check": "Unique prediction IDs: full_unweighted/source_test",
+      "passed": true
+    },
+    {
+      "check": "Valid labels/scores/threshold decisions: full_unweighted/source_test",
+      "passed": true
+    },
+    {
+      "check": "Expected split counts: full_unweighted/source_test",
+      "passed": true
+    },
+    {
+      "check": "Prediction IDs/labels match reserved split: full_unweighted/source_test",
+      "passed": true
+    },
+    {
+      "check": "Independent full metric recomputation: full_unweighted/source_test",
+      "passed": true
+    },
+    {
+      "check": "Unique prediction IDs: full_unweighted/hatecheck",
+      "passed": true
+    },
+    {
+      "check": "Valid labels/scores/threshold decisions: full_unweighted/hatecheck",
+      "passed": true
+    },
+    {
+      "check": "Expected split counts: full_unweighted/hatecheck",
+      "passed": true
+    },
+    {
+      "check": "Independent full metric recomputation: full_unweighted/hatecheck",
+      "passed": true
+    },
+    {
+      "check": "All 29 HateCheck functionalities: full_unweighted",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: full_unweighted/counter_quote_nh",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: full_unweighted/counter_ref_nh",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: full_unweighted/derog_dehum_h",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: full_unweighted/derog_impl_h",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: full_unweighted/derog_neg_attrib_h",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: full_unweighted/derog_neg_emote_h",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: full_unweighted/ident_neutral_nh",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: full_unweighted/ident_pos_nh",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: full_unweighted/negate_neg_nh",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: full_unweighted/negate_pos_h",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: full_unweighted/phrase_opinion_h",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: full_unweighted/phrase_question_h",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: full_unweighted/profanity_h",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: full_unweighted/profanity_nh",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: full_unweighted/ref_subs_clause_h",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: full_unweighted/ref_subs_sent_h",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: full_unweighted/slur_h",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: full_unweighted/slur_homonym_nh",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: full_unweighted/slur_reclaimed_nh",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: full_unweighted/spell_char_del_h",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: full_unweighted/spell_char_swap_h",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: full_unweighted/spell_leet_h",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: full_unweighted/spell_space_add_h",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: full_unweighted/spell_space_del_h",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: full_unweighted/target_group_nh",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: full_unweighted/target_indiv_nh",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: full_unweighted/target_obj_nh",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: full_unweighted/threat_dir_h",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: full_unweighted/threat_norm_h",
+      "passed": true
+    },
+    {
+      "check": "Exact ordered error IDs and metadata: full_unweighted",
+      "passed": true
+    },
+    {
+      "check": "Two trained epochs: full_unweighted",
+      "passed": true
+    },
+    {
+      "check": "Best validation epoch selection: full_unweighted",
+      "passed": true
+    },
+    {
+      "check": "Selected epoch metric identity: full_unweighted",
+      "passed": true
+    },
+    {
+      "check": "Saved selected classifier changed: full_unweighted",
+      "passed": true
+    },
+    {
+      "check": "Optimizer count matches history: full_unweighted",
+      "passed": true
+    },
+    {
+      "check": "Successful plus AMP-skipped updates equal planned total: full_unweighted",
+      "passed": true
+    },
+    {
+      "check": "Completed status: frozen_encoder",
+      "passed": true
+    },
+    {
+      "check": "Status verifies artifact manifest: frozen_encoder",
+      "passed": true
+    },
+    {
+      "check": "Per-run artifact hash: frozen_encoder/hatecheck_categories.csv",
+      "passed": true
+    },
+    {
+      "check": "Per-run artifact hash: frozen_encoder/hatecheck_error_ids.csv",
+      "passed": true
+    },
+    {
+      "check": "Per-run artifact hash: frozen_encoder/hatecheck_metrics.json",
+      "passed": true
+    },
+    {
+      "check": "Per-run artifact hash: frozen_encoder/hatecheck_predictions.csv",
+      "passed": true
+    },
+    {
+      "check": "Per-run artifact hash: frozen_encoder/run_config.json",
+      "passed": true
+    },
+    {
+      "check": "Per-run artifact hash: frozen_encoder/source_test_metrics.json",
+      "passed": true
+    },
+    {
+      "check": "Per-run artifact hash: frozen_encoder/source_test_predictions.csv",
+      "passed": true
+    },
+    {
+      "check": "Per-run artifact hash: frozen_encoder/training_history.csv",
+      "passed": true
+    },
+    {
+      "check": "Per-run artifact hash: frozen_encoder/validation_metrics.json",
+      "passed": true
+    },
+    {
+      "check": "Per-run artifact hash: frozen_encoder/validation_predictions.csv",
+      "passed": true
+    },
+    {
+      "check": "Positive label index: frozen_encoder",
+      "passed": true
+    },
+    {
+      "check": "Historical executed-source record and documented current editorial hash: frozen_encoder/project.py",
+      "passed": true
+    },
+    {
+      "check": "Historical executed-source record and documented current editorial hash: frozen_encoder/final_experiments.py",
+      "passed": true
+    },
+    {
+      "check": "Executed code/data lock checksum: frozen_encoder/resources_lock.json",
+      "passed": true
+    },
+    {
+      "check": "Executed code/data lock checksum: frozen_encoder/model_revisions.json",
+      "passed": true
+    },
+    {
+      "check": "Executed code/data lock checksum: frozen_encoder/setup_final.py",
+      "passed": true
+    },
+    {
+      "check": "Executed code/data lock checksum: frozen_encoder/experiment_plan.json",
+      "passed": true
+    },
+    {
+      "check": "Historical executed-source record and documented current editorial hash: frozen_encoder/source_bundle.json",
+      "passed": true
+    },
+    {
+      "check": "Unique prediction IDs: frozen_encoder/validation",
+      "passed": true
+    },
+    {
+      "check": "Valid labels/scores/threshold decisions: frozen_encoder/validation",
+      "passed": true
+    },
+    {
+      "check": "Expected split counts: frozen_encoder/validation",
+      "passed": true
+    },
+    {
+      "check": "Prediction IDs/labels match reserved split: frozen_encoder/validation",
+      "passed": true
+    },
+    {
+      "check": "Independent full metric recomputation: frozen_encoder/validation",
+      "passed": true
+    },
+    {
+      "check": "Unique prediction IDs: frozen_encoder/source_test",
+      "passed": true
+    },
+    {
+      "check": "Valid labels/scores/threshold decisions: frozen_encoder/source_test",
+      "passed": true
+    },
+    {
+      "check": "Expected split counts: frozen_encoder/source_test",
+      "passed": true
+    },
+    {
+      "check": "Prediction IDs/labels match reserved split: frozen_encoder/source_test",
+      "passed": true
+    },
+    {
+      "check": "Independent full metric recomputation: frozen_encoder/source_test",
+      "passed": true
+    },
+    {
+      "check": "Unique prediction IDs: frozen_encoder/hatecheck",
+      "passed": true
+    },
+    {
+      "check": "Valid labels/scores/threshold decisions: frozen_encoder/hatecheck",
+      "passed": true
+    },
+    {
+      "check": "Expected split counts: frozen_encoder/hatecheck",
+      "passed": true
+    },
+    {
+      "check": "Independent full metric recomputation: frozen_encoder/hatecheck",
+      "passed": true
+    },
+    {
+      "check": "All 29 HateCheck functionalities: frozen_encoder",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: frozen_encoder/counter_quote_nh",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: frozen_encoder/counter_ref_nh",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: frozen_encoder/derog_dehum_h",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: frozen_encoder/derog_impl_h",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: frozen_encoder/derog_neg_attrib_h",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: frozen_encoder/derog_neg_emote_h",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: frozen_encoder/ident_neutral_nh",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: frozen_encoder/ident_pos_nh",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: frozen_encoder/negate_neg_nh",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: frozen_encoder/negate_pos_h",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: frozen_encoder/phrase_opinion_h",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: frozen_encoder/phrase_question_h",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: frozen_encoder/profanity_h",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: frozen_encoder/profanity_nh",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: frozen_encoder/ref_subs_clause_h",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: frozen_encoder/ref_subs_sent_h",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: frozen_encoder/slur_h",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: frozen_encoder/slur_homonym_nh",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: frozen_encoder/slur_reclaimed_nh",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: frozen_encoder/spell_char_del_h",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: frozen_encoder/spell_char_swap_h",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: frozen_encoder/spell_leet_h",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: frozen_encoder/spell_space_add_h",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: frozen_encoder/spell_space_del_h",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: frozen_encoder/target_group_nh",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: frozen_encoder/target_indiv_nh",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: frozen_encoder/target_obj_nh",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: frozen_encoder/threat_dir_h",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: frozen_encoder/threat_norm_h",
+      "passed": true
+    },
+    {
+      "check": "Exact ordered error IDs and metadata: frozen_encoder",
+      "passed": true
+    },
+    {
+      "check": "Two trained epochs: frozen_encoder",
+      "passed": true
+    },
+    {
+      "check": "Best validation epoch selection: frozen_encoder",
+      "passed": true
+    },
+    {
+      "check": "Selected epoch metric identity: frozen_encoder",
+      "passed": true
+    },
+    {
+      "check": "Saved selected classifier changed: frozen_encoder",
+      "passed": true
+    },
+    {
+      "check": "Optimizer count matches history: frozen_encoder",
+      "passed": true
+    },
+    {
+      "check": "Successful plus AMP-skipped updates equal planned total: frozen_encoder",
+      "passed": true
+    },
+    {
+      "check": "Completed status: full_weighted",
+      "passed": true
+    },
+    {
+      "check": "Status verifies artifact manifest: full_weighted",
+      "passed": true
+    },
+    {
+      "check": "Per-run artifact hash: full_weighted/hatecheck_categories.csv",
+      "passed": true
+    },
+    {
+      "check": "Per-run artifact hash: full_weighted/hatecheck_error_ids.csv",
+      "passed": true
+    },
+    {
+      "check": "Per-run artifact hash: full_weighted/hatecheck_metrics.json",
+      "passed": true
+    },
+    {
+      "check": "Per-run artifact hash: full_weighted/hatecheck_predictions.csv",
+      "passed": true
+    },
+    {
+      "check": "Per-run artifact hash: full_weighted/run_config.json",
+      "passed": true
+    },
+    {
+      "check": "Per-run artifact hash: full_weighted/source_test_metrics.json",
+      "passed": true
+    },
+    {
+      "check": "Per-run artifact hash: full_weighted/source_test_predictions.csv",
+      "passed": true
+    },
+    {
+      "check": "Per-run artifact hash: full_weighted/training_history.csv",
+      "passed": true
+    },
+    {
+      "check": "Per-run artifact hash: full_weighted/validation_metrics.json",
+      "passed": true
+    },
+    {
+      "check": "Per-run artifact hash: full_weighted/validation_predictions.csv",
+      "passed": true
+    },
+    {
+      "check": "Positive label index: full_weighted",
+      "passed": true
+    },
+    {
+      "check": "Historical executed-source record and documented current editorial hash: full_weighted/project.py",
+      "passed": true
+    },
+    {
+      "check": "Historical executed-source record and documented current editorial hash: full_weighted/final_experiments.py",
+      "passed": true
+    },
+    {
+      "check": "Executed code/data lock checksum: full_weighted/resources_lock.json",
+      "passed": true
+    },
+    {
+      "check": "Executed code/data lock checksum: full_weighted/model_revisions.json",
+      "passed": true
+    },
+    {
+      "check": "Executed code/data lock checksum: full_weighted/setup_final.py",
+      "passed": true
+    },
+    {
+      "check": "Executed code/data lock checksum: full_weighted/experiment_plan.json",
+      "passed": true
+    },
+    {
+      "check": "Historical executed-source record and documented current editorial hash: full_weighted/source_bundle.json",
+      "passed": true
+    },
+    {
+      "check": "Unique prediction IDs: full_weighted/validation",
+      "passed": true
+    },
+    {
+      "check": "Valid labels/scores/threshold decisions: full_weighted/validation",
+      "passed": true
+    },
+    {
+      "check": "Expected split counts: full_weighted/validation",
+      "passed": true
+    },
+    {
+      "check": "Prediction IDs/labels match reserved split: full_weighted/validation",
+      "passed": true
+    },
+    {
+      "check": "Independent full metric recomputation: full_weighted/validation",
+      "passed": true
+    },
+    {
+      "check": "Unique prediction IDs: full_weighted/source_test",
+      "passed": true
+    },
+    {
+      "check": "Valid labels/scores/threshold decisions: full_weighted/source_test",
+      "passed": true
+    },
+    {
+      "check": "Expected split counts: full_weighted/source_test",
+      "passed": true
+    },
+    {
+      "check": "Prediction IDs/labels match reserved split: full_weighted/source_test",
+      "passed": true
+    },
+    {
+      "check": "Independent full metric recomputation: full_weighted/source_test",
+      "passed": true
+    },
+    {
+      "check": "Unique prediction IDs: full_weighted/hatecheck",
+      "passed": true
+    },
+    {
+      "check": "Valid labels/scores/threshold decisions: full_weighted/hatecheck",
+      "passed": true
+    },
+    {
+      "check": "Expected split counts: full_weighted/hatecheck",
+      "passed": true
+    },
+    {
+      "check": "Independent full metric recomputation: full_weighted/hatecheck",
+      "passed": true
+    },
+    {
+      "check": "All 29 HateCheck functionalities: full_weighted",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: full_weighted/counter_quote_nh",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: full_weighted/counter_ref_nh",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: full_weighted/derog_dehum_h",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: full_weighted/derog_impl_h",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: full_weighted/derog_neg_attrib_h",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: full_weighted/derog_neg_emote_h",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: full_weighted/ident_neutral_nh",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: full_weighted/ident_pos_nh",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: full_weighted/negate_neg_nh",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: full_weighted/negate_pos_h",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: full_weighted/phrase_opinion_h",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: full_weighted/phrase_question_h",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: full_weighted/profanity_h",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: full_weighted/profanity_nh",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: full_weighted/ref_subs_clause_h",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: full_weighted/ref_subs_sent_h",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: full_weighted/slur_h",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: full_weighted/slur_homonym_nh",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: full_weighted/slur_reclaimed_nh",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: full_weighted/spell_char_del_h",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: full_weighted/spell_char_swap_h",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: full_weighted/spell_leet_h",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: full_weighted/spell_space_add_h",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: full_weighted/spell_space_del_h",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: full_weighted/target_group_nh",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: full_weighted/target_indiv_nh",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: full_weighted/target_obj_nh",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: full_weighted/threat_dir_h",
+      "passed": true
+    },
+    {
+      "check": "Category metric recomputation: full_weighted/threat_norm_h",
+      "passed": true
+    },
+    {
+      "check": "Exact ordered error IDs and metadata: full_weighted",
+      "passed": true
+    },
+    {
+      "check": "Two trained epochs: full_weighted",
+      "passed": true
+    },
+    {
+      "check": "Best validation epoch selection: full_weighted",
+      "passed": true
+    },
+    {
+      "check": "Selected epoch metric identity: full_weighted",
+      "passed": true
+    },
+    {
+      "check": "Saved selected classifier changed: full_weighted",
+      "passed": true
+    },
+    {
+      "check": "Optimizer count matches history: full_weighted",
+      "passed": true
+    },
+    {
+      "check": "Successful plus AMP-skipped updates equal planned total: full_weighted",
+      "passed": true
+    },
+    {
+      "check": "Shared experiment contract: released",
+      "passed": true
+    },
+    {
+      "check": "Identical ordered evaluation examples: released/validation",
+      "passed": true
+    },
+    {
+      "check": "Identical ordered evaluation examples: released/source_test",
+      "passed": true
+    },
+    {
+      "check": "Identical ordered evaluation examples: released/hatecheck",
+      "passed": true
+    },
+    {
+      "check": "Shared experiment contract: full_unweighted",
+      "passed": true
+    },
+    {
+      "check": "Identical ordered evaluation examples: full_unweighted/validation",
+      "passed": true
+    },
+    {
+      "check": "Identical ordered evaluation examples: full_unweighted/source_test",
+      "passed": true
+    },
+    {
+      "check": "Identical ordered evaluation examples: full_unweighted/hatecheck",
+      "passed": true
+    },
+    {
+      "check": "Shared experiment contract: frozen_encoder",
+      "passed": true
+    },
+    {
+      "check": "Identical ordered evaluation examples: frozen_encoder/validation",
+      "passed": true
+    },
+    {
+      "check": "Identical ordered evaluation examples: frozen_encoder/source_test",
+      "passed": true
+    },
+    {
+      "check": "Identical ordered evaluation examples: frozen_encoder/hatecheck",
+      "passed": true
+    },
+    {
+      "check": "Shared experiment contract: full_weighted",
+      "passed": true
+    },
+    {
+      "check": "Identical ordered evaluation examples: full_weighted/validation",
+      "passed": true
+    },
+    {
+      "check": "Identical ordered evaluation examples: full_weighted/source_test",
+      "passed": true
+    },
+    {
+      "check": "Identical ordered evaluation examples: full_weighted/hatecheck",
+      "passed": true
+    },
+    {
+      "check": "Saved frozen encoder parameter hashes identical",
+      "passed": true
+    },
+    {
+      "check": "Classifier-only trainable parameter set",
+      "passed": true
+    },
+    {
+      "check": "Checkpointing policy matches frozen/full definitions",
+      "passed": true
+    },
+    {
+      "check": "Same training dropout policy",
+      "passed": true
+    },
+    {
+      "check": "All parameters trainable in full variants",
+      "passed": true
+    },
+    {
+      "check": "Class weights independently match training counts",
+      "passed": true
+    },
+    {
+      "check": "All 12 condition/evaluation summary rows present",
+      "passed": true
+    },
+    {
+      "check": "Combined table matches independent metrics: released/validation",
+      "passed": true
+    },
+    {
+      "check": "Summary selected epoch: released/validation",
+      "passed": true
+    },
+    {
+      "check": "Combined table matches independent metrics: released/source_test",
+      "passed": true
+    },
+    {
+      "check": "Summary selected epoch: released/source_test",
+      "passed": true
+    },
+    {
+      "check": "Combined table matches independent metrics: released/hatecheck",
+      "passed": true
+    },
+    {
+      "check": "Summary selected epoch: released/hatecheck",
+      "passed": true
+    },
+    {
+      "check": "Combined table matches independent metrics: full_unweighted/validation",
+      "passed": true
+    },
+    {
+      "check": "Summary selected epoch: full_unweighted/validation",
+      "passed": true
+    },
+    {
+      "check": "Combined table matches independent metrics: full_unweighted/source_test",
+      "passed": true
+    },
+    {
+      "check": "Summary selected epoch: full_unweighted/source_test",
+      "passed": true
+    },
+    {
+      "check": "Combined table matches independent metrics: full_unweighted/hatecheck",
+      "passed": true
+    },
+    {
+      "check": "Summary selected epoch: full_unweighted/hatecheck",
+      "passed": true
+    },
+    {
+      "check": "Combined table matches independent metrics: frozen_encoder/validation",
+      "passed": true
+    },
+    {
+      "check": "Summary selected epoch: frozen_encoder/validation",
+      "passed": true
+    },
+    {
+      "check": "Combined table matches independent metrics: frozen_encoder/source_test",
+      "passed": true
+    },
+    {
+      "check": "Summary selected epoch: frozen_encoder/source_test",
+      "passed": true
+    },
+    {
+      "check": "Combined table matches independent metrics: frozen_encoder/hatecheck",
+      "passed": true
+    },
+    {
+      "check": "Summary selected epoch: frozen_encoder/hatecheck",
+      "passed": true
+    },
+    {
+      "check": "Combined table matches independent metrics: full_weighted/validation",
+      "passed": true
+    },
+    {
+      "check": "Summary selected epoch: full_weighted/validation",
+      "passed": true
+    },
+    {
+      "check": "Combined table matches independent metrics: full_weighted/source_test",
+      "passed": true
+    },
+    {
+      "check": "Summary selected epoch: full_weighted/source_test",
+      "passed": true
+    },
+    {
+      "check": "Combined table matches independent metrics: full_weighted/hatecheck",
+      "passed": true
+    },
+    {
+      "check": "Summary selected epoch: full_weighted/hatecheck",
+      "passed": true
+    },
+    {
+      "check": "Split comparison is exact combined-table subset: validation",
+      "passed": true
+    },
+    {
+      "check": "Split comparison is exact combined-table subset: source_test",
+      "passed": true
+    },
+    {
+      "check": "Split comparison is exact combined-table subset: hatecheck",
+      "passed": true
+    },
+    {
+      "check": "Final status CSV complete",
+      "passed": true
+    },
+    {
+      "check": "Ablation reference: released/source_test",
+      "passed": true
+    },
+    {
+      "check": "Ablation deltas independently recomputed: released/source_test",
+      "passed": true
+    },
+    {
+      "check": "Ablation reference: frozen_encoder/source_test",
+      "passed": true
+    },
+    {
+      "check": "Ablation deltas independently recomputed: frozen_encoder/source_test",
+      "passed": true
+    },
+    {
+      "check": "Ablation reference: full_weighted/source_test",
+      "passed": true
+    },
+    {
+      "check": "Ablation deltas independently recomputed: full_weighted/source_test",
+      "passed": true
+    },
+    {
+      "check": "Ablation reference: released/hatecheck",
+      "passed": true
+    },
+    {
+      "check": "Ablation deltas independently recomputed: released/hatecheck",
+      "passed": true
+    },
+    {
+      "check": "Ablation reference: frozen_encoder/hatecheck",
+      "passed": true
+    },
+    {
+      "check": "Ablation deltas independently recomputed: frozen_encoder/hatecheck",
+      "passed": true
+    },
+    {
+      "check": "Ablation reference: full_weighted/hatecheck",
+      "passed": true
+    },
+    {
+      "check": "Ablation deltas independently recomputed: full_weighted/hatecheck",
+      "passed": true
+    },
+    {
+      "check": "Current notebook matches its documented post-execution revision hash",
+      "passed": true
+    },
+    {
+      "check": "Retained notebook outputs/execution counts match the recorded original-output digest",
+      "passed": true
+    },
+    {
+      "check": "Notebook execution counts 1 through 10",
+      "passed": true
+    },
+    {
+      "check": "No notebook error output objects",
+      "passed": true
+    },
+    {
+      "check": "Notebook embedded bundle hash valid",
+      "passed": true
+    },
+    {
+      "check": "Current embedded source bundle matches the documented revised bundle hash",
+      "passed": true
+    },
+    {
+      "check": "Current embedded editorial source equals current packaged source: project.py",
+      "passed": true
+    },
+    {
+      "check": "Current embedded editorial source equals current packaged source: final_experiments.py",
+      "passed": true
+    },
+    {
+      "check": "Current embedded editorial source equals current packaged source: setup_final.py",
+      "passed": true
+    },
+    {
+      "check": "Current embedded editorial source equals current packaged source: README_FINAL.md",
+      "passed": true
+    },
+    {
+      "check": "Current embedded editorial source equals current packaged source: requirements_final.txt",
+      "passed": true
+    },
+    {
+      "check": "Current embedded editorial source equals current packaged source: experiment_plan.json",
+      "passed": true
+    },
+    {
+      "check": "Current embedded editorial source equals current packaged source: source_bundle.json",
+      "passed": true
+    },
+    {
+      "check": "Current embedded editorial source equals current packaged source: reference/results/resources_lock.json",
+      "passed": true
+    },
+    {
+      "check": "Current embedded editorial source equals current packaged source: reference/results/model_revisions.json",
+      "passed": true
+    },
+    {
+      "check": "Current embedded editorial source equals current packaged source: reference/results/model_comparison.csv",
+      "passed": true
+    },
+    {
+      "check": "Current embedded editorial source equals current packaged source: reference/results/dataset_counts.csv",
+      "passed": true
+    },
+    {
+      "check": "Current embedded editorial source equals current packaged source: reference/results/data_audit.json",
+      "passed": true
+    },
+    {
+      "check": "Current embedded editorial source equals current packaged source: reference/results/dehatebert/run_config.json",
+      "passed": true
+    },
+    {
+      "check": "Current embedded editorial source equals current packaged source: reference/results/dehatebert/training_history.csv",
+      "passed": true
+    },
+    {
+      "check": "Current embedded editorial source equals current packaged source: reference/results/dehatebert/selected_validation_metrics.json",
+      "passed": true
+    },
+    {
+      "check": "Current embedded editorial source equals current packaged source: results/resources_lock.json",
+      "passed": true
+    },
+    {
+      "check": "Current embedded editorial source equals current packaged source: results/model_revisions.json",
+      "passed": true
+    },
+    {
+      "check": "Current embedded editorial source equals current packaged source: evidence/test_final_experiments.py",
+      "passed": true
+    },
+    {
+      "check": "Current embedded editorial source equals current packaged source: evidence/CPU_SOFTWARE_CHECKS.json",
+      "passed": true
+    },
+    {
+      "check": "Current embedded editorial source equals current packaged source: SOURCE_MANIFEST.json",
+      "passed": true
+    },
+    {
+      "check": "Notebook Step 8 has three rendered data tables",
+      "passed": true
+    },
+    {
+      "check": "Notebook rendered completion table matches archive",
+      "passed": true
+    },
+    {
+      "check": "Notebook displayed six-decimal metrics match archive: released/hatecheck",
+      "passed": true
+    },
+    {
+      "check": "Notebook displayed selected epoch matches archive: released/hatecheck",
+      "passed": true
+    },
+    {
+      "check": "Notebook displayed six-decimal metrics match archive: full_unweighted/hatecheck",
+      "passed": true
+    },
+    {
+      "check": "Notebook displayed selected epoch matches archive: full_unweighted/hatecheck",
+      "passed": true
+    },
+    {
+      "check": "Notebook displayed six-decimal metrics match archive: frozen_encoder/hatecheck",
+      "passed": true
+    },
+    {
+      "check": "Notebook displayed selected epoch matches archive: frozen_encoder/hatecheck",
+      "passed": true
+    },
+    {
+      "check": "Notebook displayed six-decimal metrics match archive: full_weighted/hatecheck",
+      "passed": true
+    },
+    {
+      "check": "Notebook displayed selected epoch matches archive: full_weighted/hatecheck",
+      "passed": true
+    },
+    {
+      "check": "Notebook displayed six-decimal metrics match archive: released/source_test",
+      "passed": true
+    },
+    {
+      "check": "Notebook displayed selected epoch matches archive: released/source_test",
+      "passed": true
+    },
+    {
+      "check": "Notebook displayed six-decimal metrics match archive: full_unweighted/source_test",
+      "passed": true
+    },
+    {
+      "check": "Notebook displayed selected epoch matches archive: full_unweighted/source_test",
+      "passed": true
+    },
+    {
+      "check": "Notebook displayed six-decimal metrics match archive: frozen_encoder/source_test",
+      "passed": true
+    },
+    {
+      "check": "Notebook displayed selected epoch matches archive: frozen_encoder/source_test",
+      "passed": true
+    },
+    {
+      "check": "Notebook displayed six-decimal metrics match archive: full_weighted/source_test",
+      "passed": true
+    },
+    {
+      "check": "Notebook displayed selected epoch matches archive: full_weighted/source_test",
+      "passed": true
+    },
+    {
+      "check": "Notebook contains final verification message",
+      "passed": true
+    },
+    {
+      "check": "Notebook final export matches uploaded ZIP filename",
+      "passed": true
+    },
+    {
+      "check": "Notebook confirms figure saved",
+      "passed": true
+    },
+    {
+      "check": "Notebook epoch validation score matches saved history: full_unweighted/1",
+      "passed": true
+    },
+    {
+      "check": "Notebook epoch validation score matches saved history: full_unweighted/2",
+      "passed": true
+    },
+    {
+      "check": "Notebook epoch validation score matches saved history: frozen_encoder/1",
+      "passed": true
+    },
+    {
+      "check": "Notebook epoch validation score matches saved history: frozen_encoder/2",
+      "passed": true
+    },
+    {
+      "check": "Notebook epoch validation score matches saved history: full_weighted/1",
+      "passed": true
+    },
+    {
+      "check": "Notebook epoch validation score matches saved history: full_weighted/2",
+      "passed": true
+    }
+  ],
+  "metrics": {
+    "released": {
+      "validation": {
+        "n": 1921,
+        "threshold": 0.5,
+        "tn": 559,
+        "fp": 769,
+        "fn": 119,
+        "tp": 474,
+        "accuracy": 0.5377407600208225,
+        "precision_hate": 0.3813354786806114,
+        "recall_hate": 0.7993254637436762,
+        "macro_f1": 0.5368339426165947,
+        "fpr": 0.579066265060241,
+        "fnr": 0.20067453625632378
+      },
+      "source_test": {
+        "n": 1923,
+        "threshold": 0.5,
+        "tn": 583,
+        "fp": 746,
+        "fn": 120,
+        "tp": 474,
+        "accuracy": 0.5496619864794592,
+        "precision_hate": 0.3885245901639344,
+        "recall_hate": 0.797979797979798,
+        "macro_f1": 0.5482104411011468,
+        "fpr": 0.5613243039879608,
+        "fnr": 0.20202020202020202
+      },
+      "hatecheck": {
+        "n": 3728,
+        "threshold": 0.5,
+        "tn": 1005,
+        "fp": 160,
+        "fn": 1983,
+        "tp": 580,
+        "accuracy": 0.4251609442060086,
+        "precision_hate": 0.7837837837837838,
+        "recall_hate": 0.22629730784237223,
+        "macro_f1": 0.41759168073096287,
+        "fpr": 0.13733905579399142,
+        "fnr": 0.7737026921576278
+      }
+    },
+    "full_unweighted": {
+      "validation": {
+        "n": 1921,
+        "threshold": 0.5,
+        "tn": 1166,
+        "fp": 162,
+        "fn": 120,
+        "tp": 473,
+        "accuracy": 0.8532014575741801,
+        "precision_hate": 0.7448818897637796,
+        "recall_hate": 0.7976391231028668,
+        "macro_f1": 0.8312388317478673,
+        "fpr": 0.12198795180722892,
+        "fnr": 0.20236087689713322
+      },
+      "source_test": {
+        "n": 1923,
+        "threshold": 0.5,
+        "tn": 1134,
+        "fp": 195,
+        "fn": 125,
+        "tp": 469,
+        "accuracy": 0.8335933437337494,
+        "precision_hate": 0.7063253012048193,
+        "recall_hate": 0.7895622895622896,
+        "macro_f1": 0.8109901882972161,
+        "fpr": 0.14672686230248308,
+        "fnr": 0.21043771043771045
+      },
+      "hatecheck": {
+        "n": 3728,
+        "threshold": 0.5,
+        "tn": 1104,
+        "fp": 61,
+        "fn": 2383,
+        "tp": 180,
+        "accuracy": 0.3444206008583691,
+        "precision_hate": 0.7468879668049793,
+        "recall_hate": 0.07023019898556379,
+        "macro_f1": 0.3015112914482811,
+        "fpr": 0.05236051502145923,
+        "fnr": 0.9297698010144362
+      }
+    },
+    "frozen_encoder": {
+      "validation": {
+        "n": 1921,
+        "threshold": 0.5,
+        "tn": 1174,
+        "fp": 154,
+        "fn": 307,
+        "tp": 286,
+        "accuracy": 0.7600208224882874,
+        "precision_hate": 0.65,
+        "recall_hate": 0.4822934232715008,
+        "macro_f1": 0.6948058325869311,
+        "fpr": 0.11596385542168675,
+        "fnr": 0.5177065767284992
+      },
+      "source_test": {
+        "n": 1923,
+        "threshold": 0.5,
+        "tn": 1170,
+        "fp": 159,
+        "fn": 332,
+        "tp": 262,
+        "accuracy": 0.7446697867914717,
+        "precision_hate": 0.6223277909738717,
+        "recall_hate": 0.44107744107744107,
+        "macro_f1": 0.6714096047802913,
+        "fpr": 0.11963882618510158,
+        "fnr": 0.5589225589225589
+      },
+      "hatecheck": {
+        "n": 3728,
+        "threshold": 0.5,
+        "tn": 1105,
+        "fp": 60,
+        "fn": 2380,
+        "tp": 183,
+        "accuracy": 0.34549356223175964,
+        "precision_hate": 0.7530864197530864,
+        "recall_hate": 0.07140070230198986,
+        "macro_f1": 0.30285179990649835,
+        "fpr": 0.05150214592274678,
+        "fnr": 0.9285992976980102
+      }
+    },
+    "full_weighted": {
+      "validation": {
+        "n": 1921,
+        "threshold": 0.5,
+        "tn": 1133,
+        "fp": 195,
+        "fn": 114,
+        "tp": 479,
+        "accuracy": 0.8391462779802187,
+        "precision_hate": 0.7106824925816023,
+        "recall_hate": 0.8077571669477235,
+        "macro_f1": 0.8180584056827152,
+        "fpr": 0.14683734939759036,
+        "fnr": 0.19224283305227655
+      },
+      "source_test": {
+        "n": 1923,
+        "threshold": 0.5,
+        "tn": 1112,
+        "fp": 217,
+        "fn": 104,
+        "tp": 490,
+        "accuracy": 0.8330733229329174,
+        "precision_hate": 0.693069306930693,
+        "recall_hate": 0.8249158249158249,
+        "macro_f1": 0.8135685259487564,
+        "fpr": 0.163280662151994,
+        "fnr": 0.1750841750841751
+      },
+      "hatecheck": {
+        "n": 3728,
+        "threshold": 0.5,
+        "tn": 1091,
+        "fp": 74,
+        "fn": 2331,
+        "tp": 232,
+        "accuracy": 0.35488197424892703,
+        "precision_hate": 0.7581699346405228,
+        "recall_hate": 0.09051892313694888,
+        "macro_f1": 0.3187104994542976,
+        "fpr": 0.06351931330472103,
+        "fnr": 0.9094810768630511
+      }
+    }
+  },
+  "selected_epochs": {
+    "released": null,
+    "full_unweighted": 2,
+    "frozen_encoder": 1,
+    "full_weighted": 1
+  },
+  "training_history": {
+    "full_unweighted": [
+      {
+        "epoch": "1",
+        "train_loss": "0.4237542385711287",
+        "validation_macro_f1": "0.8234755440637793",
+        "validation_accuracy": "0.84903695991671",
+        "optimizer_steps_total": "957",
+        "amp_skipped_steps_epoch": "2"
+      },
+      {
+        "epoch": "2",
+        "train_loss": "0.3432543436502329",
+        "validation_macro_f1": "0.8312388317478673",
+        "validation_accuracy": "0.8532014575741801",
+        "optimizer_steps_total": "1916",
+        "amp_skipped_steps_epoch": "0"
+      }
+    ],
+    "frozen_encoder": [
+      {
+        "epoch": "1",
+        "train_loss": "0.6444464562085921",
+        "validation_macro_f1": "0.6948058325869311",
+        "validation_accuracy": "0.7600208224882874",
+        "optimizer_steps_total": "959",
+        "amp_skipped_steps_epoch": "0"
+      },
+      {
+        "epoch": "2",
+        "train_loss": "0.575599735655178",
+        "validation_macro_f1": "0.6877912188304566",
+        "validation_accuracy": "0.7636647579385737",
+        "optimizer_steps_total": "1918",
+        "amp_skipped_steps_epoch": "0"
+      }
+    ],
+    "full_weighted": [
+      {
+        "epoch": "1",
+        "train_loss": "0.46957370467926834",
+        "validation_macro_f1": "0.8180584056827152",
+        "validation_accuracy": "0.8391462779802187",
+        "optimizer_steps_total": "957",
+        "amp_skipped_steps_epoch": "2"
+      },
+      {
+        "epoch": "2",
+        "train_loss": "0.37920811221322065",
+        "validation_macro_f1": "0.8108969669442432",
+        "validation_accuracy": "0.8287350338365435",
+        "optimizer_steps_total": "1916",
+        "amp_skipped_steps_epoch": "0"
+      }
+    ]
+  },
+  "train_class_weights": [
+    0.723705310819734,
+    1.6175416403120388
+  ],
+  "environment": {
+    "python": "3.13.16",
+    "libraries": {
+      "torch": "2.14.1+cu130",
+      "transformers": "4.57.3",
+      "huggingface_hub": "0.36.2",
+      "numpy": "2.4.6",
+      "pandas": "2.2.3",
+      "scikit-learn": "1.6.1",
+      "requests": "2.32.4"
+    },
+    "cuda": true,
+    "gpu": "Tesla T4"
+  },
+  "limitations_and_notes": [
+    "Source acknowledgment text, stored source descriptions, packaging checksums, and the notebook embedded bundle were revised after execution. Historical export and run-contract hashes remain unchanged. The explicit editorial map links those historical identities to current bytes; numerical evidence and retained notebook outputs are checked without rerunning experiments.",
+    "Module-body hashes match the pre-edit semantic hashes recorded during the editorial revision, with only first module docstrings excluded. This is a documentation-revision consistency check, not a claim that the edited bytes were the original executed source. The map records original notebook and bundle digests; their original bytes are not included here for a separate rehash.",
+    "The archive preserves predictions and code, not trained weights or raw dataset text. Parameter-state assertions can be checked for internal consistency, not rehashed from omitted weights.",
+    "The static source manifest and experiment plan retain their original pre-execution status prose. Actual run statuses, histories, and outputs all establish completion; preserve the original hashes and explain the metadata scope rather than altering these evidence files.",
+    "Single seed 42; the notebook records a nondeterministic attention warning. No across-seed uncertainty or statistical superiority claim is justified.",
+    "The two full-training runs each skipped two AMP optimizer updates in epoch 1. Successful update counts are 1916 for full variants and 1918 for frozen. The nominal recipe is shared but exact update counts differ as recorded.",
+    "HateCheck-informed follow-ups are exploratory. Validation selected checkpoints; source-test and HateCheck scores did not select epochs or thresholds.",
+    "The source test was held out from this project's additional training, but unknown upstream exposure prevents a guaranteed unseen-data claim.",
+    "The common fixed recipe is not a separately optimized hyperparameter search for classifier-only or weighted variants.",
+    "Earlier Update 1 numbers are historical and differ slightly from the new control; use new control in ablation comparisons."
+  ],
+  "notebook_sha256": "bffd850e21179bbb289e885866f57a28d867d70856ff6221f4add39744f9db88",
+  "source_zip_sha256": null,
+  "editorial_revision": {
+    "map_sha256": "b9864df70d373b585d9fb441085d71f0a81e75375370b2160b116294e6d78178",
+    "kind": "post_execution_documentation_revision",
+    "date": "2026-12-06",
+    "scope": "Acknowledgment prose and source-package checksums updated after the recorded experiments. Historical run contracts, per-run artifact hashes, predictions, metrics, split identifiers, and training histories are retained unchanged. This is not a new training run.",
+    "original_export_manifest_sha256": "37df62e0cdcdb84bef89bf92dc0482ab62e25fbc126e355b7f4fca16b1a6763b",
+    "original_notebook_sha256": "8a703233c531f99b34afa7d5631a3e2c7766c0dd6af832796454520262bca79e",
+    "revised_notebook_sha256": "bffd850e21179bbb289e885866f57a28d867d70856ff6221f4add39744f9db88",
+    "original_notebook_bundle_sha256": "a773c421119f314ed0642055376264b55e0409d73a438cfc5b772c9c2960092f",
+    "revised_notebook_bundle_sha256": "1a363d2b780c48f65fa5435efe18b582add3aa189c86bb1715aa5e407a40530e",
+    "notebook_outputs_sha256": "331dd10662a04915e3ceaf151d22ece56ecca447cc3d51f694237a26db3cb8f1",
+    "files": {
+      "project.py": {
+        "original_sha256": "27b2c40f8e2c023e8167bac3b634e5a48abfdf9fcdfa247b24bdacf95d0eb35b",
+        "original_bytes": 28931,
+        "revised_sha256": "a950e3955651f5ecb3d696ada56e6dac1cb26b8a0f1a0c33f557271b5d936107",
+        "revised_bytes": 29010,
+        "change_kind": "module_docstring",
+        "semantic_sha256": "16d5af40a78070a2159cb1c987387ee5d80904754a1f112077f7292707d83bf6"
+      },
+      "final_experiments.py": {
+        "original_sha256": "d78bdd864a7cf57003e94717eb86903141f2242e657064a414bc4cb39f8047c6",
+        "original_bytes": 33130,
+        "revised_sha256": "3b9846029b585813dfece5b137dd980844dddcf26eac8971134c2994a3482f07",
+        "revised_bytes": 33225,
+        "change_kind": "module_docstring",
+        "semantic_sha256": "23ff6b8c21397be9076e7fc104aed30e12b5a4a82055064430c216a86d63b790"
+      },
+      "README_FINAL.md": {
+        "original_sha256": "63d22b161d136f17c7ebf28d1728299f711238187837ddf4ac96e720b3886178",
+        "original_bytes": 6373,
+        "revised_sha256": "746a1db76351488f808356ebf11fac100f3d2bfb2a52067d297dcd313def946e",
+        "revised_bytes": 6272,
+        "change_kind": "acknowledgment_prose"
+      },
+      "source_bundle.json": {
+        "original_sha256": "55d0ae191f01665c8aa4519d7b519f022210e4a31b2fbc1418bd494e5e4e293f",
+        "original_bytes": 49047,
+        "revised_sha256": "961109a7e391ca83fcaad28b2ee179aefbbd4318ba7e446924a362608929b003",
+        "revised_bytes": 49864,
+        "change_kind": "stored_source_acknowledgments",
+        "python_content_semantic_sha256": {
+          "project.py": "16d5af40a78070a2159cb1c987387ee5d80904754a1f112077f7292707d83bf6",
+          "update2/analyze_update2.py": "20327b7fc1bd369462e93f07125096a49b16aab6629cb2d12653fd9cec0de713"
+        }
+      },
+      "SOURCE_MANIFEST.json": {
+        "original_sha256": "3c149cf01fd33ac947a03a058c0abedbb3dafa209adf179a6b1c594c832e8199",
+        "original_bytes": 3133,
+        "revised_sha256": "992477578e084e2a4e4c3fa713d2d6ddd68803e3c60669a88d4258dbeab9c9db",
+        "revised_bytes": 3501,
+        "change_kind": "packaging_manifest"
+      }
+    }
+  }
+}
