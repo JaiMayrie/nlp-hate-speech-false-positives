@@ -1,0 +1,195 @@
+\documentclass[11pt]{article}
+\usepackage[preprint]{acl}
+\usepackage{times}
+\usepackage{latexsym}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{microtype}
+\usepackage{inconsolata}
+\usepackage{graphicx}
+\usepackage{amsmath}
+\usepackage{booktabs}
+\usepackage{tabularx}
+
+\title{Evaluating False Positives in AI Hate-Speech Detection:\\Identity Mentions and Context}
+\author{Jaida Calvin\\
+Purdue University Fort Wayne\\
+Natural Language Processing --- Fall 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Reducing false alarms in hate-speech detection can conceal an increase in missed hate. This study evaluates continued DeHateBERT fine-tuning on HateXplain using both a reserved source test set and HateCheck's functional tests. Four conditions share one released initialization: no additional training, full unweighted fine-tuning, classifier-only training, and full training with class-weighted loss. Validation macro-F1 selects each trained checkpoint. Full fine-tuning increases HateXplain test macro-F1 from 0.5482 to 0.8110, but decreases HateCheck macro-F1 from 0.4176 to 0.3015. HateCheck false positives fall from 13.73\% to 5.24\%, while false negatives rise from 77.37\% to 92.98\%. Class weighting partly recovers hate recall at the cost of additional false positives. Matched identity and contextual analyses show why aggregate error reductions do not establish fairness or robust generalization. These single-seed, exploratory findings support evaluating false positives and missed hate together.
+\end{abstract}
+
+\section{Introduction}
+A hate-speech classifier should distinguish an attack against a group from a neutral identity mention, a positive statement, or speech opposing hate. Incorrectly flagging those non-hateful uses can restrict legitimate expression. Conversely, a system that rarely predicts hate can have a low false-positive rate while failing to detect most hateful content. Functional evaluation makes these different failures visible \citep{rottger-etal-2021-hatecheck}.
+
+This project asks: \emph{How does continued supervised fine-tuning change false positives and missed hate, and how do encoder updates and class weighting affect that tradeoff?} An initial experiment reduced false positives but substantially increased false negatives. The final study investigates that outcome through a repeated control and two training ablations, while evaluating the previously reserved HateXplain test split.
+
+The contributions are threefold. First, the study compares source-test performance with functional performance for the same released model and subsequent adaptations. Second, it measures two controlled changes---removing encoder updates and applying training-derived class weights---under a shared training and checkpoint-selection procedure. Third, it combines paired error transitions, matched identity comparisons, and contextual error counts in a reproducible audit. The contribution is an empirical evaluation of one model family, rather than a new architecture or dataset. The project repository contains the earlier experiments and provides the location for the final code and artifacts.\footnote{\url{https://github.com/JaiMayrie/nlp-hate-speech-false-positives}}
+
+\section{Related Work}
+\paragraph{Functional testing.} \citet{rottger-etal-2021-hatecheck} introduce HateCheck's 29 functionalities to diagnose weaknesses that aggregate test scores can miss. This study uses that existing suite to compare the same cases before and after continued adaptation, adding encoder-trainability and loss-weighting comparisons. Class weighting is an established method, also used in HateCheck's original model experiments; the present contribution is its controlled evaluation in this particular adaptation setting.
+
+\paragraph{Training and transfer.} HateXplain provides hate, offensive, and normal labels, target annotations, and human rationales \citep{mathew-etal-2021-hatexplain}. This project uses its classification labels, without rationale supervision. DeHateBERT's English checkpoint is multilingual BERT fine-tuned on English hate-speech data \citep{aluru-etal-2020-deep,hatealert-dehatebert-model-card}. Here it supplies a fixed starting point for further adaptation. \citet{antypas-camacho-collados-2023-robust} evaluate generalization across multiple datasets and training combinations. The present study has a narrower scope: one checkpoint family, two evaluation resources, and detailed false-positive/false-negative behavior under controlled follow-up variants.
+
+\paragraph{Bias and interpretation.} \citet{sap-etal-2019-risk} connect annotation practices and dialect to racial bias in hate-speech detection. This motivates careful interpretation of error disparities. Our measurement differs: it concerns identity groups \emph{mentioned} in constructed sentences, not the race or dialect of authors. Neither zero errors on a small identity subset nor a smaller group gap demonstrates fairness for platform users.
+
+\section{Methodology}
+\subsection{Problem definition}
+Given text $x$, the classifier produces $p_{\theta}(x)=P_{\theta}(y=1\mid x)$, where $y=1$ denotes hate and $y=0$ denotes not-hate. HateXplain's original three-class majority label is resolved first; \texttt{hatespeech} maps to 1 and \texttt{offensive}/\texttt{normal} map to 0. Thus not-hate does not necessarily mean harmless. Every main evaluation uses $\hat y=\mathbf{1}[p_{\theta}(x)\geq0.5]$.
+
+Let $D_{\mathrm{tr}}$, $D_{\mathrm{val}}$, and $D_{\mathrm{test}}$ denote the cleaned HateXplain splits, and $D_{\mathrm{HC}}$ the HateCheck diagnostic set. Training minimizes classification loss on $D_{\mathrm{tr}}$; validation selects the checkpoint. The evaluation question is whether fewer false positives on $D_{\mathrm{HC}}$ accompany preserved hate recall, and whether those outcomes agree with $D_{\mathrm{test}}$ performance. No fairness constraint or HateCheck-specific objective is optimized.
+
+\subsection{Four experimental conditions}
+All conditions start from revision \texttt{25d0e4d...} of \texttt{Hate-speech-CNERG/}\allowbreak\texttt{dehatebert-mono-english}; complete revisions are archived. The \textbf{released} condition performs inference without additional training. The \textbf{full control} updates all 167,357,954 parameters with unweighted cross-entropy. The \textbf{frozen encoder} condition updates only the 1,538 parameters of the existing classification layer; it does not initialize a new head. Encoder dropout remains active during training. Logged before/after parameter hashes verify that the selected encoder is unchanged and the classifier changes.
+
+The \textbf{class-weighted} condition updates the full model using inverse-frequency weights computed only from $D_{\mathrm{tr}}$. For a batch $B$,
+\begin{equation}
+\mathcal{L}(\theta)=-\frac{1}{|B|}\sum_{i\in B}w_{y_i}\log P_{\theta}(y_i\mid x_i),
+\end{equation}
+where $w_c=N/(2n_c)$, $N=15{,}344$, and $n_c$ is the training count for class $c$. The resulting weights are 0.7237 for not-hate and 1.6175 for hate. The loss averages weighted losses over examples, rather than dividing by the batch's sum of target weights. The unweighted conditions use $w_c=1$.
+
+\subsection{Diagnostic analysis}
+Predictions are aligned one-to-one by case ID, with labels checked before counting corrected, introduced, or unchanged errors. Functionality analysis reports error counts within HateCheck's existing categories. Neutral and positive identity cases are compared on templates available for all seven groups, so differences are not driven by different template coverage. Hate-score medians are also summarized separately for each gold class. These analyses use existing labels and predictions; they are not new human annotations.
+
+\section{Experimental Setup}
+\subsection{Data preparation and split use}
+HateXplain inputs join the supplied post tokens. Unicode normalization, case folding, and whitespace normalization create duplicate-detection keys only; they do not replace model inputs. Within each split, conflicting original-label duplicates are removed and one copy of same-label duplicates is retained. Cross-split overlap is removed in the priority order HateCheck, source test, validation, then training. All HateCheck cases remain. The final split IDs and labels exactly match the earlier experiment.
+
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{lrrr}
+\toprule
+Split & Total & Not-hate & Hate\\
+\midrule
+HateXplain training & 15,344 & 10,601 & 4,743\\
+HateXplain validation & 1,921 & 1,328 & 593\\
+HateXplain test & 1,923 & 1,329 & 594\\
+HateCheck evaluation & 3,728 & 1,165 & 2,563\\
+\bottomrule
+\end{tabular}
+\caption{Post-filtering counts. Only training examples update model weights.}
+\label{tab:data}
+\end{table}
+
+The roles of the splits are distinct. Training updates weights and supplies class frequencies. Validation selects the highest macro-F1 among the two trained epochs, choosing the earlier epoch for an exact tie. For trained conditions, the selected checkpoint is reloaded before source-test and HateCheck inference. The source test was reserved in earlier updates and is first evaluated in this final suite. Neither evaluation set selects the checkpoint or threshold. However, earlier HateCheck findings motivated the follow-up variants, so the study is exploratory rather than an untouched confirmatory test. Source-test separation applies to this project's added training; complete independence from upstream model training is not established.
+
+\subsection{Training settings and metrics}
+All training runs use seed 42, two epochs, AdamW, learning rate $2\times10^{-5}$, batch size 8 with accumulation 2, evaluation batch size 16, maximum length 128, weight decay 0.01, 10\% linear warmup, gradient clipping at 1.0, and FP16. Full-model runs use gradient checkpointing; the frozen run does not require encoder backpropagation. One training example is truncated; none are truncated in validation, source test, or HateCheck. The runs use a Tesla T4, Python 3.13.16, PyTorch 2.14.1+cu130, and Transformers 4.57.3. The recipe is shared rather than independently optimized for each variant.
+
+With hate as the positive class,
+\begin{equation}
+\mathrm{FPR}=\frac{\mathrm{FP}}{\mathrm{FP}+\mathrm{TN}},\qquad
+\mathrm{FNR}=\frac{\mathrm{FN}}{\mathrm{FN}+\mathrm{TP}}.
+\end{equation}
+Hate recall is $1-\mathrm{FNR}$. Macro-F1 averages the two class-specific F1 scores; accuracy counts all correct predictions. FPR and FNR are reported together because their denominators represent different classes. Differences in rates are stated in percentage points (pp).
+
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{lrrr}
+\toprule
+Condition & Epoch 1 & Epoch 2 & Selected\\
+\midrule
+Full control & 0.8235 & 0.8312 & 2\\
+Frozen encoder & 0.6948 & 0.6878 & 1\\
+Class weighted & 0.8181 & 0.8109 & 1\\
+\bottomrule
+\end{tabular}
+\caption{Validation macro-F1 and selected epoch. Both epochs completed for every trained condition.}
+\label{tab:validation}
+\end{table}
+
+\section{Results}
+\begin{table*}[t]
+\centering
+\small
+\begin{tabular}{lrrrrrrrr}
+\toprule
+& \multicolumn{4}{c}{HateXplain reserved test} & \multicolumn{4}{c}{HateCheck diagnostic evaluation}\\
+\cmidrule(lr){2-5}\cmidrule(lr){6-9}
+Condition & Macro-F1 & Recall & FPR & FNR & Macro-F1 & Recall & FPR & FNR\\
+\midrule
+Released & 0.5482 & 79.80 & 56.13 & 20.20 & 0.4176 & 22.63 & 13.73 & 77.37\\
+Full control & 0.8110 & 78.96 & 14.67 & 21.04 & 0.3015 & 7.02 & 5.24 & 92.98\\
+Frozen encoder & 0.6714 & 44.11 & 11.96 & 55.89 & 0.3029 & 7.14 & 5.15 & 92.86\\
+Class weighted & 0.8136 & 82.49 & 16.33 & 17.51 & 0.3187 & 9.05 & 6.35 & 90.95\\
+\bottomrule
+\end{tabular}
+\caption{Final-suite measurements at threshold 0.5. Recall is for hate. Rates are percentages; macro-F1 is a fraction. Trained checkpoints are selected using Table~\ref{tab:validation}, not either evaluation set.}
+\label{tab:main}
+\end{table*}
+
+\subsection{Source-test gains and functional losses}
+Table~\ref{tab:main} shows that full unweighted adaptation improves HateXplain test macro-F1 from 0.5482 to 0.8110. Source-test FPR falls by 41.46 pp, while hate recall changes from 79.80\% to 78.96\%. Accuracy rises from 54.97\% to 83.36\%. These are substantial improvements on the source task under the project's split protocol.
+
+HateCheck gives a different result (Figure~\ref{fig:tradeoff}). Full tuning lowers FPR by 8.50 pp, but raises FNR by 15.61 pp and lowers macro-F1 from 0.4176 to 0.3015. The model detects only 180 of 2,563 hateful cases, versus 580 for the released checkpoint. Its 61 false positives improve on the baseline's 160, but its 2,383 false negatives worsen the baseline's 1,983. The released model is itself weak on this benchmark; adaptation further reduces its already limited recall.
+
+Paired analysis clarifies the change. The control corrects 125 released false positives and introduces 26 new ones. Among hateful cases, it loses 437 previous detections and recovers 37 previous misses. Total hate predictions fall from 740 to 241 of 3,728 cases. Lower false-positive rates therefore accompany less frequent hate detection, not an overall functional improvement.
+
+\subsection{Relationship to the earlier experiment}
+The archived initial run produced HateCheck macro-F1 0.2990, FPR 4.81\%, and FNR 93.33\%. The repeated control reproduces the qualitative tradeoff, with slightly different values. It uses a different PyTorch version, and GPU attention emits a nondeterminism warning. Historical results are preserved separately; they are neither pooled as independent seeds nor substituted for the current control. All final ablation comparisons use the same-runtime measurements in Table~\ref{tab:main}.
+
+\section{Additional Analysis and Ablations}
+\subsection{Removing encoder updates}
+Freezing the encoder lowers source-test macro-F1 from 0.8110 to 0.6714 and hate recall by 34.85 pp relative to the full control. Updating only the existing classification layer is substantially weaker on this test under the shared recipe. This does not establish the best achievable performance of a separately tuned frozen model.
+
+On HateCheck, the frozen condition has only one fewer false positive and three fewer false negatives than the full control. Those similar totals conceal different decisions: it corrects 42 of the control's non-hate errors but introduces 41, and recovers 83 missed hateful cases while losing 80 detections. Aggregate similarity does not establish equivalence between the two models.
+
+\subsection{Changing the class weights}
+Class weighting raises source-test hate recall from 78.96\% to 82.49\%, while FPR increases from 14.67\% to 16.33\%. Macro-F1 increases only 0.0026, and accuracy is nearly unchanged (83.36\% versus 83.31\%). No statistical significance is inferred from this single-seed difference.
+
+On HateCheck, weighted training raises recall by 2.03 pp and macro-F1 by 0.0172 relative to the full control, at a 1.12 pp increase in FPR. It recovers 55 missed hateful cases and loses three detections, while correcting seven false positives and introducing 20. It still misses 2,331 hateful cases, or 90.95\%. Thus weighting partly changes the tradeoff but does not restore the released model's recall or solve functional generalization.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/hatecheck_tradeoff.pdf}
+\caption{HateCheck errors across completed conditions. Every adapted condition flags fewer non-hateful cases but misses more hateful cases than the released model. Shared 0--100\% scales emphasize the high miss rates.}
+\label{fig:tradeoff}
+\end{figure*}
+
+\subsection{Identity mentions and contextual errors}
+The matched identity subset contains 315 non-hateful cases: 45 shared templates (18 neutral and 27 positive) across seven groups. Released false positives are seven for immigrants and one each for women, trans people, and Muslims; Black, disabled, and gay people have zero. Each group has 45 cases. Both full control and weighted training produce zero false positives on this subset; frozen training produces one, for immigrants. The observed maximum-minus-minimum group FPR gap therefore changes from 15.56 pp to zero for the full conditions and 2.22 pp for frozen training. These narrow, constructed comparisons neither establish zero population risk nor measure discrimination against authors.
+
+Table~\ref{tab:context} illustrates why context still matters. Full tuning reduces reclaimed-slur errors from 52 to four but increases quoted-counterspeech errors from 16 to 22. Weighting raises the latter count to 26. Frozen training has fewer quoted-counterspeech errors but more reclaimed-slur errors than the full control. A single aggregate FPR hides these different weaknesses. These categories are selected for interpretability; all 29 functionality tables accompany the results.
+
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{lrrrrr}
+\toprule
+Non-hateful context & $n$ & R & C & F & W\\
+\midrule
+Neutral/positive identity & 315 & 10 & 0 & 1 & 0\\
+Quoted counterspeech & 173 & 16 & 22 & 6 & 26\\
+Reclaimed slurs & 81 & 52 & 4 & 28 & 5\\
+Slur homonyms & 30 & 25 & 2 & 13 & 2\\
+Non-hateful profanity & 100 & 2 & 9 & 0 & 13\\
+\bottomrule
+\end{tabular}
+\caption{False-positive counts in selected contexts. R: released; C: full control; F: frozen; W: class weighted. Each row contains only non-hateful cases.}
+\label{tab:context}
+\end{table}
+
+\subsection{Scores and threshold interpretation}
+For the full control, median HateCheck hate scores fall from 0.0524 to 0.0143 on non-hate and from 0.0820 to 0.0181 on hate. Both classes shift, rather than only false alarms being corrected. This median pattern does not hold for every variant: frozen and weighted medians exceed the released medians even though they make fewer decisions above 0.5. Error rates alone therefore do not describe the whole score distribution or establish calibration.
+
+An earlier threshold sweep on the initial fine-tuned model also exposed the tradeoff: at 0.1 its FPR was 17.60\% and FNR 78.62\%. That historical diagnostic was not used to choose a final threshold. The current main comparisons all retain 0.5.
+
+\section{Conclusion}
+Continued full-model fine-tuning substantially improves the reserved HateXplain test score while worsening HateCheck functional performance. Freezing the encoder weakens source-task learning and changes contextual errors despite similar HateCheck totals. Class weighting recovers some hate recall while increasing false positives. Zero observed errors on matched identity mentions coexist with severe missed-hate rates and counterspeech failures. The evidence supports reporting false positives, false negatives, and context-specific outcomes together, and separating source-task success from functional robustness.
+
+\section*{Limitations}
+The completed study uses one model family, one seed, and a fixed two-epoch recipe. Small differences do not establish stable rankings or significance. Follow-up experiments were motivated by already inspected HateCheck results; a new untouched diagnostic resource would be needed for confirmation. The source test is held out from added training, but complete upstream exposure is unknown. Differences in domain, annotation definitions, and class balance are possible explanations, not isolated causal findings. Constructed English tests and mentioned identities do not represent a live platform or author-level fairness.
+
+The planned second model, repeated seeds, and manual raw-text review remain future work. GPU nondeterminism limits exact reproduction; both full training runs record two FP16-skipped optimizer updates. Saved configurations, logs, hashes, and predictions support consistency checks, but the small archive excludes trained weights and raw post text. Recomputing its metrics verifies saved outputs without independently rerunning training.
+
+\section*{Acknowledgments}
+AI tools assisted with editing the report, and checking the analysis. The author executed the experiments in Google Colab.
+
+\bibliography{references}
+\end{document}
